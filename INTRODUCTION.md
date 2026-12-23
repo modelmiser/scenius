@@ -80,6 +80,6 @@ behind a paywall were left unread.
 
 The chapters run by date, from Gresham College in 1660 to a Seattle club in
 1991. They were not written in that order, and the earliest written are the
-roughest. One further chapter tells a group nothing came of. The
+roughest. Two further chapters tell groups nothing came of. The
 [Conclusion](CONCLUSION.md) says what the thirty sheets show when laid side
 by side, which is less than the sheet was built to show.

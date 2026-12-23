@@ -32,7 +32,8 @@
   "seattle-1991"
  ],
  "controls": {
-  "edinburgh-1755": "edinburgh-1802"
+  "edinburgh-1755": "edinburgh-1802",
+  "fruitlands-1843": "brookfarm-1841"
  },
  "rows": [
   "Incumbent",
@@ -829,6 +830,71 @@
     "Own account": [
      "weak",
      "Scene"
+    ]
+   }
+  },
+  "fruitlands-1843": {
+   "file": "chapter-v3.md",
+   "cells": {
+    "Incumbent": [
+     "present",
+     "Group"
+    ],
+    "Shelter": [
+     "weak",
+     "Scene"
+    ],
+    "Slack": [
+     "present",
+     "Person"
+    ],
+    "Rules": [
+     "present",
+     "Group"
+    ],
+    "Tools": [
+     "absent",
+     "Scene"
+    ],
+    "Density": [
+     "strong",
+     "Group"
+    ],
+    "Filter": [
+     "present",
+     "Group"
+    ],
+    "Connectors": [
+     "present",
+     "Scene"
+    ],
+    "Stakes": [
+     "present",
+     "Person"
+    ],
+    "Record": [
+     "strong",
+     "Scene"
+    ],
+    "Place": [
+     "present",
+     "Scene"
+    ],
+    "Outside resources": [
+     "present",
+     "Group"
+    ],
+    "Terms": [
+     "present",
+     "Group"
+    ],
+    "Promotion": [
+     "weak",
+     "Group"
+    ],
+    "Own account": [
+     "present",
+     "Group"
     ]
    }
   },

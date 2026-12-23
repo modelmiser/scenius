@@ -79,7 +79,7 @@ reader's, and the readers marked about fifteen of the 120 as close calls.
 
 All thirty were chosen because something came of them. A condition found
 in thirty famous groups may be as common in groups that left nothing, so
-one such group was put through the same steps: the *Edinburgh Review* of
+two such groups were put through the same steps. The first was the *Edinburgh Review* of
 1755, which stopped after two numbers, set beside the *Edinburgh Review* of
 1802, which ran until 1929.
 
@@ -101,15 +101,50 @@ notice every book published in Scotland, and a letter in its own second
 number says it could not be kept up on that plan. The sheet has no row for
 a plan the makers set themselves.
 
+## A second group nothing came of, with its papers
+
+The first pair left a doubt: was the thin sheet of 1755 the group or its
+archive? A second pair was chosen to test it, and named before the
+research. Fruitlands was a household of about a dozen on a Massachusetts
+farm that lasted seven months in 1843. Its members' letters and diaries
+are in print. It was set beside Brook Farm, a community of the same years
+and the same circle that lasted six.
+
+| | Strong | Present | Weak | Absent |
+|---|---|---|---|---|
+| Fruitlands 1843 | 2 | 10 | 2 | 1 |
+| Brook Farm 1841 | 0 | 10 | 3 | 2 |
+
+The failed group's sheet is the fuller one. It is higher on five rows,
+equal on ten and lower on none. With papers in hand, a group nothing came
+of grades like the groups something came of, so the thin sheet of 1755 was
+the thin archive.
+
+Two cautions go with the table. One of the two strong grades was raised at
+the last reading, on a reader's finding that the test was met; with it
+held, the counts are 1, 11, 2 and 1, and the point stands. And nearly every
+text of the time is one founder's, printed with cuts sixty years later.
+
+What did differ at Fruitlands is in the particulars. The land was bought
+with one founder's savings. The buildings were lent for one year. Part of
+the price was a note that another man signed and then declined to pay when
+it fell due in the first autumn. The sheet enters these under Rules and
+Outside resources as "present", the same word Brook Farm has. Texts written
+before the end speak of persons, the family and the debt; failed crops and
+hunger as the cause were found only in later tellings. The chapter adopts
+no cause.
+
 ## What follows
 
 - **The sheet records; it does not explain.** It is a fair way to set out
   what is known of one scene. Its grades cannot be added up across scenes,
   because they move with the archive, the field and the wording.
-- **A comparison needs groups that failed and kept their papers.** One
-  pair cannot carry a rule, but it shows the difficulty: a group that left
-  only its printed work is hard to tell apart from its archive. A body with
-  a minute-book, or a company with accounts, might be told apart.
+- **The grades do not separate a group that lasted from one that did
+  not,** whether the failed group left little (1755) or much (1843). Two
+  pairs cannot carry a rule, but they point the same way.
+- **What separates them, if anything does, is in the particulars a cell
+  holds:** the terms of a loan, a debt and its date, who did the work. A
+  comparison of those would need them asked of every chapter.
 - **Two questions were never asked.** On what terms was the room held, and
   who paid the printer? In eleven and twelve chapters the answer is not
   known, because the research did not look.

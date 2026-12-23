@@ -638,3 +638,4 @@ of the time that was opened names a writer, so the inside is "the authors",
 unnamed, with six men by attribution of 1807 and 1818 only. Version 3: no row
 strong; Rules and Record present; nine weak; Connectors, Outside resources,
 Terms, Promotion absent.
+ A second, `fruitlands-1843` (Fruitlands, 1843-44), was set beside `brookfarm-1841` on 2026-12-23; see `compare/FINDINGS.md`, fifth pass.

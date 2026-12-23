@@ -208,6 +208,62 @@ one cell graded otherwise moved (the Society of Arts, weak to absent). The
 row totals are now Density 18 present, 12 weak; Tools 11 present, 4 weak,
 15 absent. The counts in the passes above are as they stood on their dates.
 
+## Fifth pass (2026-12-23): a group nothing came of that kept its papers
+
+`fruitlands-1843`, the household at Harvard, Massachusetts, of June 1843 to
+January 1844, was put through the same pipeline to version 3 and set beside
+`brookfarm-1841`. It was named in `CONTROLS.md` before any research, and
+chosen because its members' letters and diaries of the time are in print.
+
+| | Strong | Present | Weak | Absent |
+|---|---|---|---|---|
+| Fruitlands 1843 (about seven months) | 2 | 10 | 2 | 1 |
+| Brook Farm 1841 (six years) | 0 | 10 | 3 | 2 |
+
+The four questions of the third pass (Fruitlands answered by me from the
+chapter; Brook Farm as the third pass's reader gave them):
+
+| | Another living | A borrowed room | Someone else's press | A stated refusal of money |
+|---|---|---|---|---|
+| Fruitlands | no: one founder's savings, all put in; none found for the other | yes: the buildings were lent for a year; the land was bought | yes: two journals printed its letters; who paid was not found | yes, in print, August 1843 |
+| Brook Farm | no | no | no | yes |
+
+- **The failed group's sheet is the fuller one.** It is higher on five rows
+  (Slack, Density, Filter, Record, Promotion), equal on ten and lower on
+  none. With papers in hand, a group nothing came of grades like the groups
+  something came of. This bears out the fourth pass from the other side:
+  the thin sheet of 1755 was the thin archive.
+- **No row tells the two apart in the direction a cause would need.** Every
+  difference runs toward the household that broke up in seven months.
+- **The fuller sheet is again partly the archive.** Record and Density are
+  strong because a visitor, a neighbour and two children kept diaries that
+  were later printed. They were printed because the persons became known,
+  not because the household lasted.
+- **The two questions never asked before were answered here.** The land was
+  bought with one founder's savings, less a note another man signed and
+  then declined to pay; the buildings were lent for one year; who paid the
+  printers was not found. A year's loan of the buildings and a note falling
+  due in the first autumn are on the page before the end. The chapter
+  adopts no cause, and the sheet has them under Rules and Outside resources
+  as "present", the same word Brook Farm has.
+- **Texts written before the end speak of persons, the family and a debt.**
+  Failed crops and hunger as the cause were found only in later tellings.
+
+**Cautions.** I knew the outcome when I ruled on who was inside. The
+Density cell was regraded from present to strong by me at version 3, on the
+read-through's finding that the README's test is met; Stakes meets it
+narrowly on a child's sentence and was held at present. With both held,
+the counts would be 1, 11, 2, 1, and the first point would stand. Nearly
+every text of the time is one founder's, printed with cuts sixty years on;
+the other founder's journal is said to be destroyed. Two pairs are two
+pairs.
+
+**What the two pairs say together.** A grade word on this sheet does not
+separate a group that lasted from one that did not, whether the failed
+group left little (1755) or much (1843). What differed at Fruitlands is in
+the particulars the cells hold (a loan for one year, a note, who did the
+work) and not in the grades.
+
 ## What could be done next (none started)
 
 - Done 2026-12-22: the five early chapters graded for comparison, and the
@@ -215,5 +271,5 @@ row totals are now Density 18 present, 12 weak; Tools 11 present, 4 weak,
 - Done 2026-12-22: the four recurring things checked against the full
   chapters (third pass, above). Three did not hold.
 - Done 2026-12-23: Density and Tools ruled (above).
-- Decide whether the book wants cases where nothing came of the group. That
-  is new scope and is the owner's call.
+- Done 2026-12-23: a second pair, with a failed group that kept its papers
+  (fifth pass, above).

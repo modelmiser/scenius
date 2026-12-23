@@ -1,0 +1,218 @@
+[
+ {
+  "old": "*Draft 1. Not yet fact-checked or read cold. Written from `fruitlands-1843/dossier.md` and nothing else. Evidence tags: **[D]** documented, a text written in 1842-45 says so. **[R]** reconstructed: later memory, an editor's narrative, reported speech, inference, or a count. A tag covers the sentences back to the tag before it. It names the hand and date, then where the text was read: S is Clara Endicott Sears, *Bronson Alcott's Fruitlands* (1915); B is F. B. Sanborn, *Bronson Alcott at Alcott House, England, and Fruitlands, New England* (1908); Dial is *The Dial*, vol. IV (1843-44); E is Emerson's *Journals*, vol. VI (1911); C is Ednah D. Cheney, *Louisa May Alcott: Her Life, Letters, and Journals* (1889); F is a finding aid of 2019 for the Charles Lane papers; L is Walter Elliott, *The Life of Father Hecker* (1891), and W is Wikipedia, both read only by relay. The number is the printed page. \"Image\" means the page was seen. \"Machine\" means a scan's machine-read text, not checked against the page.*",
+  "new": "*Version 2 (2026-12-23). Draft 1 after its one fact-check (`factcheck.md`) and one cold read (`review.md`), corrected by cutting: where the fact-check faulted a claim, the claim or the faulted words were taken out, or the source's own words were put in, each first found in the scan's machine-read text of the page the fact-check names. `corrections-v2.json` lists every change. Written from `fruitlands-1843/dossier.md` and nothing else. Evidence tags: **[D]** documented, a text written in 1842-45 says so. **[R]** reconstructed: later memory, an editor's narrative, reported speech, inference, or a count. A tag covers the sentences back to the tag before it. It names the hand and date, then where the text was read: S is Clara Endicott Sears, *Bronson Alcott's Fruitlands* (1915); B is F. B. Sanborn, *Bronson Alcott at Alcott House, England, and Fruitlands, New England* (1908); Dial is *The Dial*, vol. IV (1843-44); E is Emerson's *Journals*, vol. VI (1911); C is Ednah D. Cheney, *Louisa May Alcott: Her Life, Letters, and Journals* (1889); F is a finding aid of 2019 for the Charles Lane papers; L is Walter Elliott, *The Life of Father Hecker* (1891), and W is Wikipedia, both read only by relay. The number is the printed page. \"Image\" means the page was seen. \"Machine\" means a scan's machine-read text, not checked against the page.*"
+ },
+ {
+  "old": "through a typescript made in England about 1907",
+  "new": "through a typescript of about 1907"
+ },
+ {
+  "old": "the one occasion where the grown members and those who had come to join are recorded",
+  "new": "the one occasion where five men of the household are recorded"
+ },
+ {
+  "old": "one hand, through an editor, in six lines.",
+  "new": "one hand, through an editor."
+ },
+ {
+  "old": "named by Lane's letter of 16 June as the dossier reads it:",
+  "new": "counted out from Lane's letter of 16 June, which has \"Besides Mr. Alcott, his Wife and Children, myself and William\" and \"we have only a Mr. Larned and Abraham\", with Everett's surname in Sears's bracket:"
+ },
+ {
+  "old": "Cattle had been bought and sold again: \"our stock is now reduced to one yoke of oxen.\"",
+  "new": "Of cattle: \"We have been much plagued, and a little cheated, with the cattle, but our stock is now reduced to one yoke of oxen.\""
+ },
+ {
+  "old": "[D: Lane to William Oldham, 31 May 1843; S 14, image]",
+  "new": "[D, before the span: Lane to William Oldham, 31 May 1843; S 14, image]"
+ },
+ {
+  "old": "In May 1842 he went to England; Sanborn says friends, \"particularly Emerson\", paid for the voyage.",
+  "new": "Sanborn: \"The final result seems to have been that Alcott's friends in New England, particularly Emerson, furnished the money for his voyage to England in May, 1842\"."
+ },
+ {
+  "old": "Emerson gave no land. Lane put it shortly: \"as he did nothing to keep us we must go.\" [D: Lane, 31 May 1843; S 15, image]",
+  "new": "Of Emerson, Lane wrote: \"I think Mr. Emerson is not so well pleased with our departure as he would be with our company, but as he did nothing to keep us we must go.\" [D, before the span: Lane, 31 May 1843; S 15, image]"
+ },
+ {
+  "old": "The farm came by a chance meeting. Lane, in the same letter:",
+  "new": "Of how the farm came, Lane, in the same letter:"
+ },
+ {
+  "old": "there being no road to it.\" [D: Lane; S 14, image]",
+  "new": "there being no road to it.\" [D, before the span: Lane, 31 May 1843; S 14, image]"
+ },
+ {
+  "old": "[D: Lane, 31 May; S 14-15, machine]",
+  "new": "[D, before the span: Lane, 31 May; S 14-15, machine]"
+ },
+ {
+  "old": "Sanborn dates it 9 June. [D: S 22, machine]",
+  "new": "Sanborn dates it 9 June. [R: the two prints; S 22, B 55]"
+ },
+ {
+  "old": "Lane wrote on 9 June: \"Far too much labor",
+  "new": "The letter has: \"Far too much labor"
+ },
+ {
+  "old": "It was first printed in 1891",
+  "new": "It was printed in 1891"
+ },
+ {
+  "old": "Bower has been there some weeks. ",
+  "new": ""
+ },
+ {
+  "old": "It differs on the hour. The letter of August puts the conversation at \"the meridian meal\".",
+  "new": "The letter of August has \"the meridian meal, when usually some interesting and deep-searching conversation gives rest to the body and development to the mind\"."
+ },
+ {
+  "old": "Hecker stayed two weeks more. On 21 July Alcott asked him what he had seen:",
+  "new": "An entry headed \"Saturday, July 21.\" begins: \"Yesterday, after supper, a conversation took place between Mr. Alcott, Mr. Lane, and myself\". It goes on:"
+ },
+ {
+  "old": "Lane wrote of his tunic on these journeys that he found it \"a capital endorsement to my assertions about diet, etc.\" [D: Lane, 29 September; S 118, machine]",
+  "new": "Lane wrote: \"I have gone about on these several journeys in the simple tunic and linen garments and mean to keep them on as long as I can.\" [D: Lane, 29 September; S 118, machine]"
+ },
+ {
+  "old": "By 30 October the summer's comers had left;",
+  "new": "By a letter that Sears prints undated and Sanborn puts at 30 October, the summer's comers had left;"
+ },
+ {
+  "old": "\"He gives us the few crops he has just planted\". [D: Lane, 31 May; S 14, image]",
+  "new": "\"He gives us the few crops he has just planted\". [D, before the span: Lane, 31 May; S 14, image]"
+ },
+ {
+  "old": "on whom that falls.\" [D: Lane; S 15, image]",
+  "new": "on whom that falls.\" [D, before the span: Lane, 31 May; S 15, image]"
+ },
+ {
+  "old": "Lane, 30 October: \"Joseph Palmer",
+  "new": "Lane, in the letter Sanborn puts at 30 October: \"Joseph Palmer"
+ },
+ {
+  "old": "By late June Lane was \"even unable for want of stage hire to travel to Boston\".",
+  "new": "Lane wrote on 28 June: \"In a few weeks I expect to be literally pennyless, and even unable for want of stage hire to travel to Boston\"."
+ },
+ {
+  "old": "is told three ways, all later.",
+  "new": "is told in three later statements."
+ },
+ {
+  "old": "\"held in the name of Joseph Palmer.\" [D: S 136, machine]",
+  "new": "\"held in the name of Joseph Palmer.\" [D, later: S 136, machine]"
+ },
+ {
+  "old": "[D: Lane to Palmer; S 141, machine]",
+  "new": "[D, later: Lane to Palmer; S 141, machine]"
+ },
+ {
+  "old": "It gives what was written about that, by date.",
+  "new": "It gives what was written, by date."
+ },
+ {
+  "old": "Lane, 30 October: \"All the persons",
+  "new": "Lane, in the letter Sanborn puts at 30 October: \"All the persons"
+ },
+ {
+  "old": "of spiritual ties she knows nothing\". And of money:",
+  "new": "of spiritual ties she knows nothing, though to keep all together she does and would go through a good deal of exterior and interior toil.\" And of money:"
+ },
+ {
+  "old": "Emerson, in spring 1844, from Alcott's own telling: \"The world was not, on trial, a possible element for him to live in.\" [D: Emerson, between 12 March and 8 May 1844; E 503-504, image and machine]",
+  "new": "Emerson's journal, between entries of 12 March and 8 May 1844, in lines that name no one (the running head \"ALCOTT\" is his editors' of 1911): \"The world was not, on trial, a possible element for him to live in.\" [D, later: Emerson; E 503-504, image and machine. R: the editors' heading]"
+ },
+ {
+  "old": "The rest are later: Lane in 1845, Bower in 1849, Hecker in the 1880s, Palmer's son in 1884, Cheney in 1889, Sanborn in 1893 and 1908,",
+  "new": "The rest are later: Bower in 1849, Sanborn in 1893 and 1908,"
+ },
+ {
+  "old": "Crops and hunger as the cause appear thirty years on. ",
+  "new": ""
+ },
+ {
+  "old": "The farm was \"extremely retired, there being no road to it\" (Lane, 31 May 1843).",
+  "new": "The farm was \"extremely retired, there being no road to it\" (Lane, 31 May 1843, before the span)."
+ },
+ {
+  "old": "The seller lent the buildings for one year only;",
+  "new": "The seller lent the buildings for one year only (Lane, 31 May 1843, before the span);"
+ },
+ {
+  "old": "Only Hecker's was read on the page, so the grade is not strong.",
+  "new": "All three were seen on the page at the fact-check. Whether they show meeting without arranging to is not settled, and the grade is held at present."
+ },
+ {
+  "old": "Level: in the group, by the two founders, as Lane tells it. Of Bower:",
+  "new": "Level: in the group, as Lane tells it. Lane of Bower:"
+ },
+ {
+  "old": "Of all comers: \"Our dietetic system is a test quite sufficient for many.\"",
+  "new": "Of who stays, where the house is open \"to all comers\": \"Our dietetic system is a test quite sufficient for many.\""
+ },
+ {
+  "old": " Emerson, from the farm to the readers of *The Dial*.",
+  "new": ""
+ },
+ {
+  "old": "The Alcott children: \"we all cried\" (Louisa, 10 December). Lane's is one hand; Louisa's entry is a second, read by machine, so the grade is not strong.",
+  "new": "Louisa, 10 December, of her father, mother, Anna and herself: \"we all cried\", and \"I prayed God to keep us all together\". Lane's is one hand and Louisa's a second; the grade is held at present."
+ },
+ {
+  "old": "and after the notice \"alone and naked in a new world\"",
+  "new": "and after the notice he reports \"alone and naked in a new world\""
+ },
+ {
+  "old": " From Mrs. Alcott's friends: a house, promised in November.",
+  "new": ""
+ },
+ {
+  "old": " Emerson gave nothing at the start, by Lane's word.",
+  "new": ""
+ },
+ {
+  "old": "the buildings lent \"gratis for a year\" and the crops he had planted. From Oldham: £10.",
+  "new": "the buildings lent \"gratis for a year\" and the crops he had planted. From Oldham: £10. These three are of 31 May 1843, before the span."
+ },
+ {
+  "old": " and found it \"a capital endorsement to my assertions about diet, etc.\"",
+  "new": ""
+ },
+ {
+  "old": "heads Lane's letter of 7 June 1843 (9 June in Sanborn's print)",
+  "new": "heads Lane's letter of 7 June 1843 in Sears's print (Sanborn's print of it has no heading)"
+ },
+ {
+  "old": "The telling: the letters of 10 June and August 1843, sent to journals.",
+  "new": "The telling: the letter of 10 June 1843, printed in *The Dial*, and the letter of August 1843, by Sears written to a person and published in a journal."
+ },
+ {
+  "old": "One hand, the founders', read by machine.",
+  "new": "One hand, the founders'."
+ },
+ {
+  "old": "[D: Lane, 31 May 1843; S 14, image] That fixed the place, the price and the loan of the buildings for one year. What else it changed is not shown.",
+  "new": "[D, before the span: Lane, 31 May 1843; S 14, image] The price and the loan came, by the same letter, after \"much talk\"."
+ },
+ {
+  "old": "and sets it at \"the meridian meal\".",
+  "new": "and has it \"usually\" at \"the meridian meal\"."
+ },
+ {
+  "old": "three hands, one read on the page.",
+  "new": "three hands."
+ },
+ {
+  "old": "Who was fit was judged by the two founders, and it is Lane who tells it: a comer's \"real state\", the diet as \"a test\", Alcott's \"high requirements\".",
+  "new": "Who was fit is told by Lane: a comer's \"real state\", in Lane's own \"I think\"; Alcott's \"high requirements\"; and a diet that was \"a test quite sufficient for many\" where the house was open \"to all comers\"."
+ },
+ {
+  "old": "England sent £10, Palmer gave farmwork, and Emerson gave nothing at the start. In whose name the land stood is told only later, three ways.",
+  "new": "England sent £10 and Palmer gave farmwork. In whose name the land stood is told only later."
+ },
+ {
+  "old": "The woman who gave the notice is heard through",
+  "new": "Mrs. Alcott is heard through"
+ }
+]

@@ -57,3 +57,5 @@
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | edinburgh-1755 (nothing came of it) (v3) | w | w | w | P | w | w | w | a | w | P | w | a | a | a | w |
 | edinburgh-1802 (v6) | P | P | w | P | a | w | P | P | S | S | P | P | S | a | w |
+| fruitlands-1843 (nothing came of it) (v3) | P | w | P | P | a | S | P | P | P | S | P | P | P | w | P |
+| brookfarm-1841 (v3) | P | w | w | P | a | P | w | P | P | P | P | P | P | a | P |

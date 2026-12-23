@@ -36,9 +36,10 @@ In short:
 - **One thing recurs:** in 25 of 30 chapters, members had another living
   and did not need the new work to pay them. The evidence for it is thin,
   and for unpaid work it could hardly be otherwise.
-- **A group nothing came of leaves too little to compare.** One matched
-  pair was run (below). The difference between its two sheets is mostly
-  the difference between two archives.
+- **The grades do not tell a group that lasted from one that did not.**
+  Two matched pairs were run (below). Where the failed group left little,
+  its sheet was thin; where it left its letters and diaries, its sheet was
+  fuller than its lasting twin's.
 
 So the sheets cannot show that anything on them mattered. The chapters
 stand as histories, each with a list of what in it was checked.
@@ -88,13 +89,14 @@ written, which is not the order here.
 | 29 | [7th St. Entry, Minneapolis, September 5, 1981](entry-1981/chapter.md) | 0 | 12 | 2 | 1 | [list](entry-1981/CHECKED.md) |
 | 30 | [Wednesday Night at the OK Hotel, 1991](seattle-1991/chapter.md)* | 0 | 13 | 2 | 0 | [list](seattle-1991/CHECKED.md) |
 
-### Comparison group
+### Comparison groups
 
-One group nothing came of, put through the same steps and kept out of the
-counts above. The rule for choosing it is in
+Two groups nothing came of, each put through the same steps and kept out of
+the counts above. The rule for choosing them is in
 [compare/CONTROLS.md](compare/CONTROLS.md).
 
 - [The first "Edinburgh Review": the appearance of Number I, 26 August 1755](edinburgh-1755/chapter.md), set beside [The first number of the Edinburgh Review, Edinburgh, autumn 1802](edinburgh-1802/chapter.md).
+- [Fruitlands, Harvard, Massachusetts: a visitor's first days, 11 to 13 July 1843](fruitlands-1843/chapter.md), set beside [Brook Farm, West Roxbury, April 1841](brookfarm-1841/chapter.md).
 
 ## How to read a chapter folder
 

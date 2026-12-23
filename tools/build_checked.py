@@ -37,6 +37,7 @@ CH = {
  'arts-1754': ("Society of Arts 1754", [('factcheck.md', 'draft-v1.md')]),
  'holyclub-1730': ("Oxford Holy Club 1732", [('factcheck.md', 'draft-v1.md')]),
  'edinburgh-1755': ("First Edinburgh Review 1755 (comparison group)", [('factcheck.md', 'draft-v1.md')]),
+ 'fruitlands-1843': ("Fruitlands 1843 (comparison group)", [('factcheck.md', 'draft-v1.md')]),
 }
 GOOD = {'FAITHFUL', 'CONFIRMED'}
 BAD = {'OVERSTATED', 'WRONG TAG', 'TAG-WRONG', 'MISREAD', 'NOT SUPPORTED', 'WRONG', 'UNVERIFIED'}

@@ -38,6 +38,10 @@ chapters; this page gathers them.
   sources were not re-opened in the last check.
 - **Homebrew 1975.** Whether the lender of the $5,000 was inside the scene
   is not settled.
+- **Fruitlands 1843.** The occasion shows five men at talk, not the
+  household. The ruling puts inside three people who are on no list of the
+  time. Stakes meets the test for strong narrowly and was held at present.
+  The 1893 life of Alcott by Sanborn and Harris was not read.
 - **Edinburgh 1755.** "No text of the time names a writer" holds only for
   the texts that were opened. A pamphlet of 1756 against the Review was not
   opened.

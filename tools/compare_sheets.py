@@ -23,7 +23,7 @@ for d, v in EG.items():
         if data[d]['cells'].get(r, (None,None))[0] is None:
             data[d]['cells'][r] = (x['grade'], data[d]['cells'].get(r,(None,None))[1]); late.add((d, r))
 # comparison groups nothing came of (compare/CONTROLS.md): kept out of the thirty's table and tallies
-CONTROLS = {'edinburgh-1755': 'edinburgh-1802'}
+CONTROLS = {'edinburgh-1755': 'edinburgh-1802', 'fruitlands-1843': 'brookfarm-1841'}
 order = sorted((d for d in data if d not in CONTROLS), key=lambda d:int(d.rsplit('-',1)[1]))
 out = ['| Chapter | ' + ' | '.join(r[:5] for r in ROWS) + ' | S | P | w | a | - |', '|---|' + '---|'*(len(ROWS)+5)]
 tally = {r: collections.Counter() for r in ROWS}

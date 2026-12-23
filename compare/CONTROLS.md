@@ -39,6 +39,7 @@ choice cannot be bent toward a result.
 | # | Comparison group | Matched chapter | State |
 |---|---|---|---|
 | 1 | The Edinburgh Review of 1755–56 (two numbers) | edinburgh-1802 | done to version 3, 2026-12-22; see FINDINGS, fourth pass |
+| 2 | Fruitlands, 1843–44 (about seven months) | brookfarm-1841 | done to version 3, 2026-12-23; see FINDINGS, fifth pass |
 
 **After pair 1:** the failed group's sheet mostly measured its thin record. A further pair should be one where the failed group kept its own papers. No MISFITS column was added for comparison groups.
 
