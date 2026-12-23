@@ -1,0 +1,43 @@
+# Sources: The Oxford "Holy Club": one member's week at the prisons, 25 July to 1 August 1732
+
+Drawn from the research dossier. 'How read' is the researcher's own note.
+
+## Read
+- *The Oxford Methodists*, "The Third Edition" (London, 1738). How read: page images. [dossier.md:28]
+- George Whitefield, *A Short Account of God's Dealings* (London, 1740). How read: page images. [dossier.md:29]
+- John Wesley, *A Short History of Methodism* (London, 1765). How read: page images of a scan. [dossier.md:30]
+- Wesley's sermon of 1777. How read: web page. [dossier.md:31]
+- John Whitehead, *The Life of the Rev. John Wesley* (first published 1793-96; American one-volume reprint). How read: page images, some faint. [dossier.md:27]
+- Tyerman, *The Life and Times of the Rev. Samuel Wesley* (1866). How read: page images. [dossier.md:26]
+- Tyerman, *The Life and Times of the Rev. John Wesley*, vol. I (New York, 1872). How read: page images. [dossier.md:25]
+- Luke Tyerman, *The Oxford Methodists* (1873). How read: page images. [dossier.md:24]
+- *The Journal of the Rev. John Wesley*, ed. Nehemiah Curnock, Standard Edition vol. I (1909). How read: page images. [dossier.md:23]
+- The 1662 Prayer Book. How read: web page. [dossier.md:31]
+- the Bocardo page. How read: web page. [dossier.md:31]
+- Lincoln College's Wesley exhibition. How read: web page. [dossier.md:31]
+- Wikipedia "Holy Club". How read: web page. [dossier.md:31]
+
+## Named but not opened
+- Samuel Wesley senior's *Letter concerning the Religious Societies* (about 1699). [dossier.md:916]
+- Woodward's *Account*. [dossier.md:916]
+- The University's statutes (Laudian code). [dossier.md:913]
+- Wesley's manuscript Oxford diaries, 1725-35. Reason: known through the 1909 editor's summaries. [dossier.md:903]
+- Parish, gaol and assize records for Oxford, 1730-32. [dossier.md:921]
+- Clayton's letters in manuscript. [dossier.md:918]
+- Thomas Hearne's diaries (*Remarks and Collections*). Reason: searches found nothing usable. [dossier.md:907]
+- *Fog's Weekly Journal*, 9 December 1732, the paper itself. Reason: no scan found. [dossier.md:905]
+- *The Gentleman's Magazine* and *London Magazine*, 1732-33. [dossier.md:908]
+- *The Oxford Methodists*, first edition 1733 and second. [dossier.md:906]
+- Wesley's *A Collection of Forms of Prayer* (1733). [dossier.md:917]
+- Wesley's first *Extract* of his Journal (about 1739-40). [dossier.md:904]
+- Whitefield's *Short Account*, later editions. [dossier.md:919]
+- Wesley's sermon of the 1780s. [dossier.md:920]
+- Charles Wesley's letter to Dr Chandler, 28 April 1785, in full. Reason: search found no usable text. [dossier.md:915]
+- *The Methodist Magazine*, 1798, p. 172. [dossier.md:910]
+- Moore's *Life of Wesley* (1824). [dossier.md:914]
+- Telford's *Letters of John Wesley* (1931). Reason: in copyright in some places. [dossier.md:909]
+- the Bicentennial *Letters*. Reason: in copyright. [dossier.md:909]
+- V. H. H. Green, *The Young Mr. Wesley* (1961). Reason: in copyright. [dossier.md:912]
+- Benjamin Ingham's Oxford diary, ed. Heitzenrater, *Diary of an Oxford Methodist* (1985). Reason: in copyright. [dossier.md:911]
+- Heitzenrater, *Wesley and the People Called Methodists* and his thesis on the Oxford Methodists. Reason: in copyright. [dossier.md:912]
+- Rack, *Reasonable Enthusiast*. Reason: in copyright. [dossier.md:912]

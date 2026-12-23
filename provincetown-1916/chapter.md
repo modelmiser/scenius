@@ -1,42 +1,9 @@
 # The wharf at Provincetown, July 28, 1916
 
-*Version 3 (2026-12-16). After one read-through of version 2
-(`readthrough-v2.md`), by its list of cuts: fifteen cuts; the Connectors and
-Outside resources grades set to weak, as the reader named them; the ruling's
-second clause narrowed to the sentence after "The play fever is on", since as
-first worded it took in a weekend guest; and four short repairs of this
-project's wording where a cut had left a sentence broken. Nothing else differs
-from version 2, whose header follows.*
-
-*Version 2 (2026-12-16). Draft 1 after its one fact-check (`factcheck.md`) and
-one cold read (`review.md`), corrected by cutting: where the fact-check
-faulted a claim, the claim or the faulted words were taken out, or the
-source's own words, as the fact-check read them, were put in their place, and
-the cold read's list of cuts was applied. Three things were changed by this
-project's decision and not by a source: the ruling gained a clause that places
-people by a letter of 1 July 1916, since the first ruling could not place the
-owner of the building; grades were lowered as the cold reader named them; and
-a section "What has no row" was added. Evidence tags: **[D]** documented, a
-text of the time says so, or the printed object is itself the evidence.
-**[R]** reconstructed: later memory, one account, inference, or a count.
-Remembered or reported speech is [R] even when it is given in quotation marks.
-A tag covers the sentences back to the tag before it. A tag with a name and
-nothing more means the source was read on a page image. Any other reading is
-named in the tag. "Machine-read" is a scan as a machine read it, not checked
-against the page. "Excerpt" is a publisher's free excerpt, pages 1 to 10, of
-Brenda Murphy's history of 2005, without its notes. "Relayed" is a web page or
-machine-read text that reached the researcher only through a tool, which
-passed back short pieces of quotation; the researcher did not see the page.
-Where one relayed sentence came back in consecutive pieces, a slash marks each
-join. "Through" names the later writer who carries a text of the time that was
-not itself opened. "Snippet" is a search tool's summary. The names in the
-tags: Glaspell is Susan Glaspell's memoir* The Road to the Temple *(1927);
-Murphy is the excerpt; Williams is Gary Jay Williams's article of 1988 on
-O'Neill's first production; Egan is a later history of Provincetown as a
-stage, read as a web page that names no author (a reference entry and the
-address give the name); Ben-Zvi is Linda Ben-Zvi's article of 1982; Mackay is
-a survey of small theatres printed in 1917; "1916 print" is the two volumes
-of* The Provincetown Plays *that Frank Shay published in New York that year.*
+*Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
+the marks used for sources and the history of this text are under "About
+this text" at the foot. Sources are listed in `SOURCES.md` and the row
+definitions are in `METHOD.md`.*
 
 ## What this is about
 
@@ -548,7 +515,7 @@ that earlier plays had been turned down or put off.
 
 ## Driver sheet
 
-Rows are defined in the project `README.md`. The work is the one-act plays and
+Rows are defined in the project `METHOD.md`. The work is the one-act plays and
 their staging. *The room* is the fish-house on the wharf on 28 July 1916. *The
 group* is the players of the two summers, called the Provincetown Players from
 September 1916 on a text of the time. *The scene* is as ruled at the head of
@@ -622,3 +589,47 @@ Boyce.
 The Record row carries the limit of the chapter. The night was dated from two
 letters and described from memory, and the papers that might hold an account
 of it written at the time were not opened.
+
+## About this text
+
+This is `working/chapter-v3.md` with its opening notes moved here and "the
+README" written as "the method page" (`METHOD.md`); nothing else differs.
+`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+
+*Version 3 (2026-12-16). After one read-through of version 2
+(`readthrough-v2.md`), by its list of cuts: fifteen cuts; the Connectors and
+Outside resources grades set to weak, as the reader named them; the ruling's
+second clause narrowed to the sentence after "The play fever is on", since as
+first worded it took in a weekend guest; and four short repairs of this
+project's wording where a cut had left a sentence broken. Nothing else differs
+from version 2, whose header follows.*
+
+*Version 2 (2026-12-16). Draft 1 after its one fact-check (`factcheck.md`) and
+one cold read (`review.md`), corrected by cutting: where the fact-check
+faulted a claim, the claim or the faulted words were taken out, or the
+source's own words, as the fact-check read them, were put in their place, and
+the cold read's list of cuts was applied. Three things were changed by this
+project's decision and not by a source: the ruling gained a clause that places
+people by a letter of 1 July 1916, since the first ruling could not place the
+owner of the building; grades were lowered as the cold reader named them; and
+a section "What has no row" was added. Evidence tags: **[D]** documented, a
+text of the time says so, or the printed object is itself the evidence.
+**[R]** reconstructed: later memory, one account, inference, or a count.
+Remembered or reported speech is [R] even when it is given in quotation marks.
+A tag covers the sentences back to the tag before it. A tag with a name and
+nothing more means the source was read on a page image. Any other reading is
+named in the tag. "Machine-read" is a scan as a machine read it, not checked
+against the page. "Excerpt" is a publisher's free excerpt, pages 1 to 10, of
+Brenda Murphy's history of 2005, without its notes. "Relayed" is a web page or
+machine-read text that reached the researcher only through a tool, which
+passed back short pieces of quotation; the researcher did not see the page.
+Where one relayed sentence came back in consecutive pieces, a slash marks each
+join. "Through" names the later writer who carries a text of the time that was
+not itself opened. "Snippet" is a search tool's summary. The names in the
+tags: Glaspell is Susan Glaspell's memoir* The Road to the Temple *(1927);
+Murphy is the excerpt; Williams is Gary Jay Williams's article of 1988 on
+O'Neill's first production; Egan is a later history of Provincetown as a
+stage, read as a web page that names no author (a reference entry and the
+address give the name); Ben-Zvi is Linda Ben-Zvi's article of 1982; Mackay is
+a survey of small theatres printed in 1917; "1916 print" is the two volumes
+of* The Provincetown Plays *that Frank Shay published in New York that year.*

@@ -1,29 +1,9 @@
 # 38 Great Ormond Street, March 28, 1914
 
-*Version 3 (2026-12-17). Draft 1 after its one fact-check (`factcheck.md`) and
-one cold read (`review.md`), corrected by cutting: where the fact-check
-faulted a claim, the claim or the faulted words were taken out, or the
-source's own words, as the fact-check read them, were put in their place, and
-the cold read's list of cuts was applied. Three things are this project's
-decisions and not a source's: the afternoon is kept as the occasion though its
-record is thin; the ruling keeps Kate Lechmere outside and now says what hangs
-on that; and nine grades were lowered as the two cold readers named them. A
-section "What has no row" was added. Version 3 applies the cuts of the one
-read-through of version 2 (`readthrough-v2.md`), puts back four sentences of
-draft 1 that the fact-check had found faithful, and mends two tags and three
-joins. Evidence tags: **[D]** documented, a text of the time says so, or the
-text is itself the evidence. **[R]** reconstructed: later memory, one person's
-account, a modern writer's statement, inference, or a count. Remembered or
-reported speech is [R] even in quotation marks. A tag covers the sentences
-back to the tag before it. A plain tag on a text means that its page was seen
-as an image. Otherwise the tag says how it was read. "Machine-read": a scan as
-a machine read it, not checked against the page. "Relayed": a text of the time
-known only through short extracts passed on by a reading tool, the page not
-seen. "Web page": a present-day page read through the same tool. "Typed copy":
-a later editor's typing, also relayed. "Search result": a fact seen only in a
-list of results. "Carried by": the later writer through whom an older source
-is known. "Printed later": a dated text of the time, read in a later book.
-Days of the week not printed in a source were worked out by hand.*
+*Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
+the marks used for sources and the history of this text are under "About
+this text" at the foot. Sources are listed in `SOURCES.md` and the row
+definitions are in `METHOD.md`.*
 
 ## What this is about
 
@@ -543,7 +523,7 @@ the first "Blast". [D; D, relayed, for 1915]
 
 ## Driver sheet
 
-Rows are defined in the project `README.md`. The work is Vorticist pictures,
+Rows are defined in the project `METHOD.md`. The work is Vorticist pictures,
 sculpture, decorated objects and writing. *The room* is the studio at 38 Great
 Ormond Street on 28 March 1914. *The group* and *the scene* are the thirteen
 people inside by the ruling, with the house and "Blast". Rows on how the group
@@ -595,3 +575,34 @@ anything, is not shown.
 
 To the third. The name Vorticist is not shown on 28 March. The newspaper gives
 the house a director and an address. The word is in "Blast", dated 20 June.
+
+## About this text
+
+This is `working/chapter-v3.md` with its opening notes moved here and "the
+README" written as "the method page" (`METHOD.md`); nothing else differs.
+`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+
+*Version 3 (2026-12-17). Draft 1 after its one fact-check (`factcheck.md`) and
+one cold read (`review.md`), corrected by cutting: where the fact-check
+faulted a claim, the claim or the faulted words were taken out, or the
+source's own words, as the fact-check read them, were put in their place, and
+the cold read's list of cuts was applied. Three things are this project's
+decisions and not a source's: the afternoon is kept as the occasion though its
+record is thin; the ruling keeps Kate Lechmere outside and now says what hangs
+on that; and nine grades were lowered as the two cold readers named them. A
+section "What has no row" was added. Version 3 applies the cuts of the one
+read-through of version 2 (`readthrough-v2.md`), puts back four sentences of
+draft 1 that the fact-check had found faithful, and mends two tags and three
+joins. Evidence tags: **[D]** documented, a text of the time says so, or the
+text is itself the evidence. **[R]** reconstructed: later memory, one person's
+account, a modern writer's statement, inference, or a count. Remembered or
+reported speech is [R] even in quotation marks. A tag covers the sentences
+back to the tag before it. A plain tag on a text means that its page was seen
+as an image. Otherwise the tag says how it was read. "Machine-read": a scan as
+a machine read it, not checked against the page. "Relayed": a text of the time
+known only through short extracts passed on by a reading tool, the page not
+seen. "Web page": a present-day page read through the same tool. "Typed copy":
+a later editor's typing, also relayed. "Search result": a fact seen only in a
+list of results. "Carried by": the later writer through whom an older source
+is known. "Printed later": a dated text of the time, read in a later book.
+Days of the week not printed in a source were worked out by hand.*

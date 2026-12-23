@@ -1,39 +1,9 @@
 # Wednesday Night at the OK Hotel, 1991
 
-*Version 9 (2026-12-16). Row 15, Own account, was added to the driver sheet:
-the paragraph on it was moved from "What has no row" into the sheet, unchanged
-but for its grade word; the quoted wording, now in the README, and the words
-"part sighting" were cut. Nothing else differs from version 8, whose header
-follows.*
-
-*Version 8 (2026-12-16). Row 14, Promotion, was added to the driver sheet: the
-paragraph on it was moved from "What has no row" into the sheet, unchanged but
-for its grade word. Nothing else differs from version 7, whose header
-follows.*
-
-*Version 7 (2026-12-16). Row 13, Terms, was added to the driver sheet: the
-paragraph on it was moved from "What has no row" into the sheet, unchanged but
-for a grade word where it had none. Nothing else differs from version 6, whose
-header follows.*
-
-*Version 6. Corrected against `factcheck-v3.md` (70 changed claims checked in
-version 5; 20 needed correction). This version's corrections have not had
-their own check. Version 5 was version 4 with one change: Outside resources,
-formerly under "What has no row", is now row 12 of the driver sheet (added to
-the project's list on 2026-12-14). Version 3 was corrected against
-`factcheck-v2.md` (128 claims checked in version 2). Since then Place has
-moved from "What has no row" into the driver sheet, the closing sections were
-reordered, and a Place paragraph was added. Evidence tags: **[D]** documented,
-a record from the time or a strong later source says so. **[R]**
-reconstructed, resting on later memory, one account, or inference. Three
-limits apply throughout. The main books on Nirvana were read only as short
-search fragments. Nobody on this project has watched the tapes of the night:
-the set list, the words spoken from the stage and the count of cameras all
-come from one fan-run archive, Live Nirvana. The chart positions were
-confirmed against chart lists and search extracts, because Billboard's own
-pages were paywalled. The 1992 Rolling Stone article on the Seattle scene was
-read in English on the magazine's site on 2026-12-15; the two earlier
-fact-checks had only an Italian translation.*
+*Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
+the marks used for sources and the history of this text are under "About
+this text" at the foot. Sources are listed in `SOURCES.md` and the row
+definitions are in `METHOD.md`.*
 
 ## What this is about
 
@@ -270,7 +240,7 @@ give two percent, or $72,000.]
 
 ## Driver sheet
 
-Rows are defined in the project `README.md`. Each cell names its scale.
+Rows are defined in the project `METHOD.md`. Each cell names its scale.
 
 | Driver | Seattle, 1991 | Evidence |
 |---|---|---|
@@ -329,3 +299,44 @@ documented.
 
 Filter is nearly empty in the room. The judgments that counted were made
 somewhere else: by two label owners, by large labels' scouts, by broadcasters.
+
+## About this text
+
+This is `working/chapter-v9.md` with its opening notes moved here and "the
+README" written as "the method page" (`METHOD.md`); nothing else differs.
+`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+
+*Version 9 (2026-12-16). Row 15, Own account, was added to the driver sheet:
+the paragraph on it was moved from "What has no row" into the sheet, unchanged
+but for its grade word; the quoted wording, now in the method page, and the words
+"part sighting" were cut. Nothing else differs from version 8, whose header
+follows.*
+
+*Version 8 (2026-12-16). Row 14, Promotion, was added to the driver sheet: the
+paragraph on it was moved from "What has no row" into the sheet, unchanged but
+for its grade word. Nothing else differs from version 7, whose header
+follows.*
+
+*Version 7 (2026-12-16). Row 13, Terms, was added to the driver sheet: the
+paragraph on it was moved from "What has no row" into the sheet, unchanged but
+for a grade word where it had none. Nothing else differs from version 6, whose
+header follows.*
+
+*Version 6. Corrected against `factcheck-v3.md` (70 changed claims checked in
+version 5; 20 needed correction). This version's corrections have not had
+their own check. Version 5 was version 4 with one change: Outside resources,
+formerly under "What has no row", is now row 12 of the driver sheet (added to
+the project's list on 2026-12-14). Version 3 was corrected against
+`factcheck-v2.md` (128 claims checked in version 2). Since then Place has
+moved from "What has no row" into the driver sheet, the closing sections were
+reordered, and a Place paragraph was added. Evidence tags: **[D]** documented,
+a record from the time or a strong later source says so. **[R]**
+reconstructed, resting on later memory, one account, or inference. Three
+limits apply throughout. The main books on Nirvana were read only as short
+search fragments. Nobody on this project has watched the tapes of the night:
+the set list, the words spoken from the stage and the count of cameras all
+come from one fan-run archive, Live Nirvana. The chart positions were
+confirmed against chart lists and search extracts, because Billboard's own
+pages were paywalled. The 1992 Rolling Stone article on the Seattle scene was
+read in English on the magazine's site on 2026-12-15; the two earlier
+fact-checks had only an Italian translation.*

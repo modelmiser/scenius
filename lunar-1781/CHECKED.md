@@ -1,6 +1,6 @@
 # Checked claims: Lunar Society 1781
 
-Built by `tools/build_checked.py` from the fact-check files, against `chapter-v4.md`.
+Built by `tools/build_checked.py` from the fact-check files, against `chapter-v5.md`.
 Do not edit by hand; run the script again after any change to the chapter.
 
 What is on this list: each row a fact-checker judged faithful, where the words the
@@ -154,10 +154,19 @@ Listed: 78. Replacements that only removed text: 0. No longer in the chapter as 
 
 Each passage below replaced an earlier one after the last fact-check and still
 stands in the current chapter. No check covers it. Listed from
-`corrections-v3.json`, the replacements as they were applied.
+`corrections-v5.json`, the replacements as they were applied.
 
 79. new
 80. new
+
+Listed: 80. Replacements that only removed text: 0. No longer in the chapter as applied: 0.
+
+## Not checked: wording put in after the fact-check
+
+Each passage below replaced an earlier one after the last fact-check and still
+stands in the current chapter. No check covers it. Listed from
+`corrections-v3.json`, the replacements as they were applied.
+
 81. new
 82. new
 83. new
@@ -194,8 +203,10 @@ stands in the current chapter. No check covers it. Listed from
 114. new
 115. new
 116. new
+117. new
+118. new
 
-Listed: 116. Replacements that only removed text: 0. No longer in the chapter as applied: 0.
+Listed: 118. Replacements that only removed text: 0. No longer in the chapter as applied: 0.
 
 ## Not checked: wording put in after the fact-check
 
@@ -203,6 +214,6 @@ Each passage below replaced an earlier one after the last fact-check and still
 stands in the current chapter. No check covers it. Listed from
 `corrections-v4.json`, the replacements as they were applied.
 
-117. new
+119. new
 
-Listed: 117. Replacements that only removed text: 0. No longer in the chapter as applied: 0.
+Listed: 119. Replacements that only removed text: 0. No longer in the chapter as applied: 0.

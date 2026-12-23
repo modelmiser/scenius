@@ -1,33 +1,9 @@
 # Town Hall, New York, June 22, 1945
 
-*Version 5 (2026-12-16). Row 15, Own account, was added to the driver sheet:
-the paragraph on it was moved from "What has no row" into the sheet, unchanged
-but for its grade word; the quoted wording, now in the README, and the words
-"part sighting" were cut. Nothing else differs from version 4, whose header
-follows.*
-
-*Version 4 (2026-12-16). Row 14, Promotion, was added to the driver sheet: the
-paragraph on it was moved from "What has no row" into the sheet, unchanged but
-for its grade word. Nothing else differs from version 3, whose header
-follows.*
-
-*Version 3 (2026-12-16). Row 13, Terms, was added to the driver sheet: the
-paragraph on it was moved from "What has no row" into the sheet, unchanged but
-for a grade word where it had none. Nothing else differs from version 2, whose
-header follows.*
-
-*Version 2. Draft 1 after its one fact-check (`factcheck.md`) and one cold
-read (`review.md`), corrected by cutting: where the fact-check faulted a
-claim, the claim or the faulted words were taken out. Two sentences were
-written in, about when the recording was issued, after the page they cite was
-opened. Where a cut left a sentence broken, a few joining words were changed.
-`corrections-v2.json` lists every change. No further check has been run;
-`CHECKED.md` in this folder lists the claims a check covers. Written only from
-`townhall-1945/dossier.md`. Evidence tags: **[D]** documented, a source says
-so. **[R]** reconstructed: inferred, or told only in later memory. Remembered
-speech is [R] even when the wording is exact. A tag covers the sentences back
-to the tag before it. A sentence says so where it rests on a later listing, on
-words someone else quoted, or on machine-read text of a scan.*
+*Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
+the marks used for sources and the history of this text are under "About
+this text" at the foot. Sources are listed in `SOURCES.md` and the row
+definitions are in `METHOD.md`.*
 
 Eight limits apply throughout. First, nobody on this project listened to the
 recording of the concert. What is on the discs comes from one published
@@ -502,7 +478,7 @@ promoters' May concert came first. [D]
 
 ## Driver sheet
 
-Rows are defined in the project `README.md`. The work is a way of playing
+Rows are defined in the project `METHOD.md`. The work is a way of playing
 jazz. *The room* is Town Hall on June 22, 1945. *The band* is the Gillespie
 quintet. *The scene* is the New York players and the 52nd Street clubs, 1943
 to 1945. *The industry* is the record companies, the union and the press.
@@ -589,3 +565,38 @@ page, and the reviewer wanted the band's work broken up by other acts.
 The occasion strains the form. It was chosen for its record, and it falls
 after the ban. The session of November 26, 1945 would test the second question
 in a room, if its documents could be read.
+
+## About this text
+
+This is `working/chapter-v5.md` with its opening notes moved here and "the
+README" written as "the method page" (`METHOD.md`); nothing else differs.
+`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+
+*Version 5 (2026-12-16). Row 15, Own account, was added to the driver sheet:
+the paragraph on it was moved from "What has no row" into the sheet, unchanged
+but for its grade word; the quoted wording, now in the method page, and the words
+"part sighting" were cut. Nothing else differs from version 4, whose header
+follows.*
+
+*Version 4 (2026-12-16). Row 14, Promotion, was added to the driver sheet: the
+paragraph on it was moved from "What has no row" into the sheet, unchanged but
+for its grade word. Nothing else differs from version 3, whose header
+follows.*
+
+*Version 3 (2026-12-16). Row 13, Terms, was added to the driver sheet: the
+paragraph on it was moved from "What has no row" into the sheet, unchanged but
+for a grade word where it had none. Nothing else differs from version 2, whose
+header follows.*
+
+*Version 2. Draft 1 after its one fact-check (`factcheck.md`) and one cold
+read (`review.md`), corrected by cutting: where the fact-check faulted a
+claim, the claim or the faulted words were taken out. Two sentences were
+written in, about when the recording was issued, after the page they cite was
+opened. Where a cut left a sentence broken, a few joining words were changed.
+`corrections-v2.json` lists every change. No further check has been run;
+`CHECKED.md` in this folder lists the claims a check covers. Written only from
+`townhall-1945/dossier.md`. Evidence tags: **[D]** documented, a source says
+so. **[R]** reconstructed: inferred, or told only in later memory. Remembered
+speech is [R] even when the wording is exact. A tag covers the sentences back
+to the tag before it. A sentence says so where it rests on a later listing, on
+words someone else quoted, or on machine-read text of a scan.*

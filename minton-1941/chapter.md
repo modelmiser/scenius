@@ -1,34 +1,9 @@
 # Monday Night at Minton's, 1941
 
-*Version 10 (2026-12-16). Row 15, Own account, was added to the driver sheet:
-the paragraph on it was moved from "What has no row" into the sheet, unchanged
-but for its grade word; the quoted wording, now in the README, and the words
-"part sighting" were cut. Nothing else differs from version 9, whose header
-follows.*
-
-*Version 9 (2026-12-16). Row 14, Promotion, was added to the driver sheet: the
-paragraph on it was moved from "What has no row" into the sheet, unchanged but
-for its grade word. Nothing else differs from version 8, whose header
-follows.*
-
-*Version 8 (2026-12-16). Row 13, Terms, was added to the driver sheet: the
-paragraph on it was moved from "What has no row" into the sheet, unchanged but
-for a grade word where it had none. Nothing else differs from version 7, whose
-header follows.*
-
-*Version 7. Corrected against `factcheck-v3.md` (74 changed claims checked in
-version 6; 24 needed correction). This version's corrections have not had
-their own check. Version 6 was version 5 with one change and one added
-sentence: Outside resources, formerly under "What has no row", is now row 12
-of the driver sheet (added to the project's list on 2026-12-14). Version 3 was
-corrected against `factcheck-v2.md` (72 claims checked in version 2). Since
-then the driver sheet was re-filled against the row definitions in the project
-`README.md` (version 4), and the Place row, a sentence naming the kind of
-night and a "What has no row" section were added (version 5). The wording new
-since version 2 has not had its own check. Evidence tags: **[D]** documented,
-a source says so. **[R]** reconstructed, resting on later memoir, one account,
-or inference. Sources are in the two fact-check files; the main one is Scott
-DeVeaux, The Birth of Bebop (1997), ch. 5.*
+*Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
+the marks used for sources and the history of this text are under "About
+this text" at the foot. Sources are listed in `SOURCES.md` and the row
+definitions are in `METHOD.md`.*
 
 ## What this is about
 
@@ -206,7 +181,7 @@ settle it.
 
 ## Driver sheet
 
-Rows are defined in the project `README.md`. Each cell names its scale.
+Rows are defined in the project `METHOD.md`. Each cell names its scale.
 
 | Driver | Minton's, 1941 | Evidence |
 |---|---|---|
@@ -255,3 +230,39 @@ The Record row may explain part of the legend. Newman took his machine to
 Monroe's too, and caught guests there, but the house band at Monroe's was
 barely recorded. That may be part of why Minton's has the legend and Monroe's
 does not. [R, our inference.]
+
+## About this text
+
+This is `working/chapter-v10.md` with its opening notes moved here and "the
+README" written as "the method page" (`METHOD.md`); nothing else differs.
+`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+
+*Version 10 (2026-12-16). Row 15, Own account, was added to the driver sheet:
+the paragraph on it was moved from "What has no row" into the sheet, unchanged
+but for its grade word; the quoted wording, now in the method page, and the words
+"part sighting" were cut. Nothing else differs from version 9, whose header
+follows.*
+
+*Version 9 (2026-12-16). Row 14, Promotion, was added to the driver sheet: the
+paragraph on it was moved from "What has no row" into the sheet, unchanged but
+for its grade word. Nothing else differs from version 8, whose header
+follows.*
+
+*Version 8 (2026-12-16). Row 13, Terms, was added to the driver sheet: the
+paragraph on it was moved from "What has no row" into the sheet, unchanged but
+for a grade word where it had none. Nothing else differs from version 7, whose
+header follows.*
+
+*Version 7. Corrected against `factcheck-v3.md` (74 changed claims checked in
+version 6; 24 needed correction). This version's corrections have not had
+their own check. Version 6 was version 5 with one change and one added
+sentence: Outside resources, formerly under "What has no row", is now row 12
+of the driver sheet (added to the project's list on 2026-12-14). Version 3 was
+corrected against `factcheck-v2.md` (72 claims checked in version 2). Since
+then the driver sheet was re-filled against the row definitions in the project
+`METHOD.md` (version 4), and the Place row, a sentence naming the kind of
+night and a "What has no row" section were added (version 5). The wording new
+since version 2 has not had its own check. Evidence tags: **[D]** documented,
+a source says so. **[R]** reconstructed, resting on later memoir, one account,
+or inference. Sources are in the two fact-check files; the main one is Scott
+DeVeaux, The Birth of Bebop (1997), ch. 5.*

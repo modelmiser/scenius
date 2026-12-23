@@ -1,42 +1,9 @@
 # Bar du Château, Paris, March 11, 1929
 
-*Version 5 (2026-12-17). On the owner's decision that the README's wording for
-the Slack row holds in every chapter, what members' families gave was moved
-from the Slack cell to the Outside resources cell: the advance from Simone
-Breton's parents, and with it the office of 1924 rented by Pierre Naville's
-father, which had been in no cell. The ruling was reworded to match. No grade
-was changed. Nothing else differs from version 4, whose header follows.*
-
-*Version 4 (2026-12-16). Row 15, Own account, was added to the driver sheet:
-the paragraph on it was moved from "What has no row" into the sheet, unchanged
-but for its grade word; the quoted wording, now in the README, and the words
-"part sighting" were cut. Nothing else differs from version 3, whose header
-follows.*
-
-*Version 3 (2026-12-16). Row 14, Promotion, was added to the driver sheet: the
-paragraph on it was moved from "What has no row" into the sheet, unchanged but
-for its grade word. Also, by the owner's delegated decisions: a third question
-was added to fit what the occasion shows, and the misfit "The scene's own
-account of itself" was given a verdict by a labelled ruling. Nothing else
-differs from version 2, whose header follows.*
-
-*Version 2. Draft 1 after its one fact-check (`factcheck.md`) and one cold
-read (`review.md`), corrected by cutting: where the fact-check faulted a
-claim, the claim or the faulted words were taken out, or the source's own
-words, as the fact-check read them, were put in their place. Where a cut left
-a sentence broken, a few joining words were changed. `corrections-v2.json`
-lists every change. No further check has been run; `CHECKED.md` in this folder
-lists the claims a check covers. Written from `chateau-1929/dossier.md` and
-nothing else. Evidence tags: **[D]** documented, a text of the time says so,
-or the text is itself the evidence. **[R]** reconstructed: later memory, one
-account, or inference. Remembered or reported speech is [R] even when it is
-given in quotation marks. A tag covers the sentences back to the tag before
-it. A tag says so where the source was not read as a printed page:
-machine-read (a scan as a machine read it, not checked against the page),
-fragment (a few lines returned by a search of a book), typed copy (a later
-editor's typing), web page, or the later writer who carries it. French is
-given in the researcher's translation, which is not the source's words; a few
-French phrases are added where the argument turns on them.*
+*Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
+the marks used for sources and the history of this text are under "About
+this text" at the foot. Sources are listed in `SOURCES.md` and the row
+definitions are in `METHOD.md`.*
 
 Two limits apply throughout. Nearly everything known of what happened in the
 room comes from one printed account, written by one side and read mostly as
@@ -512,7 +479,7 @@ groups, and the persons judged before the rest were absent men.
 
 ## Driver sheet
 
-Rows are defined in the project `README.md`. The work is Surrealist writing,
+Rows are defined in the project `METHOD.md`. The work is Surrealist writing,
 pictures and games. *The room* is the Bar du Château on 11 March 1929. *The
 group* is the Surrealist group around Breton and Aragon. *The scene* is as
 ruled at the head of the chapter: the people written to in February and March
@@ -592,3 +559,47 @@ Newspapers, outside by the ruling, paid some of the scene's members a living.
 The Record row carries the limit of the chapter. The night is known because
 two of the men who ran it printed it, and a man who sat on the other side said
 in 1930 that none of his group accepted it.
+
+## About this text
+
+This is `working/chapter-v5.md` with its opening notes moved here and "the
+README" written as "the method page" (`METHOD.md`); nothing else differs.
+`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+
+*Version 5 (2026-12-17). On the owner's decision that the method page's wording for
+the Slack row holds in every chapter, what members' families gave was moved
+from the Slack cell to the Outside resources cell: the advance from Simone
+Breton's parents, and with it the office of 1924 rented by Pierre Naville's
+father, which had been in no cell. The ruling was reworded to match. No grade
+was changed. Nothing else differs from version 4, whose header follows.*
+
+*Version 4 (2026-12-16). Row 15, Own account, was added to the driver sheet:
+the paragraph on it was moved from "What has no row" into the sheet, unchanged
+but for its grade word; the quoted wording, now in the method page, and the words
+"part sighting" were cut. Nothing else differs from version 3, whose header
+follows.*
+
+*Version 3 (2026-12-16). Row 14, Promotion, was added to the driver sheet: the
+paragraph on it was moved from "What has no row" into the sheet, unchanged but
+for its grade word. Also, by the owner's delegated decisions: a third question
+was added to fit what the occasion shows, and the misfit "The scene's own
+account of itself" was given a verdict by a labelled ruling. Nothing else
+differs from version 2, whose header follows.*
+
+*Version 2. Draft 1 after its one fact-check (`factcheck.md`) and one cold
+read (`review.md`), corrected by cutting: where the fact-check faulted a
+claim, the claim or the faulted words were taken out, or the source's own
+words, as the fact-check read them, were put in their place. Where a cut left
+a sentence broken, a few joining words were changed. `corrections-v2.json`
+lists every change. No further check has been run; `CHECKED.md` in this folder
+lists the claims a check covers. Written from `chateau-1929/dossier.md` and
+nothing else. Evidence tags: **[D]** documented, a text of the time says so,
+or the text is itself the evidence. **[R]** reconstructed: later memory, one
+account, or inference. Remembered or reported speech is [R] even when it is
+given in quotation marks. A tag covers the sentences back to the tag before
+it. A tag says so where the source was not read as a printed page:
+machine-read (a scan as a machine read it, not checked against the page),
+fragment (a few lines returned by a search of a book), typed copy (a later
+editor's typing), web page, or the later writer who carries it. French is
+given in the researcher's translation, which is not the source's words; a few
+French phrases are added where the argument turns on them.*

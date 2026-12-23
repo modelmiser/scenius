@@ -1,0 +1,42 @@
+# Sources: The Lunar Society at Keir's house, July 1781
+
+Drawn from the research dossier. 'How read' is the researcher's own note.
+
+## Read
+- *Memoirs of Dr. Joseph Priestley, to the year 1795, written by himself* (1806), vol. 1. How read: page images; some pages machine text. [dossier.md:47]
+- *The Miscellaneous Tracts of the late William Withering ... to which is prefixed a memoir* by his son (London, 1822), vol. 1. How read: page images; some pages machine text. [dossier.md:49]
+- *Memoirs of Richard Lovell Edgeworth, Esq., begun by himself and concluded by his daughter*, 1844 edition (first 1820). How read: page images; some pages machine text. [dossier.md:46]
+- J. P. Muirhead, ed., *Correspondence of the late James Watt on his discovery of the theory of the composition of water* (London, 1846). How read: page images. [dossier.md:43]
+- *Life of Mary Anne Schimmelpenninck*, ed. C. C. Hankin (London, 1858), vol. 1. How read: page images; some pages machine text. [dossier.md:48]
+- J. P. Muirhead, *The Life of James Watt, with selections from his correspondence*, 2nd ed. (London, 1859). How read: page images; some pages machine text. [dossier.md:42]
+- Samuel Smiles, *Lives of Boulton and Watt. Principally from the original Soho MSS.* (London, 1865). How read: page images; some pages machine text. [dossier.md:40]
+- Eliza Meteyard, *The Life of Josiah Wedgwood*, vol. 2 (London, 1866). How read: page images. [dossier.md:44]
+- Ernst Krause, *Erasmus Darwin*, with a preliminary notice by Charles Darwin (London, 1879). How read: page images; some pages machine text. [dossier.md:45]
+- H. C. Bolton, ed., *Scientific Correspondence of Joseph Priestley* (New York, privately printed, 1892). How read: small page images; some pages machine text. [dossier.md:41]
+- David L. Wykes, "Legislation", Dissenting Academies Project. How read: search fragments. [dossier.md:50]
+- English Wikipedia, "Lunar Society of Birmingham". How read: search fragments. [dossier.md:51]
+- "Lunar Society" (a web page reporting R. E. Schofield's 1963 book with page numbers). How read: search fragments. [dossier.md:52]
+- The National Archives (UK) catalogue entries for the Birmingham collections MS 3147, MS 3219, MS 3782. How read: search summary only. [dossier.md:53]
+
+## Named but not opened
+- *Philosophical Transactions of the Royal Society*, 1757-1800. Reason: not tried. [dossier.md:521]
+- Franklin to Boulton 22 May 1765; Boulton to Franklin [22 February 1766]; Small to Franklin 10 August 1771. Reason: page came back empty. [dossier.md:509]
+- The manuscripts (Birmingham; the Galton papers; Wedgwood papers; the Warrington correspondence Bolton cites). [dossier.md:520]
+- Madan's sermon and the Birmingham clergy's replies; newspapers of 1789-91; *Aris's Birmingham Gazette*. [dossier.md:523]
+- Priestley, his prefaces of 1779-90. [dossier.md:522]
+- Keir's *Account of the Life and Writings of Thomas Day* (1791). Reason: not sought. [dossier.md:524]
+- Priestley, *An Appeal to the Public on the subject of the Riots in Birmingham* (1791-92). [dossier.md:522]
+- Priestley, *Experiments on the Generation of Air from Water* (1793). [dossier.md:522]
+- Faujas de Saint-Fond (1797). Reason: not sought. [dossier.md:524]
+- Anna Seward, *Memoirs of the Life of Dr. Darwin* (1804). Reason: not sought. [dossier.md:524]
+- J. P. Muirhead, *The Origin and Progress of the Mechanical Inventions of James Watt* (1854). Reason: no scan found. [dossier.md:518]
+- K. E. Farrer's printing of Wedgwood's letters (1903-06). Reason: not sought. [dossier.md:524]
+- Rutt's *Life of Priestley*. Reason: not sought. [dossier.md:524]
+- Horner's *Memoirs*. Reason: not sought. [dossier.md:524]
+- Hutton's *Life*. Reason: not sought. [dossier.md:524]
+- R. E. Schofield, *The Lunar Society of Birmingham* (1963). Reason: in copyright; no authorised copy found. [dossier.md:519]
+- Jenny Uglow, *The Lunar Men* (2002). Reason: in copyright; no authorised copy found. [dossier.md:519]
+- Desmond King-Hele's editions of Darwin's letters. Reason: in copyright; no authorised copy found. [dossier.md:519]
+- Eric Robinson's articles. Reason: in copyright; no authorised copy found. [dossier.md:519]
+- a working paper on patent costs. Reason: refused. [dossier.md:510]
+- "Archives of Soho" pages. Reason: refused. [dossier.md:511]

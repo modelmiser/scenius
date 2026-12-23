@@ -12,12 +12,16 @@ exhibition, a programme, one man's hired staff, or a day that cannot be
 fixed. Where that is so, the chapter says it.
 
 The question was whether the sheets, compared, show what such groups have
-in common. Mostly they do not, and this repository says why.
+in common. Mostly they do not, and this book says why.
+
+**Read in this order:** the [Introduction](INTRODUCTION.md), any of the
+chapters below, then the [Conclusion](CONCLUSION.md).
 
 ## What was found
 
-The full account is in [compare/FINDINGS.md](compare/FINDINGS.md), in four
-passes. In short:
+The [Conclusion](CONCLUSION.md) gives the account in full, and
+[compare/FINDINGS.md](compare/FINDINGS.md) is the working record behind it.
+In short:
 
 - **The grades follow the archive more than the group.** "Strong" needs two
   independent texts of the time, read on the page. Scenes before 1900 get
@@ -55,8 +59,8 @@ written, which is not the order here.
 |---|---|---|---|---|---|---|
 | 1 | [Gresham College, London, November 28, 1660](royalsociety-1660/chapter.md) | 1 | 9 | 5 | 0 | [list](royalsociety-1660/CHECKED.md) |
 | 2 | [The Oxford "Holy Club": one member's week at the prisons, 25 July to 1 August 1732](holyclub-1730/chapter.md) | 1 | 8 | 3 | 3 | [list](holyclub-1730/CHECKED.md) |
-| 3 | [The Society of Arts, London: the meetings at Rawthmell's coffee-house, 22 and 29 March 1754](arts-1754/chapter.md) | 0 | 6 | 8 | 1 | [list](arts-1754/CHECKED.md) |
-| 4 | [The Lunar Society at Keir's house, July 1781](lunar-1781/chapter.md) | 1 | 9 | 4 | 1 | [list](lunar-1781/CHECKED.md) |
+| 3 | [The Society of Arts, London: the meetings at Rawthmell's coffee-house, 22 and 29 March 1754](arts-1754/chapter.md) | 0 | 6 | 7 | 2 | [list](arts-1754/CHECKED.md) |
+| 4 | [The Lunar Society at Keir's house, July 1781](lunar-1781/chapter.md) | 1 | 10 | 3 | 1 | [list](lunar-1781/CHECKED.md) |
 | 5 | [Spring Gardens, London, November 1797](anti-jacobin-1797/chapter.md) | 0 | 7 | 7 | 1 | [list](anti-jacobin-1797/CHECKED.md) |
 | 6 | [The first number of the Edinburgh Review, Edinburgh, autumn 1802](edinburgh-1802/chapter.md) | 3 | 7 | 3 | 2 | [list](edinburgh-1802/CHECKED.md) |
 | 7 | [Casa Lanfranchi, Pisa, July 1822](liberal-1822/chapter.md) | 2 | 7 | 5 | 1 | [list](liberal-1822/CHECKED.md) |
@@ -95,6 +99,11 @@ counts above. The rule for choosing it is in
 ## How to read a chapter folder
 
 - `chapter.md` is the current chapter: the history, then the driver sheet.
+- `SOURCES.md` lists the sources the chapter was written from, with a note
+  of how each was read, and those named but not opened. The lists were
+  drawn from the dossiers afterward; each entry cites the dossier line it
+  came from, and where a dossier gave no note for a source, "how read" is
+  taken from its general notes.
 - `CHECKED.md` lists the claims a fact-checker judged faithful and whose
   wording still stands, and names the passages that were **not** checked.
   A sentence not on the first list has not been shown to be checked.
@@ -109,9 +118,6 @@ counts above. The rule for choosing it is in
 The research dossiers of the chapters from 1941 onward are not
 published, because they are mostly quotation from sources still in
 copyright. Minton's 1941 never had one: it was first drafted from memory.
-
-The chapters carry no list of sources. A claim's source is named in the
-text, in `CHECKED.md`, or in the dossier.
 
 ## How this was made
 

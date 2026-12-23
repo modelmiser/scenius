@@ -1,43 +1,9 @@
 # 35 boulevard des Capucines, Paris, April 15, 1874
 
-*Version 6 (2026-12-16). Row 15, Own account, was added to the driver sheet:
-the paragraph on it was moved from "What has no row" into the sheet, unchanged
-but for its grade word; the quoted wording, now in the README, and the words
-"part sighting" were cut. Nothing else differs from version 5, whose header
-follows.*
-
-*Version 2 (2026-12-16). Draft 1 after its one fact-check (`factcheck.md`) and
-one cold read (`review.md`), corrected by cutting: where the fact-check
-faulted a claim, the claim or the faulted words were taken out, or the
-source's own words, as the fact-check read them, were put in their place. By
-the owner's delegated decisions the ruling was brought into line with the
-README (a critic's article is Record; Promotion as the README words it), two
-grades were lowered, the false anchor on the opening day was taken out, four
-passages the fact-check read at the source were put in, and a section "What
-has no row" was added. `corrections-v2.json` lists every change. No further
-check has been run; `CHECKED.md` in this folder lists the claims a check
-covers. The fact-check read the ministry pages and the four later books only
-through short relayed quotations. Version 3 (2026-12-16) is version 2 after
-one read-through (`readthrough-v2.md`), by cuts only; the cuts are at the end
-of `corrections-v2.json`. Version 4 (2026-12-16) carries the date of Leroy's
-article as reconstructed, on Duret's word of 1919 as the fact-check read it,
-in six places; nothing else was changed. Version 5 (2026-12-16), on the
-owner's delegated decision, rules the payers of the subscription inside the
-scene; three passages follow from it. Written from
-`impressionists-1874/dossier.md`, with a few passages in source words taken
-from `factcheck.md`. Evidence tags: **[D]** documented: a text of the time
-(1873 to 1877) says so, or the text is itself the evidence. **[R]**
-reconstructed: later memory, one account, inference, or a count. Remembered or
-reported speech is [R] even in quotation marks. A tag covers the sentences
-back to the tag before it. A tag says so where the source was not read as an
-image of the printed page: typed copy (a later typing), machine-read (a scan
-as a machine read it, with letters restored by the researcher where the sense
-was certain), ministry page (a present-day web page of the French Ministry of
-Culture, reporting papers, letters and newspapers that were not opened), or
-the later writer who carries it. French is quoted as the dossier prints it;
-the English after it is the researcher's translation, not the source's words.
-Philippe Burty's article in the London weekly The Academy was printed in
-English, and its words are its own.*
+*Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
+the marks used for sources and the history of this text are under "About
+this text" at the foot. Sources are listed in `SOURCES.md` and the row
+definitions are in `METHOD.md`.*
 
 Three limits apply throughout. No account of the opening day itself was
 opened, so the rooms are known only for the run of the show. No Paris daily
@@ -97,7 +63,7 @@ the sheet gives both. An outsider who carried pictures, money or word between
 the group and another body is a Connector. A critic's article is Record, not
 Promotion, unless a source shows that a member asked or paid for it. Whether a
 catalogue or a poster that the company issued is Promotion is tested against
-the README's wording: paid press coverage or a designed look.
+the method page's wording: paid press coverage or a designed look.
 
 The chapter asks three questions. First, how much of the common story does the
 record support: that these were artists the Salon had rejected, that the
@@ -576,7 +542,7 @@ in anything earlier than the web pages. [R]
 
 ## Driver sheet
 
-Rows are defined in the project `README.md`. The work is the pictures and
+Rows are defined in the project `METHOD.md`. The work is the pictures and
 prints shown. *The room* is the rooms at 35 boulevard des Capucines over the
 31 days. *The person* is one member. *The group* is the company of 1874. *The
 scene* is, by the ruling at the head of the chapter, the catalogue's
@@ -655,3 +621,48 @@ Whether the wall itself was left to lot is one of the things not settled.
 The Record row carries the limit of the chapter. The company printed who
 showed and on what terms, and critics printed what they thought of the
 pictures. Nobody whose words were opened wrote down the opening day.
+
+## About this text
+
+This is `working/chapter-v6.md` with its opening notes moved here and "the
+README" written as "the method page" (`METHOD.md`); nothing else differs.
+`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+
+*Version 6 (2026-12-16). Row 15, Own account, was added to the driver sheet:
+the paragraph on it was moved from "What has no row" into the sheet, unchanged
+but for its grade word; the quoted wording, now in the method page, and the words
+"part sighting" were cut. Nothing else differs from version 5, whose header
+follows.*
+
+*Version 2 (2026-12-16). Draft 1 after its one fact-check (`factcheck.md`) and
+one cold read (`review.md`), corrected by cutting: where the fact-check
+faulted a claim, the claim or the faulted words were taken out, or the
+source's own words, as the fact-check read them, were put in their place. By
+the owner's delegated decisions the ruling was brought into line with the
+the method page (a critic's article is Record; Promotion as the method page words it), two
+grades were lowered, the false anchor on the opening day was taken out, four
+passages the fact-check read at the source were put in, and a section "What
+has no row" was added. `corrections-v2.json` lists every change. No further
+check has been run; `CHECKED.md` in this folder lists the claims a check
+covers. The fact-check read the ministry pages and the four later books only
+through short relayed quotations. Version 3 (2026-12-16) is version 2 after
+one read-through (`readthrough-v2.md`), by cuts only; the cuts are at the end
+of `corrections-v2.json`. Version 4 (2026-12-16) carries the date of Leroy's
+article as reconstructed, on Duret's word of 1919 as the fact-check read it,
+in six places; nothing else was changed. Version 5 (2026-12-16), on the
+owner's delegated decision, rules the payers of the subscription inside the
+scene; three passages follow from it. Written from
+`impressionists-1874/dossier.md`, with a few passages in source words taken
+from `factcheck.md`. Evidence tags: **[D]** documented: a text of the time
+(1873 to 1877) says so, or the text is itself the evidence. **[R]**
+reconstructed: later memory, one account, inference, or a count. Remembered or
+reported speech is [R] even in quotation marks. A tag covers the sentences
+back to the tag before it. A tag says so where the source was not read as an
+image of the printed page: typed copy (a later typing), machine-read (a scan
+as a machine read it, with letters restored by the researcher where the sense
+was certain), ministry page (a present-day web page of the French Ministry of
+Culture, reporting papers, letters and newspapers that were not opened), or
+the later writer who carries it. French is quoted as the dossier prints it;
+the English after it is the researcher's translation, not the source's words.
+Philippe Burty's article in the London weekly The Academy was printed in
+English, and its words are its own.*

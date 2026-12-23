@@ -1,51 +1,9 @@
 # The Civic Club, New York, March 21, 1924
 
-*Version 5 (2026-12-16). The Own account cell was regraded from "present, by
-the ruling" to weak, with one sentence in the ruling's own words saying why:
-the read-through of version 3 showed that the cell counted a magazine's
-unsigned report as an insider's act against the ruling. Decided under the
-owner's "keep going" on this project's recommendation; the owner may reverse
-it. Row 15 stays. Nothing else differs from version 4, whose header follows.*
-
-*Version 4 (2026-12-16). After one read-through of version 3
-(`readthrough-v3.md`), by cuts only: twenty cuts from its list, the Terms
-grade changed from weak to absent as the reader named it, and the block
-quotations, whose line breaks an earlier script had spoiled, put back as draft
-1 had them. The read-through's first finding is NOT mended and is the owner's
-to decide: the Own account cell counts two magazines' pages as insiders' acts,
-while the ruling makes the magazines outside bodies. Nothing else differs from
-version 3, whose header follows.*
-
-*Version 3 (2026-12-16). Row 15, Own account, was added to the driver sheet:
-the paragraph on it was moved from "What has no row" into the sheet, unchanged
-but for its grade word; the quoted wording, now in the README, and the words
-"part sighting" were cut. The owner accepted the ruling of version 2 that this
-chapter meets the row's wording. Nothing else differs from version 2, whose
-header follows.*
-
-*Version 2 (2026-12-16). Draft 1 after its one fact-check (`factcheck.md`) and
-one cold read (`review.md`), corrected by cutting: where the fact-check
-faulted a claim, the claim or the faulted words were taken out, or the
-source's own words, as the fact-check read them, were put in their place, and
-the cold read's list of cuts was applied. One thing was rewritten: the ruling
-on who is inside the scene. Draft 1 sorted by race, which the pages do not
-state; it now sorts by the report's own words for members, visitors and
-guests. Two grades were changed. `corrections-v2.json` lists every change. No
-further check has been run; `CHECKED.md` in this folder lists the claims a
-check covers. Written from `harlem-1924/dossier.md`, with a few passages in
-source words taken from `factcheck.md`. Evidence tags: **[D]** documented, a
-text of the time says so, or the text is itself the evidence. **[R]**
-reconstructed: later memory, one later account, inference, or a researcher's
-count. A tag covers the sentences back to the tag before it. A bare tag means
-the passage was read on an image of the printed page. Where it was not, the
-tag says what was seen instead: a machine-read fragment (a few words of a scan
-as a machine read it), a typed-copy fragment, a web-page fragment, or the
-later writer who carries it. Each such fragment reached the researcher through
-a tool that relayed about 120 characters at a time, so it is a piece of a
-sentence and not a whole one. Speeches at the dinner are tagged "[D as report,
-R as speech]": the magazine's report is a text of the time, but what it gives
-is its own paraphrase of what was said. Spellings and printer's slips inside
-quotation marks are the source's.*
+*Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
+the marks used for sources and the history of this text are under "About
+this text" at the foot. Sources are listed in `SOURCES.md` and the row
+definitions are in `METHOD.md`.*
 
 ## What this is about
 
@@ -579,7 +537,7 @@ no support for his being there.
 
 ## Driver sheet
 
-Rows are defined in the project `README.md`. The work is the verse and prose
+Rows are defined in the project `METHOD.md`. The work is the verse and prose
 of the younger writers. *The room* is the Civic Club on 21 March 1924. *The
 group* is the Writers' Guild as the report names it. *The scene* is as ruled
 at the head of the chapter, drawn from the reports of 1924 and 1925. *The
@@ -644,3 +602,56 @@ does not show that Fauset's novel was a pretext, or that O'Neill was there.
 Density, Terms and Promotion come back weak or absent: the record of 1924
 shows an arranged evening, and says almost nothing of how the writers met day
 to day or what they held about their own work.
+
+## About this text
+
+This is `working/chapter-v5.md` with its opening notes moved here and "the
+README" written as "the method page" (`METHOD.md`); nothing else differs.
+`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+
+*Version 5 (2026-12-16). The Own account cell was regraded from "present, by
+the ruling" to weak, with one sentence in the ruling's own words saying why:
+the read-through of version 3 showed that the cell counted a magazine's
+unsigned report as an insider's act against the ruling. Decided under the
+owner's "keep going" on this project's recommendation; the owner may reverse
+it. Row 15 stays. Nothing else differs from version 4, whose header follows.*
+
+*Version 4 (2026-12-16). After one read-through of version 3
+(`readthrough-v3.md`), by cuts only: twenty cuts from its list, the Terms
+grade changed from weak to absent as the reader named it, and the block
+quotations, whose line breaks an earlier script had spoiled, put back as draft
+1 had them. The read-through's first finding is NOT mended and is the owner's
+to decide: the Own account cell counts two magazines' pages as insiders' acts,
+while the ruling makes the magazines outside bodies. Nothing else differs from
+version 3, whose header follows.*
+
+*Version 3 (2026-12-16). Row 15, Own account, was added to the driver sheet:
+the paragraph on it was moved from "What has no row" into the sheet, unchanged
+but for its grade word; the quoted wording, now in the method page, and the words
+"part sighting" were cut. The owner accepted the ruling of version 2 that this
+chapter meets the row's wording. Nothing else differs from version 2, whose
+header follows.*
+
+*Version 2 (2026-12-16). Draft 1 after its one fact-check (`factcheck.md`) and
+one cold read (`review.md`), corrected by cutting: where the fact-check
+faulted a claim, the claim or the faulted words were taken out, or the
+source's own words, as the fact-check read them, were put in their place, and
+the cold read's list of cuts was applied. One thing was rewritten: the ruling
+on who is inside the scene. Draft 1 sorted by race, which the pages do not
+state; it now sorts by the report's own words for members, visitors and
+guests. Two grades were changed. `corrections-v2.json` lists every change. No
+further check has been run; `CHECKED.md` in this folder lists the claims a
+check covers. Written from `harlem-1924/dossier.md`, with a few passages in
+source words taken from `factcheck.md`. Evidence tags: **[D]** documented, a
+text of the time says so, or the text is itself the evidence. **[R]**
+reconstructed: later memory, one later account, inference, or a researcher's
+count. A tag covers the sentences back to the tag before it. A bare tag means
+the passage was read on an image of the printed page. Where it was not, the
+tag says what was seen instead: a machine-read fragment (a few words of a scan
+as a machine read it), a typed-copy fragment, a web-page fragment, or the
+later writer who carries it. Each such fragment reached the researcher through
+a tool that relayed about 120 characters at a time, so it is a piece of a
+sentence and not a whole one. Speeches at the dinner are tagged "[D as report,
+R as speech]": the magazine's report is a text of the time, but what it gives
+is its own paraphrase of what was said. Spellings and printer's slips inside
+quotation marks are the source's.*

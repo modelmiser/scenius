@@ -1,21 +1,9 @@
 # The Lunar Society at Keir's house, July 1781
 
-*Version 4 (2026-12-21): Outside resources goes from present to strong, by the ruling on "independent" in the project
-README; nothing else differs from version 3.*
-
-*Version 3 (2026-12-19), made from draft 1 by cutting and by putting in
-sources' own words, after one fact-check, one cold read and one read-through.
-Evidence tags: **[D]** documented, a text of the time. **[R]** reconstructed:
-later memory, a memoir, an editor's narrative, inference, or the researcher's
-own count. Reported speech is [R] even in quotation marks. A tag covers the
-sentences back to the tag before it. No manuscript was read. Every letter is
-as a Victorian editor printed it, named with the year at first use: J. P.
-Muirhead (1846, 1859), Samuel Smiles (1865), Eliza Meteyard (1866), H. C.
-Bolton (1892). They cut, and Smiles set words of his own, such as "said he",
-into the letters. Bolton copied Smiles and Muirhead and is not counted as a
-second text for a letter they printed. A tag also says where words were not
-read on a full page image: small image, machine-read, second-hand (quoted by a
-later writer), or web extract.*
+*Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
+the marks used for sources and the history of this text are under "About
+this text" at the foot. Sources are listed in `SOURCES.md` and the row
+definitions are in `METHOD.md`.*
 
 ## What this is about
 
@@ -480,7 +468,7 @@ time in the dossier states the law.
 
 ## Driver sheet
 
-Rows are defined in the project `README.md`. The work is the experiments,
+Rows are defined in the project `METHOD.md`. The work is the experiments,
 questions and results that the diners brought to one another, chiefly on airs.
 *The room* is Keir's house on 2 July 1781. *The group* and *the scene* are the
 eight men placed inside by the ruling, from January 1781 to the end of 1791.
@@ -496,7 +484,7 @@ cell carries one grade: absent, weak, present, strong.
 | **Slack** | *Person:* present. Boulton, September 1781: chemistry only "now and then of a Sunday", the rest of his time taken by "cursed business". Darwin, January 1781: feared he could not come to a dinner, for a patient's children. Priestley, 1787: by agreement with his congregation his services were confined to Sundays. For Watt, Keir, Withering, Galton and Johnson no text of the time on spare hours or a living was gathered. | D, Smiles, for Boulton. D, Bolton, small image, for Darwin. D as a text of 1787, Priestley's memoir, machine-read |
 | **Rules** | *Industry:* present, effect not shown. The law on Dissenters is known here from a web extract and from Priestley's later memoir; its effect on the dinners is not shown. No outside rule on where or when the dinners were held was read. The moon and the proposed "laws and regulations" were the company's own and are not counted. | Web extract, and R, for the law |
 | **Tools** | *Scene:* present. Priestley's water-tub and mercurial tub, which Boulton set up in 1781; earthenware retorts and tubes from Wedgwood, in Priestley's letters of 1782 and 1787; Mr. Parker's glass and burning lens, by his memoir. The letters show equipment in use. That the tubs were Priestley's invention is Smiles's statement of 1865. | D, Smiles. D, Bolton, small images. R, memoir. R, Smiles, for the invention |
-| **Density** | *Scene:* weak. Places named: Soho, Harper's Hill, Barr, Lichfield and then Derby for Darwin, Kenilworth for Johnson, by Priestley's sentence. Shown: Boulton and Watt as partners in one works, by Watt's "our workmen" of July 1791; Boulton and a Galton as neighbours, by "my neighbour Galton" of March 1781. The monthly dinner was arranged and does not count by itself. | D, Muirhead 1859, for Watt. D, Smiles, for Boulton. R, Smiles, for Harper's Hill |
+| **Density** | *Scene:* present, one hand. A standing occasion: "dined together every month", near the full moon, by Priestley's sentence of 1787. Places named: Soho, Harper's Hill, Barr, Lichfield and then Derby for Darwin, Kenilworth for Johnson, by Priestley's sentence. Shown: Boulton and Watt as partners in one works, by Watt's "our workmen" of July 1791; Boulton and a Galton as neighbours, by "my neighbour Galton" of March 1781. | D, Priestley 1787, for the monthly dinner. D, Muirhead 1859, for Watt. D, Smiles, for Boulton. R, Smiles, for Harper's Hill |
 | **Filter** | *Group:* present. Level: in the group. What was good: Watt's summons of January 1781 has questions "to be determined" by the company; Priestley, April 1783, asks Watt to "convene the Club, and give me your joint opinion"; Watt, November 1783, lays a process sent by Kirwan before "our Lunar Society", who send thanks. These show a question put and an opinion asked. Beyond the group, papers went to the Royal Society. Who was good: Smeaton and Moyes were at Watt's in 1782 and Wilkinson was expected at Priestley's in 1787; how a man was let in as one of the company is shown by no text of the time read. | D, Smiles, for 1782. D, Bolton, small image, for 1787, and with Muirhead 1859 for January 1781. D, Muirhead 1846, for April 1783. D, Bolton, small image, for November 1783 |
 | **Connectors** | *Scene:* weak. Kirwan (outside), to the company: he sent a process and Watt laid it before the Society, November 1783. One text. | D, Bolton, small image |
 | **Stakes** | *Person:* present. Watt, 15 May 1784, on credit: "to have had my ideas pirated" (page image). Priestley, 22 July 1791: whether he could "collect another apparatus" was "quite uncertain", and his settling again at Birmingham uncertain "in a great measure" (small image). Each man has one text. Watt's sentence is counted in Terms too. | D, Smiles, for Watt. D, Bolton, small image, for Priestley |
@@ -554,3 +542,32 @@ letters as printed by Smiles and Bolton; R, memoir]
 
 The Record row carries the limit of the chapter. The occasion is two sentences
 that an editor printed 84 years on.
+
+## About this text
+
+This is `working/chapter-v5.md` with its opening notes moved here and "the
+README" written as "the method page" (`METHOD.md`); nothing else differs.
+`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+
+*Version 5 (2026-12-23). By the ruling of this date on Density (the method page): a meeting on a fixed
+day that recurs without a fresh summons is a standing occasion and counts. The
+Density cell is regraded from weak to present on Priestley's "every month", a
+text of 1787 already quoted in the history; one hand. Nothing else differs from version 4, whose
+header follows.*
+
+*Version 4 (2026-12-21): Outside resources goes from present to strong, by the ruling on "independent" in the project
+the method page; nothing else differs from version 3.*
+
+*Version 3 (2026-12-19), made from draft 1 by cutting and by putting in
+sources' own words, after one fact-check, one cold read and one read-through.
+Evidence tags: **[D]** documented, a text of the time. **[R]** reconstructed:
+later memory, a memoir, an editor's narrative, inference, or the researcher's
+own count. Reported speech is [R] even in quotation marks. A tag covers the
+sentences back to the tag before it. No manuscript was read. Every letter is
+as a Victorian editor printed it, named with the year at first use: J. P.
+Muirhead (1846, 1859), Samuel Smiles (1865), Eliza Meteyard (1866), H. C.
+Bolton (1892). They cut, and Smiles set words of his own, such as "said he",
+into the letters. Bolton copied Smiles and Muirhead and is not counted as a
+second text for a letter they printed. A tag also says where words were not
+read on a full page image: small image, machine-read, second-hand (quoted by a
+later writer), or web extract.*

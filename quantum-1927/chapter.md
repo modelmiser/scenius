@@ -1,33 +1,9 @@
 # The General Discussion, Brussels, October 1927
 
-*Version 8 (2026-12-16). Row 15, Own account, was added to the driver sheet:
-the paragraph on it was moved from "What has no row" into the sheet, unchanged
-but for its grade word; the quoted wording, now in the README, and the words
-"part sighting" were cut. Nothing else differs from version 7, whose header
-follows.*
-
-*Version 7 (2026-12-16). Row 14, Promotion, was added to the driver sheet: the
-paragraph on it was moved from "What has no row" into the sheet, unchanged but
-for its grade word. Nothing else differs from version 6, whose header
-follows.*
-
-*Version 6 (2026-12-16). Row 13, Terms, was added to the driver sheet: the
-paragraph on it was moved from "What has no row" into the sheet, unchanged but
-for a grade word where it had none. Nothing else differs from version 5, whose
-header follows.*
-
-*Version 5. Corrected against `factcheck-v3.md` (105 changed claims checked in
-version 4; 15 needed correction). The corrections made in this version have
-not had their own check. Version 4 was version 3 with Outside resources moved
-from "What has no row" into the driver sheet as row 12 (added to the project's
-list on 2026-12-14), and three small corrections from a read-back on
-2026-12-15. Version 3 was corrected against `factcheck-v2.md` (243 claims
-checked in version 2; 66 needed correction). Version 2 was rewritten from
-`draft-v1.md` against `factcheck.md` (191 claims, 56 needing correction; 18
-errors listed in the research file) and `review.md`, a cold reader's. Evidence
-tags: **[D]** documented, a record from the time or a strong later source says
-so. **[R]** reconstructed, resting on later memory, one account, or inference.
-Remembered speech is [R] even when the wording is exact.*
+*Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
+the marks used for sources and the history of this text are under "About
+this text" at the foot. Sources are listed in `SOURCES.md` and the row
+definitions are in `METHOD.md`.*
 
 Four limits apply throughout. First, nearly everything from the meeting
 reaches this chapter through one book: Guido Bacciagaluppi and Antony
@@ -448,7 +424,7 @@ earlier author agrees. [D that they say so.] He did not answer Kramers.
 
 ## Driver sheet
 
-Rows are defined in the project `README.md`. "The work" is a theory of how
+Rows are defined in the project `METHOD.md`. "The work" is a theory of how
 atoms and light behave. *The room* is the conference and its general
 discussion. *The scene* is the people making the theory from mid-1925 to late
 1927.
@@ -521,3 +497,38 @@ at breakfast, on the walk and at supper. [R]
 
 Tools and Slack are plain. The work needed no new device, and those of its
 makers whose posts were found held university posts.
+
+## About this text
+
+This is `working/chapter-v8.md` with its opening notes moved here and "the
+README" written as "the method page" (`METHOD.md`); nothing else differs.
+`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+
+*Version 8 (2026-12-16). Row 15, Own account, was added to the driver sheet:
+the paragraph on it was moved from "What has no row" into the sheet, unchanged
+but for its grade word; the quoted wording, now in the method page, and the words
+"part sighting" were cut. Nothing else differs from version 7, whose header
+follows.*
+
+*Version 7 (2026-12-16). Row 14, Promotion, was added to the driver sheet: the
+paragraph on it was moved from "What has no row" into the sheet, unchanged but
+for its grade word. Nothing else differs from version 6, whose header
+follows.*
+
+*Version 6 (2026-12-16). Row 13, Terms, was added to the driver sheet: the
+paragraph on it was moved from "What has no row" into the sheet, unchanged but
+for a grade word where it had none. Nothing else differs from version 5, whose
+header follows.*
+
+*Version 5. Corrected against `factcheck-v3.md` (105 changed claims checked in
+version 4; 15 needed correction). The corrections made in this version have
+not had their own check. Version 4 was version 3 with Outside resources moved
+from "What has no row" into the driver sheet as row 12 (added to the project's
+list on 2026-12-14), and three small corrections from a read-back on
+2026-12-15. Version 3 was corrected against `factcheck-v2.md` (243 claims
+checked in version 2; 66 needed correction). Version 2 was rewritten from
+`draft-v1.md` against `factcheck.md` (191 claims, 56 needing correction; 18
+errors listed in the research file) and `review.md`, a cold reader's. Evidence
+tags: **[D]** documented, a record from the time or a strong later source says
+so. **[R]** reconstructed, resting on later memory, one account, or inference.
+Remembered speech is [R] even when the wording is exact.*

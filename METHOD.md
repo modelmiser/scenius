@@ -36,6 +36,18 @@ playing, a song, a machine, a theory.
   a grade where the row's matter is by its nature earlier (the Incumbent, a
   rule already in force, a tool already in hand); the cell says "before the
   span". Later memory can carry present. Neither counts toward strong.
+- Ruled 2026-12-23, on Density. A meeting on a fixed day that recurs
+  without a fresh summons, and to which any of the group may come, is "a
+  standing occasion" and counts. A meeting called for a purpose, by summons
+  or by invitation, is arranged and does not count. Applied to the two cells
+  that had called a fixed monthly meeting arranged (`lunar-1781`, to
+  present; `prb-1849`, reason corrected, grade kept).
+- Ruled 2026-12-23, on Tools. The grade goes by the row's words "new or
+  newly affordable". An older means of copying that the group used to
+  multiply its work is entered in the cell and does not earn a grade. So
+  print leaves a literary scene absent under Tools; that is a limit of the
+  row and is said in `compare/FINDINGS.md`. Applied to the one cell graded
+  otherwise (`arts-1754`, to absent).
 - No running analogy. (The first draft used a chemistry analogy; it was
   dropped 2026-12-14 because it bent the history to fit. See
   `minton-1941/working/review.md`.)
@@ -278,8 +290,7 @@ Rules learned from errors:
 - 2026-12-16: chapters nine to twelve were started together, the short way,
   with researchers who did not see `MISFITS.md`. The ninth, the Taft High
   School field in the Bronx, June 1978, is a sample that is also a first
-  hearing in print. Its fact-check ran as a headless session
-  (`tools/headless-job.sh`) and could not open three scans.
+  hearing in print. Its fact-check could not open three scans.
 - 2026-12-16: the tenth chapter, 35 boulevard des Capucines, Paris, 1874, is
   a founding told over the month of the show, because no account of the
   opening day was opened. Its fact-check ran headless and read some sources
@@ -318,8 +329,7 @@ Rules learned from errors:
   no account of the evening written at the time was opened. It is the first
   chapter made with fifteen rows, and the first where public scans were
   fetched before the researcher was briefed. Its ruling had to be widened
-  after the cold read, by a letter of the time that names "our circle". Its
-  fact-check ran on the monthly plan after the API credit ran out.
+  after the cold read, by a letter of the time that names "our circle".
 - 2026-12-17: the fifteenth chapter, 38 Great Ormond Street, 28 March 1914
   (the Vorticists), is the first on a group that stopped soon; the fourteen
   before it are all scenes that lasted. Its occasion is a founding known from

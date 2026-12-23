@@ -1,0 +1,41 @@
+# Sources: Brook Farm, West Roxbury, April 1841
+
+Drawn from the research dossier. 'How read' is the researcher's own note.
+
+## Read
+- *Memoirs of Margaret Fuller Ossoli*, vol. II (copyright 1851; transcribed copy dated MDCCCLVII). How read: typed copy, by web relay. [dossier.md:63]
+- Hawthorne, *Passages from the American Note-Books*, vol. I. London: Smith, Elder and Co., 1868. How read: page images. [dossier.md:55]
+- the same work, vol. II, as transcribed at Project Gutenberg. How read: typed copy, by web relay. [dossier.md:56]
+- O. B. Frothingham, *George Ripley*. Boston, 1882. How read: page images; Appendix machine text only. [dossier.md:57]
+- Julian Hawthorne, *Nathaniel Hawthorne and His Wife* (1884), vol. I. How read: typed copy, by web relay. [dossier.md:64]
+- J. T. Codman, *Brook Farm: Historic and Personal Memoirs*. Boston, 1894. How read: page images; the rest machine text. [dossier.md:58]
+- Lindsay Swift, *Brook Farm: Its Members, Scholars, and Visitors*. New York, 1900. How read: page images; the rest machine text. [dossier.md:59]
+- *Love Letters of Nathaniel Hawthorne*, vol. II. Privately printed, Society of the Dofobs, Chicago, 1907. How read: page images; the rest machine text. [dossier.md:53]
+- the same, vol. I. How read: page images; the rest machine text. [dossier.md:54]
+- *Journals of Ralph Waldo Emerson*, ed. E. W. Emerson and W. E. Forbes, vol. V. How read: page images. [dossier.md:60]
+- the same, vol. VI. How read: page images; the rest machine text. [dossier.md:61]
+- *The Correspondence of Thomas Carlyle and Ralph Waldo Emerson*, vol. I, as transcribed at Project Gutenberg. How read: typed copy, by web relay. [dossier.md:62]
+- Wikipedia, "Brook Farm". How read: web relay. [dossier.md:65]
+- Mass Moments (Mass Humanities). How read: web relay. [dossier.md:66]
+
+## Named but not opened
+- Ripley's letter of 1 October 1840 and Farewell Discourse of 28 March 1841, as pamphlets. [dossier.md:491]
+- Boston newspapers of 1841. Reason: not searched. [dossier.md:492]
+- *The Dial*, October 1841 and January 1842, as printed. Reason: January piece read in Frothingham's reprint. [dossier.md:486]
+- The manuscripts of Hawthorne's letters. Reason: not sought. [dossier.md:482]
+- the letters of Sophia and Marianne Ripley. [dossier.md:490]
+- G. W. Curtis's early letters. [dossier.md:490]
+- *The Harbinger*, 1845–1849, as printed. Reason: read in Codman's reprint. [dossier.md:488]
+- Norfolk County Registry of Deeds. [dossier.md:489]
+- Hawthorne, preface to *The Blithedale Romance* (1852). Reason: not in the part relayed. [dossier.md:487]
+- Georgiana Bruce Kirby, *Years of Experience*. [dossier.md:490]
+- Amelia Russell, *Home Life of the Brook Farm Association*. [dossier.md:490]
+- George P. Bradford's reminiscences. [dossier.md:490]
+- G. W. Cooke's *John Sullivan Dwight*. [dossier.md:490]
+- Emerson's *Letters*. [dossier.md:490]
+- Emerson's "Life and Letters in New England". [dossier.md:490]
+- R. F. Metzdorf, article of 1940 on Hawthorne's suit. [dossier.md:485]
+- *The Letters, 1813–1843*, Centenary Edition of Hawthorne. Reason: in copyright. [dossier.md:483]
+- Sterling F. Delano, *Brook Farm: The Dark Side of Utopia* (2004). Reason: in copyright. [dossier.md:484]
+- Joel Myerson's Brook Farm books. Reason: in copyright. [dossier.md:484]
+- The Massachusetts Secretary of State's exhibit page on Brook Farm. Reason: page came back empty. [dossier.md:493]

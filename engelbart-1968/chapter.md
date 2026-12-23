@@ -1,38 +1,9 @@
 # San Francisco, December 9, 1968
 
-*Version 5 (2026-12-16). Row 15, Own account, was added to the driver sheet:
-the paragraph on it was moved from "What has no row" into the sheet, unchanged
-but for its grade word; the quoted wording, now in the README, and the words
-"part sighting" were cut. Nothing else differs from version 4, whose header
-follows.*
-
-*Version 2 (2026-12-16). Draft 1 after its one fact-check (`factcheck.md`) and
-one cold read (`review.md`), corrected by cutting: where the fact-check
-faulted a claim, the claim or the faulted words were taken out, or the
-source's own words, as the fact-check read them, were put in their place. By
-the owner's delegated decisions the ruling no longer says what paid the staff,
-things leased or hired are no longer counted as Outside resources, five grades
-were lowered, five passages from the stage and the conference paper that the
-fact-check confirmed were put in, and a section "What has no row" was added.
-`corrections-v2.json` lists every change. No further check has been run;
-`CHECKED.md` in this folder lists the claims a check covers. The fact-check
-could not open the laboratory's scanned reports or the *Wired* collage, so
-every claim resting on those is faithful to the dossier and no more. Version 3
-(2026-12-16) is version 2 after one read-through (`readthrough-v2.md`), by
-cuts only, with a few grade words lowered; the cuts are at the end of
-`corrections-v2.json`. Version 4 (2026-12-16) mends evidence tags that the
-cuts had left covering the wrong sentences; no sentence of the chapter was
-changed. Written from `engelbart-1968/dossier.md`, with a few passages in
-source words taken from `factcheck.md`. Evidence tags: **[D]** documented, a
-text or film of the time says so. **[R]** reconstructed: later memory, one
-account, inference, or a count made by the researcher or for this chapter.
-Remembered or reported speech is [R] even in quotation marks. A tag covers the
-sentences back to the tag before it. A tag says so where the source was not
-read as a page image: machine-read (a scan as a machine read it, with plainly
-misread letters restored by the researcher, not yet checked against the page),
-typed copy, film still, web page, or the later writer who carries it. Words
-spoken on the film are tagged [D, transcript]: as a draft transcript, typed
-later, hears the film's sound. The researcher did not hear the sound.*
+*Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
+the marks used for sources and the history of this text are under "About
+this text" at the foot. Sources are listed in `SOURCES.md` and the row
+definitions are in `METHOD.md`.*
 
 Three limits apply throughout. The stage is known from the laboratory's own
 film and a draft transcript of its sound. The hall is known from two
@@ -553,7 +524,7 @@ session ended.
 
 ## Driver sheet
 
-Rows are defined in the project `README.md`. The work is the laboratory's
+Rows are defined in the project `METHOD.md`. The work is the laboratory's
 system and the way of working that went with it. *The room* is the session of
 9 December 1968. *The group* and *the scene* are the same here: the
 laboratory's staff, as ruled at the head of the chapter. *The person* is
@@ -622,3 +593,43 @@ laboratory alone.
 The Record row carries the limit of the chapter. The session is known because
 the laboratory filmed its own screen and wrote its own reports, and no
 outsider's account of the hall was read.
+
+## About this text
+
+This is `working/chapter-v5.md` with its opening notes moved here and "the
+README" written as "the method page" (`METHOD.md`); nothing else differs.
+`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+
+*Version 5 (2026-12-16). Row 15, Own account, was added to the driver sheet:
+the paragraph on it was moved from "What has no row" into the sheet, unchanged
+but for its grade word; the quoted wording, now in the method page, and the words
+"part sighting" were cut. Nothing else differs from version 4, whose header
+follows.*
+
+*Version 2 (2026-12-16). Draft 1 after its one fact-check (`factcheck.md`) and
+one cold read (`review.md`), corrected by cutting: where the fact-check
+faulted a claim, the claim or the faulted words were taken out, or the
+source's own words, as the fact-check read them, were put in their place. By
+the owner's delegated decisions the ruling no longer says what paid the staff,
+things leased or hired are no longer counted as Outside resources, five grades
+were lowered, five passages from the stage and the conference paper that the
+fact-check confirmed were put in, and a section "What has no row" was added.
+`corrections-v2.json` lists every change. No further check has been run;
+`CHECKED.md` in this folder lists the claims a check covers. The fact-check
+could not open the laboratory's scanned reports or the *Wired* collage, so
+every claim resting on those is faithful to the dossier and no more. Version 3
+(2026-12-16) is version 2 after one read-through (`readthrough-v2.md`), by
+cuts only, with a few grade words lowered; the cuts are at the end of
+`corrections-v2.json`. Version 4 (2026-12-16) mends evidence tags that the
+cuts had left covering the wrong sentences; no sentence of the chapter was
+changed. Written from `engelbart-1968/dossier.md`, with a few passages in
+source words taken from `factcheck.md`. Evidence tags: **[D]** documented, a
+text or film of the time says so. **[R]** reconstructed: later memory, one
+account, inference, or a count made by the researcher or for this chapter.
+Remembered or reported speech is [R] even in quotation marks. A tag covers the
+sentences back to the tag before it. A tag says so where the source was not
+read as a page image: machine-read (a scan as a machine read it, with plainly
+misread letters restored by the researcher, not yet checked against the page),
+typed copy, film still, web page, or the later writer who carries it. Words
+spoken on the film are tagged [D, transcript]: as a draft transcript, typed
+later, hears the film's sound. The researcher did not hear the sound.*

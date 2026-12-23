@@ -1,48 +1,9 @@
 # Taft High School field, the Bronx, June 1978
 
-*Version 6 (2026-12-17). On the owner's decision that the README's wording for
-the Slack row holds in every chapter, what members' families gave or lent was
-moved from the Slack cell to the Outside resources cell, and the ruling was
-reworded to match. No grade was changed: both cells stay weak, and the family
-items rest on later memory only. Nothing else differs from version 5, whose
-header follows.*
-
-*Version 5 (2026-12-16). Row 15, Own account, was added to the driver sheet:
-the paragraph on it was moved from "What has no row" into the sheet, unchanged
-but for its grade word; the quoted wording, now in the README, and the words
-"part sighting" were cut. Nothing else differs from version 4, whose header
-follows.*
-
-*Version 2 (2026-12-16). Draft 1 after its one fact-check (`factcheck.md`) and
-one cold read (`review.md`), corrected by cutting: where the fact-check
-faulted a claim, the claim or the faulted words were taken out, or the
-source's own words, as the fact-check read them, were put in their place. By
-the owner's delegated decisions the ruling was brought into line with the
-README (things hired or bought are not Outside resources; Promotion as the
-README words it), six grades were lowered, the occasion is said to be also a
-first hearing in print, and a section "What has no row" was added.
-`corrections-v2.json` lists every change. No further check has been run;
-`CHECKED.md` in this folder lists the claims a check covers. The fact-check
-could not open the *Billboard* scans or one magazine, and checked web pages by
-matching strings, not by reading them. Version 3 (2026-12-16) is version 2
-after one read-through (`readthrough-v2.md`), by cuts only, the sentence on a
-first hearing in print taken out again; the cuts are at the end of
-`corrections-v2.json`. Version 4 (2026-12-16) mends evidence tags that the
-cuts had left covering the wrong sentences; no sentence of the chapter was
-changed. Written from `bronx-1978/dossier.md`, with a few passages in source
-words taken from `factcheck.md`. Evidence tags: **[D]** documented: a text or
-object of the time (1971 to 1979) says so, or the text is itself the evidence.
-**[R]** reconstructed: later memory, one account, inference, or the
-researcher's own count. Remembered speech is [R] even in quotation marks. What
-a paper of 1978 or 1979 printed someone as saying is [D] as that paper's
-report; the earlier fact it speaks of is [R]. A tag covers the sentences back
-to the tag before it. A bare tag means the researcher read the words from an
-image of the printed page. Otherwise the tag says how they were read:
-machine-read, typed copy (a later typing by the publisher), web page, or the
-cataloguer who carries them. *As Christie's gives it* means the words of an
-auction house's sale catalogue of 2022; the researcher saw none of the objects
-it describes and no picture of one. Spellings inside quotation marks are the
-sources'.*
+*Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
+the marks used for sources and the history of this text are under "About
+this text" at the foot. Sources are listed in `SOURCES.md` and the row
+definitions are in `METHOD.md`.*
 
 Three limits apply throughout. Almost everything tagged [D] comes from four
 articles: two dated 1 July 1978, by two reporters who made one trip together,
@@ -94,7 +55,7 @@ source draws one. What follows is this project's ruling, not any source's.
 Inside the scene are the people shown, by a text of 1978 or 1979 or by their
 own later account, to have given, played, spoken at, danced at or kept the
 door of these Bronx parties, as persons. What a member's family gave or lent,
-such as equipment or a loan, goes under Outside resources, by the README's
+such as equipment or a loan, goes under Outside resources, by the method page's
 wording for the Slack row: a family is a party outside the scene. Outside also
 is every body as a body: schools, the city and its housing authority, clubs as
 businesses, record shops, record companies, newspapers and the trade press.
@@ -519,7 +480,7 @@ jockeys their records, and a trade paper wrote about them. [D]
 
 ## Driver sheet
 
-Rows are defined in the project `README.md`. The work is the playing of breaks
+Rows are defined in the project `METHOD.md`. The work is the playing of breaks
 for dancers, and the talk and dancing that went with it. *The room* is the
 Taft High School field on a Friday evening in June 1978. *The group* is Herc
 and his helpers. *The scene* is as ruled at the head of the chapter. *The
@@ -589,3 +550,53 @@ that may carry it earlier were not opened.
 The Record row carries the limit of the chapter. What is known of the evening
 is three sentences by a young reporter, and how he came to be there is told
 two ways in his own later accounts.
+
+## About this text
+
+This is `working/chapter-v6.md` with its opening notes moved here and "the
+README" written as "the method page" (`METHOD.md`); nothing else differs.
+`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+
+*Version 6 (2026-12-17). On the owner's decision that the method page's wording for
+the Slack row holds in every chapter, what members' families gave or lent was
+moved from the Slack cell to the Outside resources cell, and the ruling was
+reworded to match. No grade was changed: both cells stay weak, and the family
+items rest on later memory only. Nothing else differs from version 5, whose
+header follows.*
+
+*Version 5 (2026-12-16). Row 15, Own account, was added to the driver sheet:
+the paragraph on it was moved from "What has no row" into the sheet, unchanged
+but for its grade word; the quoted wording, now in the method page, and the words
+"part sighting" were cut. Nothing else differs from version 4, whose header
+follows.*
+
+*Version 2 (2026-12-16). Draft 1 after its one fact-check (`factcheck.md`) and
+one cold read (`review.md`), corrected by cutting: where the fact-check
+faulted a claim, the claim or the faulted words were taken out, or the
+source's own words, as the fact-check read them, were put in their place. By
+the owner's delegated decisions the ruling was brought into line with the
+the method page (things hired or bought are not Outside resources; Promotion as the
+the method page words it), six grades were lowered, the occasion is said to be also a
+first hearing in print, and a section "What has no row" was added.
+`corrections-v2.json` lists every change. No further check has been run;
+`CHECKED.md` in this folder lists the claims a check covers. The fact-check
+could not open the *Billboard* scans or one magazine, and checked web pages by
+matching strings, not by reading them. Version 3 (2026-12-16) is version 2
+after one read-through (`readthrough-v2.md`), by cuts only, the sentence on a
+first hearing in print taken out again; the cuts are at the end of
+`corrections-v2.json`. Version 4 (2026-12-16) mends evidence tags that the
+cuts had left covering the wrong sentences; no sentence of the chapter was
+changed. Written from `bronx-1978/dossier.md`, with a few passages in source
+words taken from `factcheck.md`. Evidence tags: **[D]** documented: a text or
+object of the time (1971 to 1979) says so, or the text is itself the evidence.
+**[R]** reconstructed: later memory, one account, inference, or the
+researcher's own count. Remembered speech is [R] even in quotation marks. What
+a paper of 1978 or 1979 printed someone as saying is [D] as that paper's
+report; the earlier fact it speaks of is [R]. A tag covers the sentences back
+to the tag before it. A bare tag means the researcher read the words from an
+image of the printed page. Otherwise the tag says how they were read:
+machine-read, typed copy (a later typing by the publisher), web page, or the
+cataloguer who carries them. *As Christie's gives it* means the words of an
+auction house's sale catalogue of 2022; the researcher saw none of the objects
+it describes and no picture of one. Spellings inside quotation marks are the
+sources'.*

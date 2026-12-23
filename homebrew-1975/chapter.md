@@ -1,32 +1,9 @@
 # Wednesday Night in Gordon French's Garage, 1975
 
-*Version 8 (2026-12-16). Row 15, Own account, was added to the driver sheet:
-the paragraph on it was moved from "What has no row" into the sheet, unchanged
-but for its grade word; the quoted wording, now in the README, and the words
-"part sighting" were cut. Nothing else differs from version 7, whose header
-follows.*
-
-*Version 7 (2026-12-16). Row 14, Promotion, was added to the driver sheet: the
-paragraph on it was moved from "What has no row" into the sheet, unchanged but
-for its grade word. Nothing else differs from version 6, whose header
-follows.*
-
-*Version 6 (2026-12-16). Row 13, Terms, was added to the driver sheet: the
-paragraph on it was moved from "What has no row" into the sheet, unchanged but
-for a grade word where it had none. Nothing else differs from version 5, whose
-header follows.*
-
-*Version 5. Corrected against `factcheck-v3.md` (86 new or changed claims
-checked in version 4; 17 overstated, and eight facts found only in the driver
-sheet). The wording new in this version has not had its own check. Version 4
-was version 3 with one change: Outside resources, formerly under "What has no
-row", is now row 12 of the driver sheet (added to the project's list on
-2026-12-14). Version 3 was corrected against `factcheck-v2.md` (154 claims
-checked in version 2; 38 needed correction). Version 3's new wording has not
-had its own check. Evidence tags: **[D]** documented, a record from the time
-or a strong later source says so. **[R]** reconstructed, resting on later
-memory, one account, or inference. Remembered speech and later memoir are [R]
-even when the wording is exact.*
+*Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
+the marks used for sources and the history of this text are under "About
+this text" at the foot. Sources are listed in `SOURCES.md` and the row
+definitions are in `METHOD.md`.*
 
 Three limits apply throughout. First, the four books that carry the usual
 story of this night (Levy's *Hackers*, Freiberger and Swaine's *Fire in the
@@ -428,7 +405,7 @@ show a design begun that week.
 
 ## Driver sheet
 
-Rows are defined in the project `README.md`. "The work" here is making a
+Rows are defined in the project `METHOD.md`. "The work" here is making a
 computer that one person could own and use. Because the night was a founding,
 most rows are filled from the months after it. Each cell says which.
 
@@ -495,3 +472,37 @@ and a workshop. [R] What the record from the time shows is that the meeting
 put 32 people in one room, and that by May the club had fixed the room and the
 day. [D] Most rows about how the club worked are filled from April 1975 or
 later.
+
+## About this text
+
+This is `working/chapter-v8.md` with its opening notes moved here and "the
+README" written as "the method page" (`METHOD.md`); nothing else differs.
+`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+
+*Version 8 (2026-12-16). Row 15, Own account, was added to the driver sheet:
+the paragraph on it was moved from "What has no row" into the sheet, unchanged
+but for its grade word; the quoted wording, now in the method page, and the words
+"part sighting" were cut. Nothing else differs from version 7, whose header
+follows.*
+
+*Version 7 (2026-12-16). Row 14, Promotion, was added to the driver sheet: the
+paragraph on it was moved from "What has no row" into the sheet, unchanged but
+for its grade word. Nothing else differs from version 6, whose header
+follows.*
+
+*Version 6 (2026-12-16). Row 13, Terms, was added to the driver sheet: the
+paragraph on it was moved from "What has no row" into the sheet, unchanged but
+for a grade word where it had none. Nothing else differs from version 5, whose
+header follows.*
+
+*Version 5. Corrected against `factcheck-v3.md` (86 new or changed claims
+checked in version 4; 17 overstated, and eight facts found only in the driver
+sheet). The wording new in this version has not had its own check. Version 4
+was version 3 with one change: Outside resources, formerly under "What has no
+row", is now row 12 of the driver sheet (added to the project's list on
+2026-12-14). Version 3 was corrected against `factcheck-v2.md` (154 claims
+checked in version 2; 38 needed correction). Version 3's new wording has not
+had its own check. Evidence tags: **[D]** documented, a record from the time
+or a strong later source says so. **[R]** reconstructed, resting on later
+memory, one account, or inference. Remembered speech and later memoir are [R]
+even when the wording is exact.*

@@ -1,24 +1,9 @@
 # The Oxford "Holy Club": one member's week at the prisons, 25 July to 1 August 1732
 
-*Version 3 (2026-12-22), made from draft 1 by cuts, source words and regraded
-cells after one fact-check, one cold read and one read-through. The draft was
-written from `holyclub-1730/dossier.md`; the words put in here from Tyerman's
-pp. 14, 28, 29 and 158 and from Curnock's pp. 90, 94 and 97 and from
-Whitehead's p. 247 were read on those pages; Whitefield's clause on who
-attended and Gambold's "slow in coming" were taken from the fact-check's
-quotation of their pages. Evidence tags: **[D]** documented, a text of the
-time says so. **[R]** reconstructed: later memory, one account, an editor's
-word, inference, or the researcher's count or reading. Reported speech is [R]
-even in quotation marks. A tag covers the sentences back to the tag before it.
-It names whose hand the text is, its year, and the print it was read in: C
-1909 (Curnock's edition of Wesley's Journal), T 1873 (Tyerman, *The Oxford
-Methodists*), TL 1872 and TS 1866 (Tyerman's lives of John Wesley and of his
-father), WH (Whitehead's *Life* of Wesley, 1793, in an American reprint), P
-1738 (the pamphlet *The Oxford Methodists*, third edition), W 1740
-(Whitefield's *Short Account*), SH 1765 (Wesley's *Short History of
-Methodism*). These were read on images of the page unless the tag says "mr"
-(machine-read, not compared with the page), "faint" or "web page". Dates are
-Old Style. Days of the week are the researcher's arithmetic.*
+*Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
+the marks used for sources and the history of this text are under "About
+this text" at the foot. Sources are listed in `SOURCES.md` and the row
+definitions are in `METHOD.md`.*
 
 One limit applies throughout. Nearly all the record is the group's own, and
 most texts of the time were read in a Methodist editor's print of 1793,
@@ -442,7 +427,7 @@ tasting no food whatever, till three o'clock in the afternoon." [R, T 1873]
 
 ## Driver sheet
 
-Rows are defined in the project `README.md`. The work is a way of living by
+Rows are defined in the project `METHOD.md`. The work is a way of living by
 rule and what the group did with it: the meetings, the weekly sacrament, the
 fasts, the visiting and teaching. *The group* is the persons inside by the
 ruling. *The scene* is that group at Oxford within the span, November 1729 to
@@ -512,3 +497,29 @@ One row is strong, Outside resources: Wesley and Clayton, two members, each
 say that money came from outside the group. Both hands are inside it, and the
 sums are small. Slack, Density, Connectors and Place were not tested for
 strong by the fact-check, and are left at present.
+
+## About this text
+
+This is `working/chapter-v3.md` with its opening notes moved here and "the
+README" written as "the method page" (`METHOD.md`); nothing else differs.
+`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+
+*Version 3 (2026-12-22), made from draft 1 by cuts, source words and regraded
+cells after one fact-check, one cold read and one read-through. The draft was
+written from `holyclub-1730/dossier.md`; the words put in here from Tyerman's
+pp. 14, 28, 29 and 158 and from Curnock's pp. 90, 94 and 97 and from
+Whitehead's p. 247 were read on those pages; Whitefield's clause on who
+attended and Gambold's "slow in coming" were taken from the fact-check's
+quotation of their pages. Evidence tags: **[D]** documented, a text of the
+time says so. **[R]** reconstructed: later memory, one account, an editor's
+word, inference, or the researcher's count or reading. Reported speech is [R]
+even in quotation marks. A tag covers the sentences back to the tag before it.
+It names whose hand the text is, its year, and the print it was read in: C
+1909 (Curnock's edition of Wesley's Journal), T 1873 (Tyerman, *The Oxford
+Methodists*), TL 1872 and TS 1866 (Tyerman's lives of John Wesley and of his
+father), WH (Whitehead's *Life* of Wesley, 1793, in an American reprint), P
+1738 (the pamphlet *The Oxford Methodists*, third edition), W 1740
+(Whitefield's *Short Account*), SH 1765 (Wesley's *Short History of
+Methodism*). These were read on images of the page unless the tag says "mr"
+(machine-read, not compared with the page), "faint" or "web page". Dates are
+Old Style. Days of the week are the researcher's arithmetic.*

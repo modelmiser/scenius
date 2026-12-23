@@ -1,6 +1,6 @@
 # Checked claims: Newman Street 1849
 
-Built by `tools/build_checked.py` from the fact-check files, against `chapter-v4.md`.
+Built by `tools/build_checked.py` from the fact-check files, against `chapter-v5.md`.
 Do not edit by hand; run the script again after any change to the chapter.
 
 What is on this list: each row a fact-checker judged faithful, where the words the
@@ -161,31 +161,40 @@ stands in the current chapter. No check covers it. Listed from
 20. R for the reason and the promise of secrecy
 21. *Industry:* present, effect not shown. Terms of outside bodies: the ten per cent on the entire sale of the magazine that the publishers asked;
 22. \| **Tools** \| *Group:* absent.
-23. *Scene:* weak. Span: central London. Two large evenings on 10 and 11 January 1850; by the memoir, few days in a year without two or more members together. Those two evenings and the monthly meetings were arranged.
-24. Membership
-25. Conscience: Collinson's letter of resignation.
-26. The printers carried numbers 3 and 4 at their own risk; George Tupper later found himself "a clear loser by some £30", on which numbers the journal does not say. Deverell, a proprietor in numbers 1 and 2, "paid when the time came"; the sum is not given. From families:
-27. D for the guinea and the journal rule.
-28. ## What has no row One thing is logged in the project's `MISFITS.md` as mattering in other chapters and having no row. The verdict here was added after the fact-check. It is this project's. **A gap the supplier left.** Not found. No supplier is shown failing to deliver something that people in the scene then made. ## What the sheet shows
-29. The printers carried the next two at their own risk.
-30. through newspapers. [D]
-31. *Version 3 (2026-12-17). Draft 1 after
-32. and four grades were changed (Incumbent and Density down to weak, after the fact-check; Rules and Tools as the first cold reader named them). A section "What has no row" was added. Version 3 applies the cuts of the one read-through of version 2 (`readthrough-v2.md`) and mends one sentence that version 2 had made false. Promotion stays weak: the two readers differed on it.
-33. was a student at the Academy.
-34. The back wrapper
-35. The journal for those days says that a printer
-36. On 27 December the journal says of William Rossetti's own review: "The latter however is still, after all my reductions, too long,
-37. An article in the second number, of February 1850, which Stephens signed "John Seward", speaks of
-38. . Hunt's "frivolous
-39. D for the hanging and the relief. R for Hunt
-40. *Group:* weak. A look
-41. the printers'. \| D for the wrapper
-42. R for the initials on the pictures
-43. *Version 4 (2026-12-17). Added, on the owner's decision, and not by cutting: four passages on what the pictures were like and how the press took them (William Rossetti's preface of 1899 on what the first four hated and wanted, and on Raphael; *The Guardian* of August 1850; *The Times* of 7 May 1851), and the journal's entry of 15 December 1849 on Stephens's objection to his name being printed. Each was read on the page image before it was written in. The two newspapers are read as later reprints, and the tags say so. No grade was changed. No reader has read this version. Nothing else differs from version 3, whose header follows.* *Version 3 (2026-12-17). Draft 1 after
-44. encourage and enforce an entire adherence to the simplicity of nature". [D] William Rossetti, in his preface of 1899, wrote of Hunt, Millais, Dante Rossetti and Woolner in 1848: "They hated those forms of execution which are merely smooth and prettyish, and those which, pretending to mastery, are nothing better than slovenly and slapdash, or what the P.R.B.'s called 'sloshy.'" And of what they wanted: "Nature was to be their one or their paramount storehouse of materials for objects to be represented; the study of her was to be deep, and the representation (at any rate in the earlier stages of self-discipline and work) in the highest degree exact". [R]
-45. surpassed even Raphael himself!" [D] William Rossetti wrote in the preface of 1899: "It would be a mistake to suppose, because they called themselves Præraphaelites, that they seriously disliked the works produced by Raphael; but they disliked the works produced by Raphael's uninspired satellites". [R]
-46. The question of names had come up four days before. The journal for Saturday 15 December has: "An objection was raised by Stephens to the publication of his name, and it was arranged that the question should be submitted to the arbitration of the P.R.B." [D] The entry for the 19th, as printed, does not mention that objection. Then the names. "It was proposed by Woolner,
-47. The papers of 1850 were not read for this chapter. One notice of that year can be read because William Rossetti reprinted it in his preface. *The Guardian*, in August 1850, noticing the magazine after its four numbers, spoke of "the Pre-Raffaelle Brethren, whose paintings have attracted this year a more than ordinary quantity of attention, and an amount of praise and blame perhaps equally extravagant." Further on it says: "Here, at last, we have a *school*, ignorant it may be, conceited possibly, as yet with but vague and unrealised objects, but working together with a common purpose, according to certain admitted principles, and looking to one another for help and sympathy." [D, as William Rossetti reprinted it] On 7 May 1851 *The Times* wrote: "We cannot censure at present as amply or as strongly as we desire to do, that strange disorder of the mind or the eyes which continues to rage with unabated absurdity among a class of juvenile artists who style themselves P.R.B., which, being interpreted, means *Pre-Raphael-brethren*. Their faith seems to consist in an absolute contempt for perspective and the known laws of light and shade, an aversion to beauty in every shape, and a singular devotion to the minute accidents of their subjects, including, or rather seeking out, every excess of sharpness and deformity." [D, as Hunt reprinted it]
-48. Standing: the names withheld; four days before the vote Stephens had objected to his own name being printed; the reason was guessed later. \| D for Rossetti, Millais, Collinson and Stephens. R for the reason \|
+23. Membership
+24. Conscience: Collinson's letter of resignation.
+25. The printers carried numbers 3 and 4 at their own risk; George Tupper later found himself "a clear loser by some £30", on which numbers the journal does not say. Deverell, a proprietor in numbers 1 and 2, "paid when the time came"; the sum is not given. From families:
+26. D for the guinea and the journal rule.
+27. ## What has no row One thing is logged in the project's `MISFITS.md` as mattering in other chapters and having no row. The verdict here was added after the fact-check. It is this project's. **A gap the supplier left.** Not found. No supplier is shown failing to deliver something that people in the scene then made. ## What the sheet shows
+28. The printers carried the next two at their own risk.
+29. through newspapers. [D]
+30. *Version 3 (2026-12-17). Draft 1 after
+31. and four grades were changed (Incumbent and Density down to weak, after the fact-check; Rules and Tools as the first cold reader named them). A section "What has no row" was added. Version 3 applies the cuts of the one read-through of version 2 (`readthrough-v2.md`) and mends one sentence that version 2 had made false. Promotion stays weak: the two readers differed on it.
+32. was a student at the Academy.
+33. The back wrapper
+34. The journal for those days says that a printer
+35. On 27 December the journal says of William Rossetti's own review: "The latter however is still, after all my reductions, too long,
+36. An article in the second number, of February 1850, which Stephens signed "John Seward", speaks of
+37. . Hunt's "frivolous
+38. D for the hanging and the relief. R for Hunt
+39. *Group:* weak. A look
+40. the printers'. \| D for the wrapper
+41. R for the initials on the pictures
+42. *Version 4 (2026-12-17). Added, on the owner's decision, and not by cutting: four passages on what the pictures were like and how the press took them (William Rossetti's preface of 1899 on what the first four hated and wanted, and on Raphael; *The Guardian* of August 1850; *The Times* of 7 May 1851), and the journal's entry of 15 December 1849 on Stephens's objection to his name being printed. Each was read on the page image before it was written in. The two newspapers are read as later reprints, and the tags say so. No grade was changed. No reader has read this version. Nothing else differs from version 3, whose header follows.* *Version 3 (2026-12-17). Draft 1 after
+43. encourage and enforce an entire adherence to the simplicity of nature". [D] William Rossetti, in his preface of 1899, wrote of Hunt, Millais, Dante Rossetti and Woolner in 1848: "They hated those forms of execution which are merely smooth and prettyish, and those which, pretending to mastery, are nothing better than slovenly and slapdash, or what the P.R.B.'s called 'sloshy.'" And of what they wanted: "Nature was to be their one or their paramount storehouse of materials for objects to be represented; the study of her was to be deep, and the representation (at any rate in the earlier stages of self-discipline and work) in the highest degree exact". [R]
+44. surpassed even Raphael himself!" [D] William Rossetti wrote in the preface of 1899: "It would be a mistake to suppose, because they called themselves Præraphaelites, that they seriously disliked the works produced by Raphael; but they disliked the works produced by Raphael's uninspired satellites". [R]
+45. The question of names had come up four days before. The journal for Saturday 15 December has: "An objection was raised by Stephens to the publication of his name, and it was arranged that the question should be submitted to the arbitration of the P.R.B." [D] The entry for the 19th, as printed, does not mention that objection. Then the names. "It was proposed by Woolner,
+46. The papers of 1850 were not read for this chapter. One notice of that year can be read because William Rossetti reprinted it in his preface. *The Guardian*, in August 1850, noticing the magazine after its four numbers, spoke of "the Pre-Raffaelle Brethren, whose paintings have attracted this year a more than ordinary quantity of attention, and an amount of praise and blame perhaps equally extravagant." Further on it says: "Here, at last, we have a *school*, ignorant it may be, conceited possibly, as yet with but vague and unrealised objects, but working together with a common purpose, according to certain admitted principles, and looking to one another for help and sympathy." [D, as William Rossetti reprinted it] On 7 May 1851 *The Times* wrote: "We cannot censure at present as amply or as strongly as we desire to do, that strange disorder of the mind or the eyes which continues to rage with unabated absurdity among a class of juvenile artists who style themselves P.R.B., which, being interpreted, means *Pre-Raphael-brethren*. Their faith seems to consist in an absolute contempt for perspective and the known laws of light and shade, an aversion to beauty in every shape, and a singular devotion to the minute accidents of their subjects, including, or rather seeking out, every excess of sharpness and deformity." [D, as Hunt reprinted it]
+47. Standing: the names withheld; four days before the vote Stephens had objected to his own name being printed; the reason was guessed later. \| D for Rossetti, Millais, Collinson and Stephens. R for the reason \|
 
-Listed: 48. Replacements that only removed text: 14. No longer in the chapter as applied: 10.
+Listed: 47. Replacements that only removed text: 14. No longer in the chapter as applied: 11.
+
+## Not checked: wording put in after the fact-check
+
+Each passage below replaced an earlier one after the last fact-check and still
+stands in the current chapter. No check covers it. Listed from
+`corrections-v5.json`, the replacements as they were applied.
+
+48. new
+
+Listed: 48. Replacements that only removed text: 14. No longer in the chapter as applied: 11.

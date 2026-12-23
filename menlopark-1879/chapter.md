@@ -1,21 +1,9 @@
 # Edison's laboratory, Menlo Park, New Jersey: the night of 21-22 October 1879
 
-*Version 3 (2026-12-20), made from draft 1 by cuts and source words after one
-fact-check, one cold read and one read-through. The draft was written from
-`menlopark-1879/dossier.md`; three wordings added since are from the
-fact-check. Evidence tags: **[D]** documented, a text of the time says so, or
-the text is itself the evidence. **[R]** reconstructed: later memory, one
-account, a modern editor's statement, inference, or a count. Reported speech
-is [R] even in quotation marks. A tag covers the sentences back to the tag
-before it. A tag also says whose hand the text is: LAB (a member of the
-laboratory, or a text it supplied or certified), BACKER, OUTSIDE (a hand of
-the time that was neither), EDITORS (the modern editors of The Papers of
-Thomas A. Edison). It says so where the source was not read as a page image:
-typed copy (the editors' typed transcription of a manuscript), machine-read,
-or relayed (known only through another's report). "Not re-read" means the
-words were copied at a first reading and not compared with the source again.
-"DM" is the biography by F. L. Dyer and T. C. Martin, Edison: His Life and
-Inventions, of 1910, read in a printing of 1929.*
+*Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
+the marks used for sources and the history of this text are under "About
+this text" at the foot. Sources are listed in `SOURCES.md` and the row
+definitions are in `METHOD.md`.*
 
 Two limits apply throughout. Most of the record is the laboratory's own or was
 supplied by it: its notebooks, a member's letters home, a member's magazine
@@ -472,7 +460,7 @@ the time in his new invention." [D, OUTSIDE, after the span, not re-read]
 
 ## Driver sheet
 
-Rows are defined in the project `README.md`. The work is the carbon lamp and
+Rows are defined in the project `METHOD.md`. The work is the carbon lamp and
 what was needed to run it. *The room* is the laboratory on the night of 21-22
 October 1879. *The group* is the laboratory's men. *The scene* is as ruled at
 the head of the chapter, from 15 November 1878 to 31 December 1879. *The
@@ -535,3 +523,26 @@ facts; D, LAB; both after the span] The forty hours of the usual telling are
 the biography's, of 1910. [R, DM]
 
 No row is strong.
+
+## About this text
+
+This is `working/chapter-v3.md` with its opening notes moved here and "the
+README" written as "the method page" (`METHOD.md`); nothing else differs.
+`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+
+*Version 3 (2026-12-20), made from draft 1 by cuts and source words after one
+fact-check, one cold read and one read-through. The draft was written from
+`menlopark-1879/dossier.md`; three wordings added since are from the
+fact-check. Evidence tags: **[D]** documented, a text of the time says so, or
+the text is itself the evidence. **[R]** reconstructed: later memory, one
+account, a modern editor's statement, inference, or a count. Reported speech
+is [R] even in quotation marks. A tag covers the sentences back to the tag
+before it. A tag also says whose hand the text is: LAB (a member of the
+laboratory, or a text it supplied or certified), BACKER, OUTSIDE (a hand of
+the time that was neither), EDITORS (the modern editors of The Papers of
+Thomas A. Edison). It says so where the source was not read as a page image:
+typed copy (the editors' typed transcription of a manuscript), machine-read,
+or relayed (known only through another's report). "Not re-read" means the
+words were copied at a first reading and not compared with the source again.
+"DM" is the biography by F. L. Dyer and T. C. Martin, Edison: His Life and
+Inventions, of 1910, read in a printing of 1929.*

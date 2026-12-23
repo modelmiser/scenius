@@ -2,14 +2,14 @@
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | royalsociety-1660 (v6) | w | w | P | P | P | P | S | P | P | w | P | P | P | w | w | 1 | 9 | 5 | 0 | 0 |
 | holyclub-1730 (v3) | P | w | P | P | a | P | w | P | P | P | P | S | a | a | w | 1 | 8 | 3 | 3 | 0 |
-| arts-1754 (v3) | P | w | P | a | w | w | P | P | w | P | P | w | w | w | w | 0 | 6 | 8 | 1 | 0 |
-| lunar-1781 (v4) | w | w | P | P | P | w | P | w | P | P | P | S | P | a | P | 1 | 9 | 4 | 1 | 0 |
+| arts-1754 (v4) | P | w | P | a | a | w | P | P | w | P | P | w | w | w | w | 0 | 6 | 7 | 2 | 0 |
+| lunar-1781 (v5) | w | w | P | P | P | P | P | w | P | P | P | S | P | a | P | 1 | 10 | 3 | 1 | 0 |
 | anti-jacobin-1797 (v3) | P | P | w | P | a | P | P | P | w | P | w | w | w | w | w | 0 | 7 | 7 | 1 | 0 |
 | edinburgh-1802 (v6) | P | P | w | P | a | w | P | P | S | S | P | P | S | a | w | 3 | 7 | 3 | 2 | 0 |
 | liberal-1822 (v3) | P | w | P | P | a | P | w | P | S | P | P | w | S | w | w | 2 | 7 | 5 | 1 | 0 |
 | transcendental-1836 (v4) | S | P | w | w | a | w | w | P | S | P | P | w | a | w | P | 2 | 5 | 6 | 2 | 0 |
 | brookfarm-1841 (v3) | P | w | w | P | a | P | w | P | P | P | P | P | P | a | P | 0 | 10 | 3 | 2 | 0 |
-| prb-1849 (v4) | w | w | P | P | a | w | P | P | P | P | P | P | w | w | P | 0 | 9 | 5 | 1 | 0 |
+| prb-1849 (v5) | w | w | P | P | a | w | P | P | P | P | P | P | w | w | P | 0 | 9 | 5 | 1 | 0 |
 | alpineclub-1857 (v3) | w | w | P | P | w | P | P | P | w | P | P | w | w | a | P | 0 | 8 | 6 | 1 | 0 |
 | impressionists-1874 (v6) | P | w | w | P | w | w | P | P | P | S | P | w | P | w | w | 1 | 7 | 7 | 0 | 0 |
 | menlopark-1879 (v3) | P | w | a | P | P | w | w | P | P | P | P | P | P | w | w | 0 | 9 | 5 | 1 | 0 |
@@ -39,8 +39,8 @@
 | Shelter | 0 | 3 | 23 | 4 | 0 |
 | Slack | 0 | 15 | 13 | 2 | 0 |
 | Rules | 1 | 19 | 9 | 1 | 0 |
-| Tools | 0 | 11 | 5 | 14 | 0 |
-| Density | 0 | 17 | 13 | 0 | 0 |
+| Tools | 0 | 11 | 4 | 15 | 0 |
+| Density | 0 | 18 | 12 | 0 | 0 |
 | Filter | 1 | 23 | 6 | 0 | 0 |
 | Connectors | 1 | 24 | 5 | 0 | 0 |
 | Stakes | 3 | 18 | 9 | 0 | 0 |

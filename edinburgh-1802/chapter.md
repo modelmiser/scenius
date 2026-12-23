@@ -1,24 +1,9 @@
 # The first number of the Edinburgh Review, Edinburgh, autumn 1802
 
-*Version 6 (2026-12-17). The owner refounded this chapter on the first number;
-versions 1 to 3 were built on the consultations of the late winter and are
-superseded. This is the new draft (`draft-b1.md`), written from two dossiers,
-`dossier.md` and `dossier-b.md`, after its one fact-check (`factcheck-b.md`),
-one cold read (`review-b.md`) and one read-through of version 4
-(`readthrough-v4.md`), corrected by cutting: where the fact-check faulted a
-claim, the claim or the faulted words were taken out, or the source's own
-words, read on the page image, were put in. Two grades were changed, Density
-and Own account to weak. Version 6 applies the owner's leave to settle the
-open items: Own account stays weak; the Rennel article stays out; the rival
-claims about who edited stay out; the words that place Elmsley, Watt and Davy,
-and Smith's sentence of 1839 on Dundas, were put in from the page images;
-"What has no row" was moved after the sheet. No reader has read this version.
-Evidence tags: **[D]** documented, a text of the time says so, or the text is
-itself the evidence. **[R]** reconstructed: later memory, one later account,
-inference, or a count made for this chapter. Remembered or reported speech is
-[R] even in quotation marks. A tag covers the sentences back to the tag before
-it. Unless a tag says otherwise, the source was read on an image of the
-printed page.*
+*Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
+the marks used for sources and the history of this text are under "About
+this text" at the foot. Sources are listed in `SOURCES.md` and the row
+definitions are in `METHOD.md`.*
 
 ## What this is about
 
@@ -504,7 +489,7 @@ said, Wikipedia read as a web page; D for Horner; R for the later accounts]
 
 ## Driver sheet
 
-Rows are defined in the project `README.md`. The work is the Review. *The
+Rows are defined in the project `METHOD.md`. The work is the Review. *The
 group* is the ten named in Horner's sentences of 30 September 1802. *The
 scene* is everyone inside by the ruling, with the Review itself, from January
 1802 to the end of 1803. *The industry* is the other reviews and the
@@ -565,3 +550,29 @@ To the third. The writers of the first number worked for nothing. That the
 publisher bore the cost is told only by later accounts. Within the year, pay
 for the writers and a salary for an editor had been agreed, at figures that do
 not match.
+
+## About this text
+
+This is `working/chapter-v6.md` with its opening notes moved here and "the
+README" written as "the method page" (`METHOD.md`); nothing else differs.
+`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+
+*Version 6 (2026-12-17). The owner refounded this chapter on the first number;
+versions 1 to 3 were built on the consultations of the late winter and are
+superseded. This is the new draft (`draft-b1.md`), written from two dossiers,
+`dossier.md` and `dossier-b.md`, after its one fact-check (`factcheck-b.md`),
+one cold read (`review-b.md`) and one read-through of version 4
+(`readthrough-v4.md`), corrected by cutting: where the fact-check faulted a
+claim, the claim or the faulted words were taken out, or the source's own
+words, read on the page image, were put in. Two grades were changed, Density
+and Own account to weak. Version 6 applies the owner's leave to settle the
+open items: Own account stays weak; the Rennel article stays out; the rival
+claims about who edited stay out; the words that place Elmsley, Watt and Davy,
+and Smith's sentence of 1839 on Dundas, were put in from the page images;
+"What has no row" was moved after the sheet. No reader has read this version.
+Evidence tags: **[D]** documented, a text of the time says so, or the text is
+itself the evidence. **[R]** reconstructed: later memory, one later account,
+inference, or a count made for this chapter. Remembered or reported speech is
+[R] even in quotation marks. A tag covers the sentences back to the tag before
+it. Unless a tag says otherwise, the source was read on an image of the
+printed page.*

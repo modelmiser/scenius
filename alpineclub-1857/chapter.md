@@ -1,17 +1,9 @@
 # The Alpine Club, London: the meeting at Ashley's Hotel, 22 December 1857
 
-*Version 3 (2026-12-20), made from version 2 by cuts, source words and a few
-tags, after one read-through. Evidence tags: **[D]** documented: a text of the
-time says so, or is itself the evidence. **[R]** reconstructed: later memory,
-one account, an editor's summary, inference, or a count. A tag covers the
-sentences back to the tag before it. A tag also says whose hand the text is:
-**M**, a member of the club at the time; **M-later**, a member writing long
-after; **N**, not a member when writing. And it says so where the text was not
-read on a page image of the source itself: "1957" means as printed that year
-in the club's* Alpine Journal *by two members, D. F. O. Dangar and T. S.
-Blakeney; "1896" means as printed by Hort's son in his father's* Life and
-Letters*; "machine-read" means a scan as a machine read it, not checked
-against the page.*
+*Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
+the marks used for sources and the history of this text are under "About
+this text" at the foot. Sources are listed in `SOURCES.md` and the row
+definitions are in `METHOD.md`.*
 
 ## What this is about
 
@@ -23,7 +15,7 @@ mountainous ranges." [D, M, 1957]
 The occasion is one meeting: Tuesday 22 December 1857, called for half past
 seven in the evening at Ashley's Hotel, 12 Henrietta Street, Covent Garden.
 [D, M, 1957] In this project's terms it is a founding. On a founding the
-README lets the rows about how the scene worked be filled from later months,
+the method page lets the rows about how the scene worked be filled from later months,
 and here each cell says what year its matter is from. The occasion was chosen
 for its record and its bearing. The rules, who could join and what it cost
 were all before it. Of the occasions the researcher tested, it is the only one
@@ -465,7 +457,7 @@ Murray's handbook for Switzerland of 1854 in support. [R, M-later]
 
 ## Driver sheet
 
-Rows are defined in the project `README.md`. The work is the climbing of high
+Rows are defined in the project `METHOD.md`. The work is the climbing of high
 mountains and the club formed for it. *The room* is the meeting at Ashley's
 Hotel on 22 December 1857. *The group* is the club as its three circulars list
 it. *The scene* is as ruled at the head of the chapter. Because the occasion
@@ -491,7 +483,7 @@ weak, present, strong.
 | **Promotion** | *Scene:* absent. No payment for press coverage and no designed look was found; the newspapers of 1857-58 were not searched. | R, the researcher's finding |
 | **Own account** | *Group:* present. Naming, in the span: "an Alpine Club" in Mathews's letter of February 1857, and Rule I of the first circular. Telling, in the span: the minute's sentence that the chairman spoke of "the formation and progress of the Club", to the ten others present. Smallness: 28 names on the lists by the researcher's count, eleven in the room. Neither the name nor the telling is shown put before the public in the span. The first telling in print that was read, Ball's preface of 1859, is after the span and by a man the ruling puts outside. | D, M before the club, as printed 1878. D, M, 1957. R for the count. D, printed 1859 |
 
-**Luck, kept outside the sheet.** Nothing was found that passes the README's
+**Luck, kept outside the sheet.** Nothing was found that passes the method page's
 test, an event that no row explains and that changed the outcome.
 
 ## What has no row
@@ -524,3 +516,22 @@ London, the journeys. [D, M, 1957 and 1896] From outside the scene the record
 shows a house for one dinner, on Longman's account alone, a hotel and a tavern
 on terms not found, and a member's firm that published the club's book after
 the span. [R, M-later] No row is strong.
+
+## About this text
+
+This is `working/chapter-v3.md` with its opening notes moved here and "the
+README" written as "the method page" (`METHOD.md`); nothing else differs.
+`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+
+*Version 3 (2026-12-20), made from version 2 by cuts, source words and a few
+tags, after one read-through. Evidence tags: **[D]** documented: a text of the
+time says so, or is itself the evidence. **[R]** reconstructed: later memory,
+one account, an editor's summary, inference, or a count. A tag covers the
+sentences back to the tag before it. A tag also says whose hand the text is:
+**M**, a member of the club at the time; **M-later**, a member writing long
+after; **N**, not a member when writing. And it says so where the text was not
+read on a page image of the source itself: "1957" means as printed that year
+in the club's* Alpine Journal *by two members, D. F. O. Dangar and T. S.
+Blakeney; "1896" means as printed by Hort's son in his father's* Life and
+Letters*; "machine-read" means a scan as a machine read it, not checked
+against the page.*

@@ -1,29 +1,9 @@
 # The first "Edinburgh Review": the appearance of Number I, 26 August 1755
 
-*Version 3 (2026-12-22), made from version 2 by cuts after one read-through;
-version 2 was made from draft 1 by cuts and source words after one fact-check
-and one cold read. The draft was written from `edinburgh-1755/dossier.md`.
-Words put in here from the Scots Magazine for August 1755 (pp. 375, 377, 416)
-and September 1755 (pp. 432, 433), from Rae p. 125 and from the reprint's p.
-xiv were read on images of those pages first, and the read-through then read
-all of them on the page, with Rae's p. 128; they are marked "page". Evidence
-tags: **[D]** documented: a text of the time says so, or the text is itself
-the evidence. **[R]** reconstructed: later memory, one later account,
-inference, or the researcher's count. A tag covers the sentences back to the
-tag before it and names its source by key. ER1 and ER2 are Numbers I and II of
-the Review, unsigned: "page" means read on an image of the page of 1755-56;
-"as reprinted 1818" means read only in the reprint of that year, which the
-researcher compared with the original on few pages. R18 is that reprint's own
-preface, notes and bracketed names. SM is the Scots Magazine of 1755-56; where
-it is not marked "page" it was read only through a fetch tool as clauses of
-about 120 characters, not seen on a page and not quoted to the end of the
-sentence, and is marked "(clause, by fetch)"; so are MK (Mackenzie, 1822), BUR
-(Burton, 1846), the DNB (1886-99) and WP (a present-day Wikipedia page). TYT
-is Tytler, 1807. RAE is Rae, 1895, machine-read unless marked "page". CAR is
-Carlyle's Autobiography, written about 1800-05 and printed in 1860,
-machine-read. STW is Stewart's life of Robertson, 1802, which prints a list of
-1759. "Machine-read" means not checked against the page. The pages of 1755-56
-use the long s, printed here as s.*
+*Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
+the marks used for sources and the history of this text are under "About
+this text" at the foot. Sources are listed in `SOURCES.md` and the row
+definitions are in `METHOD.md`.*
 
 The record of the time that was opened is the two unsigned numbers and some
 pages of the Scots Magazine.
@@ -453,7 +433,7 @@ this is first said in 1807. Number II promises a next number.
 
 ## Driver sheet
 
-Rows are defined in the project `README.md`. The work is the Review, its two
+Rows are defined in the project `METHOD.md`. The work is the Review, its two
 numbers. *The scene* is as ruled at the head of the chapter: "the authors",
 unnamed, from 1 January 1755 to 31 May 1756, with six men inside by later
 attribution only. *The group* is the same company seen as the makers of one
@@ -484,7 +464,7 @@ event that no row explains is shown to have changed the outcome.
 ## What has no row
 
 Nothing was found. The Review's plan to notice every book published in
-Scotland is a rule the makers set themselves; by the README's entry of
+Scotland is a rule the makers set themselves; by the method page's entry of
 2026-12-17 on the Review of 1802 that is noted and is not a misfit.
 
 ## What the sheet shows
@@ -517,3 +497,34 @@ Thirteen rows of the sheet are weak or absent and none is strong: the rows
 that ask who the people were, how they met and what they risked can be filled
 only by attribution. The two rows graded present, Rules and Record, rest on
 the printed numbers and on the Scots Magazine.
+
+## About this text
+
+This is `working/chapter-v3.md` with its opening notes moved here and "the
+README" written as "the method page" (`METHOD.md`); nothing else differs.
+`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+
+*Version 3 (2026-12-22), made from version 2 by cuts after one read-through;
+version 2 was made from draft 1 by cuts and source words after one fact-check
+and one cold read. The draft was written from `edinburgh-1755/dossier.md`.
+Words put in here from the Scots Magazine for August 1755 (pp. 375, 377, 416)
+and September 1755 (pp. 432, 433), from Rae p. 125 and from the reprint's p.
+xiv were read on images of those pages first, and the read-through then read
+all of them on the page, with Rae's p. 128; they are marked "page". Evidence
+tags: **[D]** documented: a text of the time says so, or the text is itself
+the evidence. **[R]** reconstructed: later memory, one later account,
+inference, or the researcher's count. A tag covers the sentences back to the
+tag before it and names its source by key. ER1 and ER2 are Numbers I and II of
+the Review, unsigned: "page" means read on an image of the page of 1755-56;
+"as reprinted 1818" means read only in the reprint of that year, which the
+researcher compared with the original on few pages. R18 is that reprint's own
+preface, notes and bracketed names. SM is the Scots Magazine of 1755-56; where
+it is not marked "page" it was read only through a fetch tool as clauses of
+about 120 characters, not seen on a page and not quoted to the end of the
+sentence, and is marked "(clause, by fetch)"; so are MK (Mackenzie, 1822), BUR
+(Burton, 1846), the DNB (1886-99) and WP (a present-day Wikipedia page). TYT
+is Tytler, 1807. RAE is Rae, 1895, machine-read unless marked "page". CAR is
+Carlyle's Autobiography, written about 1800-05 and printed in 1860,
+machine-read. STW is Stewart's life of Robertson, 1802, which prints a list of
+1759. "Machine-read" means not checked against the page. The pages of 1755-56
+use the long s, printed here as s.*

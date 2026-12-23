@@ -1,44 +1,9 @@
 # Gresham College, London, November 28, 1660
 
-*Version 6 (2026-12-16). Row 15, Own account, was added to the driver sheet:
-the paragraph on it was moved from "What has no row" into the sheet, unchanged
-but for its grade word; the quoted wording, now in the README, and the words
-"part sighting" were cut. Nothing else differs from version 5, whose header
-follows.*
-
-*Version 2 (2026-12-16). Draft 1 after its one fact-check (`factcheck.md`) and
-one cold read (`review.md`), corrected by cutting: where the fact-check
-faulted a claim, the claim or the faulted words were taken out, or the
-source's own words, as the fact-check read them, were put in their place. The
-fact-check found two men whom the draft counted as outsiders shown elected in
-Birch; by the owner's delegated decisions they are now inside by the chapter's
-own ruling, two grades were lowered, and a section "What has no row" was
-added. `corrections-v2.json` lists every change. No further check has been
-run; `CHECKED.md` in this folder lists the claims a check covers. Version 3
-(2026-12-16) is version 2 after one read-through (`readthrough-v2.md`), by
-cuts only, with three grade words lowered; the cuts are at the end of
-`corrections-v2.json`. Version 4 (2026-12-16), on the owner's decision, counts
-a man as inside from the date the book shows him elected and what he gave
-before that date as outside; that moves Cutler's first half-year's money to
-Outside resources. Two men shown of the council by the charter are said to be
-so. Version 5 (2026-12-16) mends evidence tags that the cuts had left covering
-the wrong sentences; no sentence of the chapter was changed. Written from
-`royalsociety-1660/dossier.md`, with a few passages in source words taken from
-`factcheck.md`. Evidence tags: **[D]** documented, a text of the time says so,
-or the text is itself the evidence. **[R]** reconstructed: later memory, one
-account, inference, or a count. Reported speech is [R] even in quotation
-marks; where a minute or diary of the time reports what someone said, it is
-[D] as a report, and the tag says whose. A tag covers the sentences back to
-the tag before it. The group's own minute book, the Journal Book, was not seen
-in manuscript. Every quotation of it comes through a later printed carrier,
-and the tag names which: Weld (Charles Richard Weld's history of the Society,
-1848), Birch (Thomas Birch's history, 1756, which mostly rewords) or the
-Record (*The Record of the Royal Society*, 1912). A tag also says how the page
-was read. Page seen: an image of the printed page was looked at. Machine-read:
-a scan as a machine read it, not checked against the page. Typed copy: a later
-editor's typed text. Web page: a present-day page. In Weld, or in the Record:
-a text not itself opened, read as that book quotes it. Spelling inside
-quotation marks is the carrier's.*
+*Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
+the marks used for sources and the history of this text are under "About
+this text" at the foot. Sources are listed in `SOURCES.md` and the row
+definitions are in `METHOD.md`.*
 
 ## What this is about
 
@@ -585,7 +550,7 @@ Evelyn. [R, Weld, machine-read]
 
 ## Driver sheet
 
-Rows are defined in the project `README.md`. The work is experiments, tried in
+Rows are defined in the project `METHOD.md`. The work is experiments, tried in
 company, written down and printed. *The room* is the meeting at Gresham
 College on 28 November 1660. *The group* is the company that kept the Journal
 Book from that day, the Royal Society from 1662. *The scene* is as ruled at
@@ -661,3 +626,49 @@ King was found. The charter is under Rules.
 The Record row carries the limit of the chapter. The day is known from one
 short memorandum, by a hand not known, read in three later printings that do
 not agree.
+
+## About this text
+
+This is `working/chapter-v6.md` with its opening notes moved here and "the
+README" written as "the method page" (`METHOD.md`); nothing else differs.
+`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+
+*Version 6 (2026-12-16). Row 15, Own account, was added to the driver sheet:
+the paragraph on it was moved from "What has no row" into the sheet, unchanged
+but for its grade word; the quoted wording, now in the method page, and the words
+"part sighting" were cut. Nothing else differs from version 5, whose header
+follows.*
+
+*Version 2 (2026-12-16). Draft 1 after its one fact-check (`factcheck.md`) and
+one cold read (`review.md`), corrected by cutting: where the fact-check
+faulted a claim, the claim or the faulted words were taken out, or the
+source's own words, as the fact-check read them, were put in their place. The
+fact-check found two men whom the draft counted as outsiders shown elected in
+Birch; by the owner's delegated decisions they are now inside by the chapter's
+own ruling, two grades were lowered, and a section "What has no row" was
+added. `corrections-v2.json` lists every change. No further check has been
+run; `CHECKED.md` in this folder lists the claims a check covers. Version 3
+(2026-12-16) is version 2 after one read-through (`readthrough-v2.md`), by
+cuts only, with three grade words lowered; the cuts are at the end of
+`corrections-v2.json`. Version 4 (2026-12-16), on the owner's decision, counts
+a man as inside from the date the book shows him elected and what he gave
+before that date as outside; that moves Cutler's first half-year's money to
+Outside resources. Two men shown of the council by the charter are said to be
+so. Version 5 (2026-12-16) mends evidence tags that the cuts had left covering
+the wrong sentences; no sentence of the chapter was changed. Written from
+`royalsociety-1660/dossier.md`, with a few passages in source words taken from
+`factcheck.md`. Evidence tags: **[D]** documented, a text of the time says so,
+or the text is itself the evidence. **[R]** reconstructed: later memory, one
+account, inference, or a count. Reported speech is [R] even in quotation
+marks; where a minute or diary of the time reports what someone said, it is
+[D] as a report, and the tag says whose. A tag covers the sentences back to
+the tag before it. The group's own minute book, the Journal Book, was not seen
+in manuscript. Every quotation of it comes through a later printed carrier,
+and the tag names which: Weld (Charles Richard Weld's history of the Society,
+1848), Birch (Thomas Birch's history, 1756, which mostly rewords) or the
+Record (*The Record of the Royal Society*, 1912). A tag also says how the page
+was read. Page seen: an image of the printed page was looked at. Machine-read:
+a scan as a machine read it, not checked against the page. Typed copy: a later
+editor's typed text. Web page: a present-day page. In Weld, or in the Record:
+a text not itself opened, read as that book quotes it. Spelling inside
+quotation marks is the carrier's.*

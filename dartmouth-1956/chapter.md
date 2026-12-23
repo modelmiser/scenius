@@ -1,46 +1,9 @@
 # Hanover, New Hampshire, July 23, 1956
 
-*Version 4 (2026-12-16). Row 15, Own account, was added to the driver sheet:
-the paragraph on it was moved from "What has no row" into the sheet, unchanged
-but for its grade word; the quoted wording, now in the README, and the words
-"part sighting" were cut. Nothing else differs from version 3, whose header
-follows.*
-
-*Version 3 (2026-12-16). By the owner's delegated decisions, after a
-read-through and not a check. Put in, in the sources' own words as the
-fact-check read the pages: the rest of More's account of how the homeostat
-worked, and what Solomonoff wrote beside six names on his list. Cut: the
-statement that the two records disagree about Ashby's unit, which the
-fact-checker could not confirm; a remark in the Slack cell that was evidence
-against spare time; two of the three events in the Luck note, which changed
-the record and not the outcome; and three sentences of the third answer that
-did not bear on the question as narrowed. Cybernetics, twin triodes and
-uniselectors are still not explained: the dossier has no source for them.
-Nothing else differs from version 2, whose header follows.*
-
-*Version 2. Draft 1 after its one fact-check (`factcheck.md`) and one cold
-read (`review.md`), corrected by cutting: where the fact-check faulted a
-claim, the claim or the faulted words were taken out, or the source's own
-words, as the fact-check read them, were put in their place. Where a cut left
-a sentence broken, a few joining words were changed. By the owner's delegated
-decisions the ruling on Slack was brought into line with the README, the third
-question was narrowed, three grades were lowered, and a section "What has no
-row" was added. `corrections-v2.json` lists every change. No further check has
-been run; `CHECKED.md` in this folder lists the claims a check covers. Written
-from `dartmouth-1956/dossier.md` and nothing else. Evidence tags: **[D]**
-documented: a text of 1955 or 1956 says so, or the text is itself the
-evidence. **[R]** reconstructed: later memory, one later account, inference,
-or a count or search made by the researcher or for this chapter. Remembered or
-reported speech is [R] even when it is given in quotation marks. A note made
-in 1956 of what someone said is [D] as a note; the chapter says whose note it
-is, and the speech is as that note-taker heard it. A tag covers the sentences
-back to the tag before it. A tag with no grade means the researcher read an
-image of the page. Otherwise the tag says: reduced (a page image read at
-reduced size), machine-read (text taken by machine from a PDF), web page,
-typed copy, or the later writer who carries a document the researcher did not
-open. Handwriting is given in the researcher's reading, which keeps the
-writer's abbreviations and spellings. In Ray Solomonoff's notes "th." is
-"the", "imp." is "important" and "T.M." is thinking machine.*
+*Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
+the marks used for sources and the history of this text are under "About
+this text" at the foot. Sources are listed in `SOURCES.md` and the row
+definitions are in `METHOD.md`.*
 
 Three limits apply throughout. Almost everything said in the rooms reaches us
 through one man, Ray Solomonoff, who wrote by hand for himself and had his own
@@ -105,7 +68,7 @@ of 1956 to have come to Hanover or to have been invited, as persons. Outside
 the scene: every body as a body. That means the Rockefeller Foundation, IBM,
 RAND, Carnegie Tech, MIT, Bell Laboratories, Dartmouth College and other
 employers. A salary that did not depend on the new work succeeding is that
-member's own living, and goes under Slack in the sheet, as the README has it.
+member's own living, and goes under Slack in the sheet, as the method page has it.
 A grant, a fellowship paid from it, rooms, a typist or machine time supplied
 by a body goes under Outside resources. Whether the pay of a man sent by his
 employer to attend is the one or the other, the chapter does not rule.
@@ -565,7 +528,7 @@ fortnight in which neither man is listed.
 
 ## Driver sheet
 
-Rows are defined in the project `README.md`. The work is papers, talks and
+Rows are defined in the project `METHOD.md`. The work is papers, talks and
 plans for programs on what the proposal called the artificial intelligence
 problem. *The room* is the session of Monday 23 July 1956 at Hanover. *The
 group* is those shown at Hanover in the weeks of the meeting. *The scene* is
@@ -643,3 +606,51 @@ man's memory.
 The Record row carries the limit of the chapter. The day is known because a
 student was sent to report to IBM and a man who filled notebooks kept them.
 The four who proposed the meeting left no notes of it that were found.
+
+## About this text
+
+This is `working/chapter-v4.md` with its opening notes moved here and "the
+README" written as "the method page" (`METHOD.md`); nothing else differs.
+`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+
+*Version 4 (2026-12-16). Row 15, Own account, was added to the driver sheet:
+the paragraph on it was moved from "What has no row" into the sheet, unchanged
+but for its grade word; the quoted wording, now in the method page, and the words
+"part sighting" were cut. Nothing else differs from version 3, whose header
+follows.*
+
+*Version 3 (2026-12-16). By the owner's delegated decisions, after a
+read-through and not a check. Put in, in the sources' own words as the
+fact-check read the pages: the rest of More's account of how the homeostat
+worked, and what Solomonoff wrote beside six names on his list. Cut: the
+statement that the two records disagree about Ashby's unit, which the
+fact-checker could not confirm; a remark in the Slack cell that was evidence
+against spare time; two of the three events in the Luck note, which changed
+the record and not the outcome; and three sentences of the third answer that
+did not bear on the question as narrowed. Cybernetics, twin triodes and
+uniselectors are still not explained: the dossier has no source for them.
+Nothing else differs from version 2, whose header follows.*
+
+*Version 2. Draft 1 after its one fact-check (`factcheck.md`) and one cold
+read (`review.md`), corrected by cutting: where the fact-check faulted a
+claim, the claim or the faulted words were taken out, or the source's own
+words, as the fact-check read them, were put in their place. Where a cut left
+a sentence broken, a few joining words were changed. By the owner's delegated
+decisions the ruling on Slack was brought into line with the method page, the third
+question was narrowed, three grades were lowered, and a section "What has no
+row" was added. `corrections-v2.json` lists every change. No further check has
+been run; `CHECKED.md` in this folder lists the claims a check covers. Written
+from `dartmouth-1956/dossier.md` and nothing else. Evidence tags: **[D]**
+documented: a text of 1955 or 1956 says so, or the text is itself the
+evidence. **[R]** reconstructed: later memory, one later account, inference,
+or a count or search made by the researcher or for this chapter. Remembered or
+reported speech is [R] even when it is given in quotation marks. A note made
+in 1956 of what someone said is [D] as a note; the chapter says whose note it
+is, and the speech is as that note-taker heard it. A tag covers the sentences
+back to the tag before it. A tag with no grade means the researcher read an
+image of the page. Otherwise the tag says: reduced (a page image read at
+reduced size), machine-read (text taken by machine from a PDF), web page,
+typed copy, or the later writer who carries a document the researcher did not
+open. Handwriting is given in the researcher's reading, which keeps the
+writer's abbreviations and spellings. In Ray Solomonoff's notes "th." is
+"the", "imp." is "important" and "T.M." is thinking machine.*

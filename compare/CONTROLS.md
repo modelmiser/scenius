@@ -45,3 +45,10 @@ choice cannot be bent toward a result.
 Candidates not yet started (each needs a source probe first): Fruitlands,
 1843 (with brookfarm-1841); Cowley's proposed Philosophical College, 1661
 (with royalsociety-1660).
+
+**Pair 2, named 2026-12-23 before research:** Fruitlands, Harvard,
+Massachusetts, 1843–44 (a community of about seven months), with
+`brookfarm-1841`. Chosen because, unlike pair 1, its members' own letters and
+journals of the time are in print. Folder `fruitlands-1843`. Two questions
+are added to the researcher's brief for this and any later chapter: on what
+terms the land or room was held, and who paid the printer.

@@ -5,11 +5,9 @@ chapters; this page gathers them.
 
 ## About the driver sheet
 
-- **Density was graded by two readings of one rule.** Some chapters count a
-  fixed weekly meeting as "a standing occasion" and grade present; others
-  call it "arranged" and grade weak. About eight grades turn on it.
 - **Tools shuts out print.** The row's words "new or newly affordable" keep
-  out the printing press, so every literary scene is graded absent.
+  out the printing press, so every literary scene is graded absent. This
+  was ruled to stand (2026-12-23); it is a limit of the row.
 - **Strong was not re-tested everywhere.** The ruling on what "independent"
   means (2026-12-21) was applied to the later chapters only.
 - **Five early chapters carry comparison grades.** Fifty-three of their
@@ -29,8 +27,9 @@ chapters; this page gathers them.
   the ruling that the chapters stand as what their record can show.
 - **Seattle 1991.** Details of the night come from one fan-run archive.
   The released film of the night was not watched. Several statements about
-  living people are tagged and hedged in the chapter but not tied there to
-  a named publication.
+  living people are tagged and hedged in the chapter without naming the
+  publication; the publications are in its `SOURCES.md`, and the main books
+  were read only as search fragments.
 - **Minton's 1941.** Kelley's biography of Monk was not read directly;
   Ellison's two essays were seen only in fragments.
 - **Brussels 1927.** Kramers's Dutch letter was not seen; several later

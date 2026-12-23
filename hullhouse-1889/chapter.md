@@ -1,19 +1,9 @@
 # Hull-House, Chicago: the founding, May to September 1889
 
-*Version 3 (2026-12-20), made from version 2 by cuts, source words and a few
-joining words, after one read-through. Evidence tags: **[D]** documented: a
-text written or printed at the time (here, to 1898) says so, or the text is
-itself the evidence. **[R]** reconstructed: later memory, one account,
-reported speech, inference, or a count. Reported speech is [R] even in
-quotation marks. A tag covers the sentences back to the tag before it. Each
-tag says whose hand the text is: Addams's (Jane Addams's own words), the
-house's (its own print, or another resident's words), or an outsider's (not a
-resident's). A tag also says how the researcher read the text where that was
-not on an image of the page: machine-read (a scan as a machine read it),
-relayed (reached only through a tool that returned short pieces, which the
-researcher joined), second-hand (a later carrier, named), or web page (a page
-of today, relayed). Addams's memoir of 1910, *Twenty Years at Hull-House*, is
-[R] throughout.*
+*Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
+the marks used for sources and the history of this text are under "About
+this text" at the foot. Sources are listed in `SOURCES.md` and the row
+definitions are in `METHOD.md`.*
 
 Two limits apply throughout. Most of what is in print about the first years is
 Jane Addams's own: two lectures of the summer of 1892, printed that autumn in
@@ -449,7 +439,7 @@ University Settlement nor a College Settlement". [D, as tagged above]
 
 ## Driver sheet
 
-Rows are defined in the project `README.md`. The work is the settlement:
+Rows are defined in the project `METHOD.md`. The work is the settlement:
 living in the house, and its clubs, classes and services. *Group* is the
 residents named on the list of February 1894. *Scene* is as ruled at the head
 of the chapter, May 1889 to 1 February 1894. *Person* is one resident. Because
@@ -511,3 +501,24 @@ of this is in Addams's words or the founders' pamphlet, which is one hand.
 
 No row is strong. The Stakes row has two texts in two hands, but they speak of
 two different things.
+
+## About this text
+
+This is `working/chapter-v3.md` with its opening notes moved here and "the
+README" written as "the method page" (`METHOD.md`); nothing else differs.
+`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+
+*Version 3 (2026-12-20), made from version 2 by cuts, source words and a few
+joining words, after one read-through. Evidence tags: **[D]** documented: a
+text written or printed at the time (here, to 1898) says so, or the text is
+itself the evidence. **[R]** reconstructed: later memory, one account,
+reported speech, inference, or a count. Reported speech is [R] even in
+quotation marks. A tag covers the sentences back to the tag before it. Each
+tag says whose hand the text is: Addams's (Jane Addams's own words), the
+house's (its own print, or another resident's words), or an outsider's (not a
+resident's). A tag also says how the researcher read the text where that was
+not on an image of the page: machine-read (a scan as a machine read it),
+relayed (reached only through a tool that returned short pieces, which the
+researcher joined), second-hand (a later carrier, named), or web page (a page
+of today, relayed). Addams's memoir of 1910, *Twenty Years at Hull-House*, is
+[R] throughout.*

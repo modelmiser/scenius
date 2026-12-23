@@ -1,21 +1,9 @@
 # The PDP-1 at MIT, April 1962
 
-*Version 4 (2026-12-21): Record goes from present to strong, by the ruling on "independent" in the project
-README; nothing else differs from version 3.*
-
-*Version 3 (2026-12-19), made from draft 1 by cutting, after one fact-check,
-one cold read and one read-through; sentences the fact-check passed are
-restored where a cut had damaged the sense. Written from
-`spacewar-1962/dossier.md` and nothing else. Evidence tags: **[D]**
-documented, a text of the time says so, or the text is itself the evidence.
-**[R]** reconstructed: later memory, one account, inference, or a count made
-by the researcher or for this chapter. Remembered or reported speech is [R]
-even when it is given in quotation marks. **[Ruling]** marks this project's
-own sorting of people and bodies, which is no source's. A tag covers the
-sentences back to the tag before it. Where a source was not read on an image
-of its page, the tag says so: typed copy (a later editor's typing),
-machine-read (a scan as a machine read it), web page, or the later writer who
-carries it. Spellings inside quotation marks are the source's.*
+*Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
+the marks used for sources and the history of this text are under "About
+this text" at the foot. Sources are listed in `SOURCES.md` and the row
+definitions are in `METHOD.md`.*
 
 One limit applies throughout. Much of the record comes from one man, J. M.
 Graetz, who helped to make the program. He was joint author of the earliest
@@ -514,7 +502,7 @@ basically nonexistent concept." [R]
 
 ## Driver sheet
 
-Rows are defined in the project `README.md`. The work is the program SPACEWAR!
+Rows are defined in the project `METHOD.md`. The work is the program SPACEWAR!
 and its controls. *The room* is the PDP-1's room in April 1962. *The group*
 and *the scene* are the seven persons inside by the ruling, from autumn 1961
 to the end of 1962. Each cell carries one grade: absent, weak, present,
@@ -539,7 +527,7 @@ strong.
 | **Own account** | *Group:* weak. Naming: the "Hingham Institute Study Group on Space Warfare", put before the users of the PDP-1 in April 1962 in a notice by Edwards and Graetz. Telling: how the game was first conceived, put before the same society in Graetz's paper of 1962. Smallness: three at the gathering. Graetz had a hand in both. The name does not cover all seven. Accounts of 1981 and after were written afterward and do not count. | D |
 
 **Luck, kept outside the sheet.** Nothing in the record was found that passes
-the README's test.
+the method page's test.
 
 ## What has no row
 
@@ -569,3 +557,26 @@ in one voice. [R]
 
 The limit of the chapter is its record. Shelter, Rules, Density and Filter
 rest on what the makers said later, most of it more than fifty years on. [R]
+
+## About this text
+
+This is `working/chapter-v4.md` with its opening notes moved here and "the
+README" written as "the method page" (`METHOD.md`); nothing else differs.
+`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+
+*Version 4 (2026-12-21): Record goes from present to strong, by the ruling on "independent" in the project
+the method page; nothing else differs from version 3.*
+
+*Version 3 (2026-12-19), made from draft 1 by cutting, after one fact-check,
+one cold read and one read-through; sentences the fact-check passed are
+restored where a cut had damaged the sense. Written from
+`spacewar-1962/dossier.md` and nothing else. Evidence tags: **[D]**
+documented, a text of the time says so, or the text is itself the evidence.
+**[R]** reconstructed: later memory, one account, inference, or a count made
+by the researcher or for this chapter. Remembered or reported speech is [R]
+even when it is given in quotation marks. **[Ruling]** marks this project's
+own sorting of people and bodies, which is no source's. A tag covers the
+sentences back to the tag before it. Where a source was not read on an image
+of its page, the tag says so: typed copy (a later editor's typing),
+machine-read (a scan as a machine read it), web page, or the later writer who
+carries it. Spellings inside quotation marks are the source's.*

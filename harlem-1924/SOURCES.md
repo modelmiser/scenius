@@ -1,0 +1,42 @@
+# Sources: The Civic Club, New York, March 21, 1924
+
+Drawn from the research dossier. 'How read' is the researcher's own note.
+
+## Read
+- *The Crisis*, vol. 27 no. 4, February 1924. How read: fragments of machine text. [dossier.md:130]
+- *Opportunity: Journal of Negro Life*, vol. 2 no. 17, May 1924. How read: fragments of machine text; then page images. [dossier.md:125]
+- *The Crisis*, vol. 28 no. 1, May 1924. How read: fragments of machine text; then page images. [dossier.md:129]
+- *The Crisis*, vol. 28 no. 2, June 1924. How read: searched as machine text; then page images. [dossier.md:133]
+- *Opportunity*, vol. 2 no. 21, September 1924. How read: fragments of machine text; then page images. [dossier.md:126]
+- *The Crisis*, vol. 28 no. 6, October 1924. How read: fragments of machine text. [dossier.md:131]
+- *Opportunity*, vol. 3 no. 29, May 1925. How read: fragments of machine text; then page images. [dossier.md:127]
+- *Opportunity*, vol. 3 no. 30, June 1925. How read: fragments of machine text; then page images. [dossier.md:128]
+- Alain Locke (ed.), *The New Negro: An Interpretation*, Albert and Charles Boni, New York, 1925. How read: fragments of machine text. [dossier.md:134]
+- *Fire!! A Quarterly Devoted to the Younger Negro Artists*, vol. 1 no. 1, New York, 1926. How read: fragments of a typed copy. [dossier.md:135]
+- *The Crisis*, vol. 32 no. 6, October 1926. How read: fragments of machine text. [dossier.md:132]
+- A present-day blog, "voice of experience", posts of 20 March 2012 and 1 May 2012. How read: fragments of web pages. [dossier.md:137]
+- Morgan Jerkins, "The Forgotten Work of Jessie Redmon Fauset", *The New Yorker* web site, 18 February 2017. How read: fragments of a repost. [dossier.md:139]
+- Jeffrey C. Stewart, *The New Negro: The Life of Alain Locke* (Oxford University Press), two excerpts posted by the publisher on its own blog, 24 February 2018 and 17 October 2018. How read: fragments of web pages. [dossier.md:136]
+- Patricia Daniels, "How a dinner gala started the Harlem Renaissance", *National Geographic* web site, dated 6 April 2026. How read: fragments of web page. [dossier.md:138]
+- en.wikipedia, "Harlem Renaissance". How read: fragments of web page. [dossier.md:140]
+
+## Named but not opened
+- New York dailies (*World*, *Herald Tribune*, *Times*) and Black weeklies (*New York Age*, *Amsterdam News*, *Pittsburgh Courier*) for March 1924 and May 1925. Reason: not reached. [dossier.md:573]
+- *The Messenger* and other magazines of 1924. Reason: not reached. [dossier.md:575]
+- *Opportunity*, August 1924, October 1924 to April 1925. Reason: not reached. [dossier.md:574]
+- *The Crisis*, April 1924 and 1925 issues reporting its prize awards. Reason: not reached. [dossier.md:574]
+- transcription of the *Survey Graphic* Harlem number, March 1925. Reason: rate-limited three times; stopped. [dossier.md:562]
+- Langston Hughes, "The Negro Artist and the Racial Mountain" (1926). Reason: refused. [dossier.md:560]
+- The Civic Club's own records. Reason: not reached. [dossier.md:576]
+- Boni & Liveright, Harper, Knopf records. Reason: not reached. [dossier.md:577]
+- Alain Locke Papers (Howard University). Reason: not reached. [dossier.md:570]
+- Charles S. Johnson Papers (Fisk). Reason: not reached. [dossier.md:570]
+- W. E. B. Du Bois Papers (UMass). Reason: not reached. [dossier.md:570]
+- Langston Hughes, *The Big Sea* (1940). Reason: not opened. [dossier.md:572]
+- Arna Bontemps's and Ethel Ray Nance's recollections. Reason: not opened. [dossier.md:572]
+- Charles S. Johnson's own later essay on the period. Reason: not opened. [dossier.md:572]
+- Jeffrey C. Stewart, *The New Negro: The Life of Alain Locke*, the book itself. Reason: in copyright. [dossier.md:571]
+- David Levering Lewis, *When Harlem Was in Vogue*. Reason: in copyright. [dossier.md:571]
+- Arnold Rampersad's life of Hughes. Reason: in copyright. [dossier.md:571]
+- George Hutchinson, *The Harlem Renaissance in Black and White*. Reason: in copyright. [dossier.md:571]
+- "The Dinner and the Dean" (a third publisher's excerpt of ST). Reason: refused. [dossier.md:558]

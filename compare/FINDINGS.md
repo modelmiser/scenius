@@ -194,13 +194,26 @@ would repeat this. A pair would have to be one where the failed group kept
 its own papers (a body with a minute-book, a company with accounts) for the
 sheet to compare the groups and not their archives.
 
+## Rulings of 2026-12-23, and what they changed
+
+The two questions the second pass left open were ruled (README, "Rules of
+the form"). **Density:** a meeting on a fixed day that recurs without a
+fresh summons counts as a standing occasion. Two cells had called such a
+meeting arranged; one grade moved (the Lunar Society, weak to present). The
+second pass guessed "about eight" grades turned on this. Read cell by cell,
+the others were weak for other reasons: their meetings were summoned or
+single, or the record of them is later memory. **Tools:** the grade goes by
+"new or newly affordable", so print still leaves a literary scene absent;
+one cell graded otherwise moved (the Society of Arts, weak to absent). The
+row totals are now Density 18 present, 12 weak; Tools 11 present, 4 weak,
+15 absent. The counts in the passes above are as they stood on their dates.
+
 ## What could be done next (none started)
 
 - Done 2026-12-22: the five early chapters graded for comparison, and the
   six varying rows read (second pass, above).
 - Done 2026-12-22: the four recurring things checked against the full
   chapters (third pass, above). Three did not hold.
-- Rule on Density's two readings and regrade the cells that turn on it.
-  That changes chapters and is the owner's to order.
+- Done 2026-12-23: Density and Tools ruled (above).
 - Decide whether the book wants cases where nothing came of the group. That
   is new scope and is the owner's call.

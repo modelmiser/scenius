@@ -1,24 +1,9 @@
 # The Society of Arts, London: the meetings at Rawthmell's coffee-house, 22 and 29 March 1754
 
-*Version 3 (2026-12-22), made from draft 1 by cuts and source words after one
-fact-check, one cold read and one read-through. The draft was written from
-`arts-1754/dossier.md`; Baker's account (N) has since been read on its page,
-in Nichols's *Literary Anecdotes*, vol. v (1812), pp. 275-276, and the words
-put in from it here are from that page. Evidence tags: **[D]** documented: a
-text of the time says so. **[R]** reconstructed: later memory, one account,
-inference, or the researcher's count. Reported speech is [R] even in quotation
-marks. A tag covers the sentences back to the tag before it and names whose
-text it is: **M 1763**, a book by a member of the Society; **N**, an account
-by Henry Baker, a founder, in a print of 1812; **W 1913**, a history by the
-Society's Secretary; **D 1768**, another member's book; **P58**, **R60** and
-**L60**, the Society's own premium book of 1758 and its Rules and List of
-1760; **GM**, the *Gentleman's Magazine*; **DNB**, the *Dictionary of National
-Biography*. "As reprinted M 1763" marks a text of 1753-54 read only in that
-book. "Relayed" marks a text that came through a tool that returns short
-pieces. "Machine-read" marks a scan's text not checked against the page. DNB
-was read as a typed copy on a web page, relayed. A tag with none of these
-words was read on an image of the page. [Ruling] closes this project's ruling
-on who is inside.*
+*Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
+the marks used for sources and the history of this text are under "About
+this text" at the foot. Sources are listed in `SOURCES.md` and the row
+definitions are in `METHOD.md`.*
 
 ## What this is about
 
@@ -454,7 +439,7 @@ name no model.
 
 ## Driver sheet
 
-Rows are defined in the project `README.md`. The work is the offering and
+Rows are defined in the project `METHOD.md`. The work is the offering and
 adjudging of premiums. *The room* is Rawthmell's on 22 and 29 March 1754. *The
 group* is the eleven, with the Society as their own body, to 31 March 1755.
 *The scene* is as ruled at the head of the chapter. *The industry* is the
@@ -470,7 +455,7 @@ on the page.
 | **Shelter** | *Group:* weak. Little was at risk for a subscriber: the promise in the signature-book of 1754 was "during pleasure". By M (1763) the two lords promised to make good deficiencies. Dossie (1768) says they "met privately". No text shows a rule, critic or employer they were kept from. | D, as transcribed W 1913. R, M 1763. R, D 1768 |
 | **Slack** | *Person:* present. Shipley did the secretary's and treasurer's work unpaid in the first year, by M (1763); what he lived on was not found. Livings apart from the Society: Messiter a surgeon (the advertisement of 1754); Hales a clergyman, Baker a naturalist, Brander a merchant, Short a maker of telescopes, Crisp a watchmaker (later writers); two peers who by Baker and by Wood paid ten guineas each. For Goodchild and Lawrence, not found. | R, M 1763. D, 1754, as reprinted M 1763. R, DNB, typed copy. R, W 1913. R, N |
 | **Rules** | *Industry:* absent. No rule of an outside body is shown bearing on the work in the span. One later telling: Dossie (1768) on a tithe on madder that stood in the way of growing it, and an Act that changed it, date not found. | R, D 1768, machine-read, later |
-| **Tools** | *Group:* weak. No device new or newly cheap is shown. A means of copying was used to multiply the work: an advertisement in a daily paper (1754) and a thousand copies of the plan resolved to be printed (February 1755, by M). | D, 1754, as reprinted M 1763. R, M 1763 |
+| **Tools** | *Group:* absent. No device new or newly cheap is shown. A means of copying was used to multiply the work: an advertisement in a daily paper (1754) and a thousand copies of the plan resolved to be printed (February 1755, by M). | D, 1754, as reprinted M 1763. R, M 1763 |
 | **Density** | *Scene:* weak. Span: London (Henrietta Street in Covent Garden, Great Pulteney Street, Bow Churchyard by Wood, Crane Court in Fleet Street), with Hales at Teddington and Shipley lately from Northampton. Without arranging: Shipley lived in Messiter's house, by Wood, and the advertisement gives it as his address. An outside body, the Royal Society, counted four of the eleven among its Fellows by M's marks (Hales, Baker, Brander, Short); Romney is so marked in 1760. Wood says Fellows used Rawthmell's; no text says these men did. Every meeting told was appointed for a day, weekly from 1 March 1755, and does not count. | R, W 1913, part machine-read. D, 1754, as reprinted M 1763. R, M 1763. D, L60, later |
 | **Filter** | *Group:* present. Level: in the group, with men from outside called in. Before the span, Shipley's Scheme of 1753: specimens sent without a name and numbered, a committee, "the ablest judges" called in. In the span: the advertisement asks certificates and proof of abilities; by M the cobalt and madder premiums were resolved after the import figures were brought; on 15 January 1755 four men "desired to attend" helped adjudge the drawings. Who belonged: eight "brought" by Shipley in March 1754; officers by ballot in February 1755. Later: judges named in 1756; claimants' names concealed by the Rules of 1760. | D, Shipley 1753, as reprinted M 1763, before the span. D, 1754, as reprinted M 1763. R, M 1763. D, GM, relayed, later. D, R60, later |
 | **Connectors** | *Scene:* present. Hales, inside: word between Shipley and the two lords. Baker, inside: gave Shipley "recommendations to proper persons". Shipley, inside: took the plan from Northampton to London and brought the eight to the lords. Folkestone, inside: let his name be used to the nobility. Baker's account has Shipley come to London in 1752 and 1753 and talk of it to Baker. | R, M 1763. R, N |
@@ -482,7 +467,7 @@ on the page.
 | **Promotion** | *Group:* weak. For the group. In the span, by M (1763): a thousand copies of the plan resolved to be "printed and dispersed" in February 1755, and a notice of the first prizes ordered into the newspaper. M does not say what the newspaper was paid. Later: about 855 l. for advertisements and 1,099 l. for "Printing and Stationary" in the account to 1766. | R, M 1763. D, D 1768, figures only, later |
 | **Own account** | *Group:* weak. The naming is shown, and was put before the public: the advertisement of 1754 names "a Society for the encouragement of Arts, Manufactures and Commerce in Great Britain", when by the later tellings there were eleven; by M the title was taken on 5 February 1755, at seventeen members. The telling is not shown beyond the advertisement's words that they "have lately met together", and a vote of February 1755, reported by M in 1763 and not shown made public, that credits Shipley with the proposals and Baker with a practical plan. M, Dossie, Baker's account and Wood are accounts written afterward. | D, 1754, as reprinted M 1763. R, M 1763 |
 
-**Luck, kept outside the sheet.** Nothing was found that passes the README's
+**Luck, kept outside the sheet.** Nothing was found that passes the method page's
 test: no source shows an event, explained by no row, that changed the outcome.
 
 ## What has no row
@@ -520,3 +505,35 @@ as reprinted M 1763; before the span] By M the first premiums were adjudged on
 
 The Record row carries the limit of the chapter. The founding is known as its
 founders and members told it later.
+
+## About this text
+
+This is `working/chapter-v4.md` with its opening notes moved here and "the
+README" written as "the method page" (`METHOD.md`); nothing else differs.
+`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+
+*Version 4 (2026-12-23). By the ruling of this date on Tools (the method page): the grade goes by
+whether the equipment was new or newly affordable; an older means of copying
+that the group used is entered in the cell and does not earn a grade. The
+Tools cell is regraded from weak to absent. Nothing else differs from version 3, whose
+header follows.*
+
+*Version 3 (2026-12-22), made from draft 1 by cuts and source words after one
+fact-check, one cold read and one read-through. The draft was written from
+`arts-1754/dossier.md`; Baker's account (N) has since been read on its page,
+in Nichols's *Literary Anecdotes*, vol. v (1812), pp. 275-276, and the words
+put in from it here are from that page. Evidence tags: **[D]** documented: a
+text of the time says so. **[R]** reconstructed: later memory, one account,
+inference, or the researcher's count. Reported speech is [R] even in quotation
+marks. A tag covers the sentences back to the tag before it and names whose
+text it is: **M 1763**, a book by a member of the Society; **N**, an account
+by Henry Baker, a founder, in a print of 1812; **W 1913**, a history by the
+Society's Secretary; **D 1768**, another member's book; **P58**, **R60** and
+**L60**, the Society's own premium book of 1758 and its Rules and List of
+1760; **GM**, the *Gentleman's Magazine*; **DNB**, the *Dictionary of National
+Biography*. "As reprinted M 1763" marks a text of 1753-54 read only in that
+book. "Relayed" marks a text that came through a tool that returns short
+pieces. "Machine-read" marks a scan's text not checked against the page. DNB
+was read as a typed copy on a web page, relayed. A tag with none of these
+words was read on an image of the page. [Ruling] closes this project's ruling
+on who is inside.*

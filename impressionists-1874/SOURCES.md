@@ -1,0 +1,42 @@
+# Sources: 35 boulevard des Capucines, Paris, April 15, 1874
+
+Drawn from the research dossier. 'How read' is the researcher's own note.
+
+## Read
+- *Société anonyme des artistes peintres, sculpteurs, graveurs, etc. Première exposition 1874. 35, boulevard des Capucines, 35. Catalogue.* (Paris, Imprimerie Alcan-Lévy, 1874). How read: typed copy; four page images. [dossier.md:55]
+- *La Chronique des arts et de la curiosité*, supplement to the *Gazette des Beaux-Arts*, Paris, weekly, year 1874. How read: page images and machine text. [dossier.md:56]
+- The same weekly, years 1873, 1875, 1876, 1877. How read: machine text. [dossier.md:57]
+- Louis Leroy, "L'Exposition des impressionnistes", *Le Charivari*, 25 April 1874, as extracted in *La Renaissance de l'art français et des industries de luxe*, 1924. How read: typed copy of the 1924 extracts. [dossier.md:59]
+- Jules-Antoine Castagnary, "Exposition du boulevard des Capucines. Les Impressionnistes", *Le Siècle*, 29 April 1874. How read: typed copy. [dossier.md:58]
+- Ph. Burty, "The Paris Exhibitions", *The Academy* (London), 30 May 1874. How read: page image and machine text. [dossier.md:60]
+- Jules Claretie, *L'Art et les artistes français contemporains* (Paris, Charpentier, 1876). How read: page image. [dossier.md:61]
+- Théodore Duret, *Les Peintres impressionnistes* (pamphlet, 1878), as reprinted in his *Critique d'avant-garde*, Charpentier, 1885. How read: typed copy of the 1885 reprint. [dossier.md:62]
+- Théodore Duret, *Histoire des peintres impressionnistes* (Paris, Floury, 1919 printing; first edition 1906). How read: machine text. [dossier.md:63]
+- Ambroise Vollard, *La Vie et l'œuvre de Pierre-Auguste Renoir* (Paris, 1919). How read: machine text. [dossier.md:65]
+- Georges Rivière, *Renoir et ses amis* (Paris, Floury, 1921). How read: two page images; machine text. [dossier.md:64]
+- Gustave Geffroy, *Claude Monet, sa vie, son temps, son œuvre* (Paris, Crès, 1922). How read: machine text. [dossier.md:66]
+- Ministère de la Culture (France), "Les huit expositions impressionnistes (1874-1886)", index page. How read: web page. [dossier.md:67]
+- the same, "1874 – Première exposition". How read: web page. [dossier.md:68]
+- the same, "La Société nouvelle". How read: web page. [dossier.md:69]
+- the same, "1876 – Deuxième exposition". How read: web page. [dossier.md:70]
+- the same, "1877 – Troisième exposition". How read: web page. [dossier.md:71]
+- en.wikipedia, "First Impressionist Exhibition". How read: web page, plain-text extract. [dossier.md:72]
+- fr.wikipedia, "Première exposition des peintres impressionnistes". How read: web page, plain-text extract. [dossier.md:73]
+
+## Named but not opened
+- Paris daily press of 1874–1877. Reason: refused. [dossier.md:529]
+- *Le Charivari*, 1874. Reason: refused. [dossier.md:530]
+- John Rewald, *The History of Impressionism*. Reason: refused. [dossier.md:531]
+- National Gallery of Art, Washington, pages on the 1874 exhibition. Reason: refused. [dossier.md:532]
+- Musée d'Orsay, pages on the 1874 exhibition. Reason: refused. [dossier.md:533]
+- The catalogue of the sale of 24 March 1875 with Burty's preface. Reason: not searched for. [dossier.md:546]
+- *L'Artiste*, 1874 (Marc de Montifaud's review). Reason: not searched for. [dossier.md:547]
+- Paul Gachet, *Lettres impressionnistes au Dr Gachet*. Reason: no open authorised copy found. [dossier.md:543]
+- Lionello Venturi, *Les Archives de l'impressionnisme* (1939). Reason: no open authorised copy found. [dossier.md:542]
+- Janine Bailly-Herzberg (ed.), *Correspondance de Camille Pissarro*, vol. 1. Reason: in copyright; no open copy found. [dossier.md:540]
+- Berthe Morisot's correspondence (ed. Rouart). Reason: in copyright; no open copy found. [dossier.md:541]
+- Degas's letters (ed. Guérin). Reason: in copyright; no open copy found. [dossier.md:541]
+- Charles Moffett (ed.), *The New Painting* (1986). Reason: in copyright; not found open. [dossier.md:544]
+- Ruth Berson (ed.), *The New Painting: Impressionism 1874–1886, Documentation* (1996). Reason: in copyright; not found open. [dossier.md:544]
+- The Metropolitan Museum's *Origins of Impressionism* (1994). Reason: found late; not downloaded. [dossier.md:545]
+- Art Institute of Chicago, online scholarly catalogues. Reason: site offline. [dossier.md:539]

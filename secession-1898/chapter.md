@@ -1,24 +1,9 @@
 # The Secession's first exhibition, Vienna, March 1898
 
-*Version 4 (2026-12-21): Incumbent goes from present to strong, by the ruling on "independent" in the project
-README; nothing else differs from version 3.*
-
-*Version 3 (2026-12-19), made from version 2 by cuts and by restoring
-sentences the fact-check passed, after one read-through. Evidence tags:
-**[D]** documented, a text of the time says so. **[R]** reconstructed: later
-memory, one account, inference, or the researcher's own count. Reported or
-remembered speech is [R] even in quotation marks. A tag covers the sentences
-back to the tag before it. A tag says so where the source was not read as a
-page image: machine-read (a scan as a machine read it), or web page, relayed
-(a present-day web page that reached the researcher through a tool which
-passes on a model's reading and only short extracts). The sources are German.
-Most quotations are given in the researcher's English, which is not the
-source's words; the tag then says "researcher's translation from the German",
-shortened after its first use to "tr." Where the exact words matter, the
-German is given as the dossier has it, with the researcher's English after it
-in round brackets. Two writers' articles are read as their authors reprinted
-them in books, Ludwig Hevesi's in 1906 and Hermann Bahr's in 1900; the tag
-says so at the first use of each article and gives its date.*
+*Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
+the marks used for sources and the history of this text are under "About
+this text" at the foot. Sources are listed in `SOURCES.md` and the row
+definitions are in `METHOD.md`.*
 
 ## What this is about
 
@@ -479,7 +464,7 @@ art". [R, web page, relayed; tr.]
 
 ## Driver sheet
 
-Rows are defined in the project `README.md`. The work is the group's pictures,
+Rows are defined in the project `METHOD.md`. The work is the group's pictures,
 sculpture, rooms and journal. *The room* is the Gartenbaugesellschaft's
 building during the first exhibition. *The group* is the Vereinigung. *The
 scene* is as ruled near the head of the chapter, January 1897 to the end of
@@ -549,3 +534,29 @@ meant to, and the break in Hevesi's telling followed a censure. [D, Bahr, May
 1897; D, Hevesi, 30 May 1897] These are the leavers' friends. What the
 Künstlerhaus would have said of the same weeks is not in the record that was
 opened.
+
+## About this text
+
+This is `working/chapter-v4.md` with its opening notes moved here and "the
+README" written as "the method page" (`METHOD.md`); nothing else differs.
+`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+
+*Version 4 (2026-12-21): Incumbent goes from present to strong, by the ruling on "independent" in the project
+the method page; nothing else differs from version 3.*
+
+*Version 3 (2026-12-19), made from version 2 by cuts and by restoring
+sentences the fact-check passed, after one read-through. Evidence tags:
+**[D]** documented, a text of the time says so. **[R]** reconstructed: later
+memory, one account, inference, or the researcher's own count. Reported or
+remembered speech is [R] even in quotation marks. A tag covers the sentences
+back to the tag before it. A tag says so where the source was not read as a
+page image: machine-read (a scan as a machine read it), or web page, relayed
+(a present-day web page that reached the researcher through a tool which
+passes on a model's reading and only short extracts). The sources are German.
+Most quotations are given in the researcher's English, which is not the
+source's words; the tag then says "researcher's translation from the German",
+shortened after its first use to "tr." Where the exact words matter, the
+German is given as the dossier has it, with the researcher's English after it
+in round brackets. Two writers' articles are read as their authors reprinted
+them in books, Ludwig Hevesi's in 1906 and Hermann Bahr's in 1900; the tag
+says so at the first use of each article and gives its date.*

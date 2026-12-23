@@ -1,33 +1,9 @@
 # 72 Newman Street, December 19, 1849
 
-*Version 4 (2026-12-17). Added, on the owner's decision, and not by cutting:
-four passages on what the pictures were like and how the press took them
-(William Rossetti's preface of 1899 on what the first four hated and wanted,
-and on Raphael; *The Guardian* of August 1850; *The Times* of 7 May 1851), and
-the journal's entry of 15 December 1849 on Stephens's objection to his name
-being printed. Each was read on the page image before it was written in. The
-two newspapers are read as later reprints, and the tags say so. No grade was
-changed. No reader has read this version. Nothing else differs from version 3,
-whose header follows.*
-
-*Version 3 (2026-12-17). Draft 1 after its one fact-check (`factcheck.md`) and
-one cold read (`review.md`), corrected by cutting: where the fact-check
-faulted a claim, the claim or the faulted words were taken out, or the
-source's own words, as the fact-check read them on the page, were put in their
-place, and part of the cold read's list of cuts was applied. These are this
-project's decisions and not a source's: what members' families gave stays
-under Outside resources, by the README's wording for the Slack row; and four
-grades were changed (Incumbent and Density down to weak, after the fact-check;
-Rules and Tools as the first cold reader named them). A section "What has no
-row" was added. Version 3 applies the cuts of the one read-through of version
-2 (`readthrough-v2.md`) and mends one sentence that version 2 had made false.
-Promotion stays weak: the two readers differed on it. Evidence tags: **[D]**
-documented, a text of the time says so, or the text is itself the evidence.
-**[R]** reconstructed: later memory, one account told afterward, inference, or
-a count. Remembered or reported speech is [R] even in quotation marks. A tag
-covers the sentences back to the tag before it. The sources were read as
-scanned pages unless the tag says web page or names the later writer who
-carries the words. Most ages are the researcher's working.*
+*Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
+the marks used for sources and the history of this text are under "About
+this text" at the foot. Sources are listed in `SOURCES.md` and the row
+definitions are in `METHOD.md`.*
 
 ## What this is about
 
@@ -620,7 +596,7 @@ In March 1850, over a piece by a contributor, John Orchard, that used the word
 
 ## Driver sheet
 
-Rows are defined in the project `README.md`. The work is the group's pictures,
+Rows are defined in the project `METHOD.md`. The work is the group's pictures,
 sculpture and magazine. *The room* is the studio at 72 Newman Street on 19
 December 1849. *The group* is the seven. *The scene* is as ruled at the head
 of the chapter, London from May 1849 to the spring of 1850. *The industry* is
@@ -634,7 +610,7 @@ absent, weak, present, strong.
 | **Slack** | *Group:* present. Livings that did not depend on the new work: William Rossetti's clerk's salary, Stephens's days at the Museum. Money was short. What families gave is under Outside resources, by the ruling. | D for Stephens. R for the rest |
 | **Rules** | *Industry:* present, effect not shown. Terms of outside bodies: the ten per cent on the entire sale of the magazine that the publishers asked; the Free Exhibition's charge for space and its percentage on sales. No law or ban with an effect on the group was found. | D for the publishers. R for the Free Exhibition |
 | **Tools** | *Group:* absent. Etching and print multiplied the work in the magazine; neither is shown to be new to them or newly cheap. A daguerreotype and a calotype copied finished pictures. Nothing ties the group's start to a new tool. | D |
-| **Density** | *Scene:* weak. Span: central London. Two large evenings on 10 and 11 January 1850; by the memoir, few days in a year without two or more members together. Those two evenings and the monthly meetings were arranged. By December 1850, after the fourth number, meetings were "shamefully obsolete". All from one family's papers. | D for the journal. R for the memoir |
+| **Density** | *Scene:* weak. Span: central London. Two large evenings on 10 and 11 January 1850; by the memoir, few days in a year without two or more members together. Those two evenings were arranged. Monthly meetings in the members' rooms in turn are the memoir's. By December 1850, after the fourth number, meetings were "shamefully obsolete". All from one family's papers. | D for the journal. R for the memoir |
 | **Filter** | *Group:* present. Level: the group, with outsiders voting on the title. Membership by consent: seven argued as a limit in January 1850; Collins opposed in November 1850 and election by ballot in 1851, both after the fourth number. In the industry: the Academy's hanging, and buyers. | D, one writer's journal |
 | **Connectors** | *Scene:* present. All outside by the ruling. Haynes, from the group to its publishers. Egg, from Hunt to a buyer. Charlotte Polidori, from the Rossettis to the Marchioness of Bath. Munro, the secret of the initials to a newspaper writer. Bellamy, to *The John Bull*. Patmore, to Ruskin, in 1851, after the fourth number. | D for Haynes, Egg, Bellamy and Patmore; D as the journal's conjecture, and R, for Munro. R for Polidori |
 | **Stakes** | *Person:* present. Sales: Rossetti's preferred pictures "not for the market"; a commission Millais threw up. Conscience: Collinson's letter of resignation. Standing: the names withheld; four days before the vote Stephens had objected to his own name being printed; the reason was guessed later. | D for Rossetti, Millais, Collinson and Stephens. R for the reason |
@@ -684,3 +660,45 @@ newspapers. [D]
 What the sheet cannot show is the evening from any side but one. The man who
 lost on the names is the man who wrote it down, and fifty years later he chose
 what would be printed. [D; R]
+
+## About this text
+
+This is `working/chapter-v5.md` with its opening notes moved here and "the
+README" written as "the method page" (`METHOD.md`); nothing else differs.
+`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+
+*Version 5 (2026-12-23). By the ruling of this date on Density (the method page): a meeting on a fixed
+day that recurs without a fresh summons is a standing occasion and counts. The
+Density cell no longer calls the monthly meetings arranged. The grade stays
+weak: the monthly meetings are later memory, and the journal of the time shows
+them lapsed. Nothing else differs from version 4, whose
+header follows.*
+
+*Version 4 (2026-12-17). Added, on the owner's decision, and not by cutting:
+four passages on what the pictures were like and how the press took them
+(William Rossetti's preface of 1899 on what the first four hated and wanted,
+and on Raphael; *The Guardian* of August 1850; *The Times* of 7 May 1851), and
+the journal's entry of 15 December 1849 on Stephens's objection to his name
+being printed. Each was read on the page image before it was written in. The
+two newspapers are read as later reprints, and the tags say so. No grade was
+changed. No reader has read this version. Nothing else differs from version 3,
+whose header follows.*
+
+*Version 3 (2026-12-17). Draft 1 after its one fact-check (`factcheck.md`) and
+one cold read (`review.md`), corrected by cutting: where the fact-check
+faulted a claim, the claim or the faulted words were taken out, or the
+source's own words, as the fact-check read them on the page, were put in their
+place, and part of the cold read's list of cuts was applied. These are this
+project's decisions and not a source's: what members' families gave stays
+under Outside resources, by the method page's wording for the Slack row; and four
+grades were changed (Incumbent and Density down to weak, after the fact-check;
+Rules and Tools as the first cold reader named them). A section "What has no
+row" was added. Version 3 applies the cuts of the one read-through of version
+2 (`readthrough-v2.md`) and mends one sentence that version 2 had made false.
+Promotion stays weak: the two readers differed on it. Evidence tags: **[D]**
+documented, a text of the time says so, or the text is itself the evidence.
+**[R]** reconstructed: later memory, one account told afterward, inference, or
+a count. Remembered or reported speech is [R] even in quotation marks. A tag
+covers the sentences back to the tag before it. The sources were read as
+scanned pages unless the tag says web page or names the later writer who
+carries the words. Most ages are the researcher's working.*

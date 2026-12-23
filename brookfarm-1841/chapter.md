@@ -1,23 +1,9 @@
 # Brook Farm, West Roxbury, April 1841
 
-*Version 3 (2026-12-18). Version 2 was read through once (`readthrough-v2.md`,
-run on Opus 5.5); this version mends what that found (`corrections-v3.json`),
-and no reader has read it. Draft 1 was written from
-`brookfarm-1841/dossier.md` and nothing else; it was fact-checked
-(`factcheck.md`) and read cold (`review.md`), both run on Opus 5.5. Version 2
-was made from it by cuts and by source words read on their page images
-(`corrections-v2.json`). Evidence tags: **[D]** documented, a text of the time
-says so. **[R]** reconstructed: later memory, a later book, one account,
-inference, or a count. Reported speech is [R] even in quotation marks. A tag
-covers the sentences back to the tag before it. Unless a tag says otherwise,
-the words were read on an image of a printed page. Otherwise the tag says
-machine-read (a scan as a machine read it); web text (a public transcription
-that reached the researcher in short pieces and was not seen as a page); or
-the later book that carries a paper whose original was not seen: Frothingham
-(*George Ripley*, 1882), Codman (*Brook Farm: Historic and Personal Memoirs*,
-1894) or Swift (*Brook Farm: Its Members, Scholars, and Visitors*, 1900). No
-manuscript was seen. Hawthorne's letters are from the printing of 1907 unless
-that of 1868 is named. Days of the week are the researcher's counting.*
+*Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
+the marks used for sources and the history of this text are under "About
+this text" at the foot. Sources are listed in `SOURCES.md` and the row
+definitions are in `METHOD.md`.*
 
 ## What this is about
 
@@ -497,7 +483,7 @@ was the unfinished Phalanstery, by Frothingham and Swift. The auction was on
 
 ## Driver sheet
 
-Rows are defined in the project `README.md`. The work is the way of living and
+Rows are defined in the project `METHOD.md`. The work is the way of living and
 working the group set up, with its school. *The room* is the farmhouse and
 barn on 12 to 16 April 1841. *The group* and *the scene* are as ruled at the
 head of the chapter, from April 1841 to the end of 1841. The occasion is a
@@ -523,7 +509,7 @@ cell carries one grade: absent, weak, present, strong.
 | **Promotion** | *Group:* absent. Nothing was found for 1841 of the community paying for notice or designing a look; what was searched is under "Not settled". The *Dial* account of January 1842 is by "A sympathizing critic", not shown to be inside, and is Record. | R, the researcher's search. D, in Frothingham, for the *Dial* |
 | **Own account** | *Group:* present. The naming is shown: "Brook Farm" as a letter head from 28 April; the name in Article I, 29 September. "Mr. Ripley's Utopia" is from November 1840, before the months. The telling is shown once: Ripley's letter of 17 December 1841, "We are now in full operation as a family of workers, teachers, and students". Smallness: ten subscribers and twenty-four shares in the autumn. Nothing put before the public by a person inside was found for 1841. | D for the letters. D, in Frothingham, for Article I and the table. D, in Frothingham, for Ripley's letter |
 
-**Luck, kept outside the sheet.** Nothing passes the README's test within the
+**Luck, kept outside the sheet.** Nothing passes the method page's test within the
 months of the sheet: the snow of the first days changed what can be known and
 not what happened, and the fire of 1846 is more than four years outside them.
 [R]
@@ -568,3 +554,28 @@ scene worked are filled almost wholly from after the April days, and within
 chapter: the first days are known because one man wrote of them in jest to the
 woman he meant to marry, and his letters are read in two printings that
 disagree.
+
+## About this text
+
+This is `working/chapter-v3.md` with its opening notes moved here and "the
+README" written as "the method page" (`METHOD.md`); nothing else differs.
+`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+
+*Version 3 (2026-12-18). Version 2 was read through once (`readthrough-v2.md`,
+run on Opus 5.5); this version mends what that found (`corrections-v3.json`),
+and no reader has read it. Draft 1 was written from
+`brookfarm-1841/dossier.md` and nothing else; it was fact-checked
+(`factcheck.md`) and read cold (`review.md`), both run on Opus 5.5. Version 2
+was made from it by cuts and by source words read on their page images
+(`corrections-v2.json`). Evidence tags: **[D]** documented, a text of the time
+says so. **[R]** reconstructed: later memory, a later book, one account,
+inference, or a count. Reported speech is [R] even in quotation marks. A tag
+covers the sentences back to the tag before it. Unless a tag says otherwise,
+the words were read on an image of a printed page. Otherwise the tag says
+machine-read (a scan as a machine read it); web text (a public transcription
+that reached the researcher in short pieces and was not seen as a page); or
+the later book that carries a paper whose original was not seen: Frothingham
+(*George Ripley*, 1882), Codman (*Brook Farm: Historic and Personal Memoirs*,
+1894) or Swift (*Brook Farm: Its Members, Scholars, and Visitors*, 1900). No
+manuscript was seen. Hawthorne's letters are from the printing of 1907 unless
+that of 1868 is named. Days of the week are the researcher's counting.*

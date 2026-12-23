@@ -1,44 +1,9 @@
 # George Ripley's house, Boston, September 19, 1836
 
-*Version 4 (2026-12-17). On the owner's decisions: the third question (what
-the meetings and the magazine ran on) was dropped, with the passages on the
-magazine's editing in 1842-43, on finding readers, on the loss and on its last
-publisher; and three introductions were added, not by cutting, each read on
-its page image first: who Andrews Norton was (Cooke), what school the
-Unitarians belonged to (Frothingham, 1876), and what Brook Farm was (its
-articles of 1841, as Frothingham prints them). Emerson's $22,000 stays out of
-the sheet. No grade was changed. No reader has read this version. Version 3's
-header follows.*
-
-*Version 3 (2026-12-17). Version 2 after its one read-through
-(`readthrough-v2.md`), whose cuts were applied: the Peabody whom version 2 had
-counted inside is taken out (one of his two lists was an editors' note of
-1911, which this chapter does not count); Density goes back to weak and
-Outside resources to weak; and the chapter no longer calls the Tucker estate a
-family's, since no quoted words say whose it was. Emerson's $22,000 is now
-counted in no row. No reader has read this version. Version 2's header
-follows.*
-
-*Version 2 (2026-12-17). Draft 1 after its one fact-check (`factcheck.md`) and
-one cold read (`review.md`), corrected by cutting: where the fact-check
-faulted a claim, the claim or the faulted words were taken out, or the
-source's own words, as the fact-check read them on the page, were put in their
-place, and part of the cold read's list of cuts was applied. These are this
-project's decisions and not a source's: a surname on a list of the time is
-counted as the person, which puts a Robbins inside; a note by the journal's
-editors of 1911 is not counted as a record made at the time; Emerson's income
-from "The Tucker estate" is entered under Outside resources; and six grades
-were changed (Slack, Rules and Filter to weak, Density and Terms to absent,
-Outside resources to present). No reader has read this version. Evidence tags:
-**[D]** documented, a text of the time says so, or the text is itself the
-evidence. **[R]** reconstructed: later memory, one later account, inference,
-or a count made by the researcher or for this chapter. Reported or remembered
-speech is [R] even when it is given in quotation marks. A tag covers the
-sentences back to the tag before it. Where the words were not read on an image
-of the printed page, the tag says so: machine-read (a scan as a machine read
-it) or web page (a short extract returned by a tool and not compared with the
-page). "Carried by" names the later writer through whom a text of the time is
-known. Spellings are the sources' own.*
+*Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
+the marks used for sources and the history of this text are under "About
+this text" at the foot. Sources are listed in `SOURCES.md` and the row
+definitions are in `METHOD.md`.*
 
 ## What this is about
 
@@ -557,7 +522,7 @@ come". [R, Hedge in Cooke]
 
 ## Driver sheet
 
-Rows are defined in the project `README.md`. The work is the talk, sermons and
+Rows are defined in the project `METHOD.md`. The work is the talk, sermons and
 essays of these people, and the magazine. *The room* is George Ripley's house
 on 19 September 1836. *The group* is the people inside by the ruling at the
 head of the chapter. *The scene* is the group with its meetings and *The
@@ -608,3 +573,49 @@ chapter]
 
 The limit of the chapter is in the Record row. What happened in the room on 19
 September 1836 is what one man wrote the next day, less what the editors cut.
+
+## About this text
+
+This is `working/chapter-v4.md` with its opening notes moved here and "the
+README" written as "the method page" (`METHOD.md`); nothing else differs.
+`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+
+*Version 4 (2026-12-17). On the owner's decisions: the third question (what
+the meetings and the magazine ran on) was dropped, with the passages on the
+magazine's editing in 1842-43, on finding readers, on the loss and on its last
+publisher; and three introductions were added, not by cutting, each read on
+its page image first: who Andrews Norton was (Cooke), what school the
+Unitarians belonged to (Frothingham, 1876), and what Brook Farm was (its
+articles of 1841, as Frothingham prints them). Emerson's $22,000 stays out of
+the sheet. No grade was changed. No reader has read this version. Version 3's
+header follows.*
+
+*Version 3 (2026-12-17). Version 2 after its one read-through
+(`readthrough-v2.md`), whose cuts were applied: the Peabody whom version 2 had
+counted inside is taken out (one of his two lists was an editors' note of
+1911, which this chapter does not count); Density goes back to weak and
+Outside resources to weak; and the chapter no longer calls the Tucker estate a
+family's, since no quoted words say whose it was. Emerson's $22,000 is now
+counted in no row. No reader has read this version. Version 2's header
+follows.*
+
+*Version 2 (2026-12-17). Draft 1 after its one fact-check (`factcheck.md`) and
+one cold read (`review.md`), corrected by cutting: where the fact-check
+faulted a claim, the claim or the faulted words were taken out, or the
+source's own words, as the fact-check read them on the page, were put in their
+place, and part of the cold read's list of cuts was applied. These are this
+project's decisions and not a source's: a surname on a list of the time is
+counted as the person, which puts a Robbins inside; a note by the journal's
+editors of 1911 is not counted as a record made at the time; Emerson's income
+from "The Tucker estate" is entered under Outside resources; and six grades
+were changed (Slack, Rules and Filter to weak, Density and Terms to absent,
+Outside resources to present). No reader has read this version. Evidence tags:
+**[D]** documented, a text of the time says so, or the text is itself the
+evidence. **[R]** reconstructed: later memory, one later account, inference,
+or a count made by the researcher or for this chapter. Reported or remembered
+speech is [R] even when it is given in quotation marks. A tag covers the
+sentences back to the tag before it. Where the words were not read on an image
+of the printed page, the tag says so: machine-read (a scan as a machine read
+it) or web page (a short extract returned by a tool and not compared with the
+page). "Carried by" names the later writer through whom a text of the time is
+known. Spellings are the sources' own.*

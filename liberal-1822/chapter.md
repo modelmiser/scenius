@@ -1,22 +1,9 @@
 # Casa Lanfranchi, Pisa, July 1822
 
-*Version 3 (2026-12-17). Version 2 was read through once
-(`readthrough-v2.md`); this version mends what that found
-(`corrections-v3.json`) and no reader has read it. Draft 1 (`draft-v1.md`) was
-written from `dossier.md` alone, then fact-checked (`factcheck.md`) and read
-cold (`review.md`). Version 2 was made from it by cuts and by source words,
-each read on its page first; the changes are in `corrections-v2.json`. The
-first number was read in its second edition; the newspapers and the trial
-reports were not opened. Evidence tags: **[D]** documented: a text of the time
-says so, or the text is itself the evidence. It means that the thing was said,
-not that it is true. **[R]** reconstructed: later memory, a later editor's
-note, inference, or a count. Remembered or reported speech is [R] even in
-quotation marks; a letter of the time that reports what someone said is [D] as
-a report. A tag covers the sentences back to the tag before it. Where a tag
-adds nothing, the words were read on a picture of the printed page. Otherwise
-it says how they were read: machine-read (a computer's reading of the scan),
-web page (short extracts returned from a web page), or carried by the later
-writer who quotes them. Old spellings are kept.*
+*Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
+the marks used for sources and the history of this text are under "About
+this text" at the foot. Sources are listed in `SOURCES.md` and the row
+definitions are in `METHOD.md`.*
 
 ## What this is about
 
@@ -508,7 +495,7 @@ at any rate at *present* ;" [D]
 
 ## Driver sheet
 
-Rows are defined in the project `README.md`. The work is the journal and what
+Rows are defined in the project `METHOD.md`. The work is the journal and what
 was printed in it. *The group* is the four persons inside by the ruling:
 Byron, Shelley, Leigh Hunt and John Hunt. *The scene* is the group with its
 journal, from August 1821 to the end of 1823.
@@ -526,7 +513,7 @@ journal, from August 1821 to the end of 1823.
 | **Stakes** | *Group:* strong. Two independent writers of the time on a living: Leigh Hunt, that Byron could "set up not only myself and family in our finances again" (21 September 1821); Shelley on Hunt's "whole dependence" (4 July 1822, the July days). Standing: Byron on what it might cost him in "character, fame, money" (25 December 1822). Liberty and money: the poem was John Hunt's to publish "at his *own* risk" (Byron, 6 July 1822), and he was prosecuted for it. Shelley's words on dependence are also cited under Slack, which is not graded strong. | D |
 | **Record** | *Scene:* present. July days: letters by Hunt, Byron, Shelley and Williams, Williams's journal to 4 July, and one note made in the room. A hostile magazine spoke of the plan in February 1822, the *Examiner* announced the number on 29 September 1822, the public met the work itself in the printed number, and two papers are quoted attacking it. | D; the magazine and papers carried by Prothero |
 | **Place** | *Scene:* present, several places. July days: Pisa, with letters to London. Later months: Albaro near Genoa; printed and published in London. Channels: post and ship. | D; R for Albaro |
-| **Outside resources** | *Scene:* weak. Family: Shelley's quarterly money, by an editor's note an allowance from his father. Goods: Murray's copy of the "Vision", given up at its author's order, and the wrong one. Service: Kinnaird found counsel for John Hunt (January 1823); an editor says that Byron, who is inside, paid. On what terms Kinnaird acted is not shown. Noted and not graded, because the README's row does not list work: by a modern list, pieces by writers whom the ruling leaves outside were printed in the numbers. | D for Murray and Kinnaird. R for the allowance, the paying and the list |
+| **Outside resources** | *Scene:* weak. Family: Shelley's quarterly money, by an editor's note an allowance from his father. Goods: Murray's copy of the "Vision", given up at its author's order, and the wrong one. Service: Kinnaird found counsel for John Hunt (January 1823); an editor says that Byron, who is inside, paid. On what terms Kinnaird acted is not shown. Noted and not graded, because the method page's row does not list work: by a modern list, pieces by writers whom the ruling leaves outside were printed in the numbers. | D for Murray and Kinnaird. R for the allowance, the paying and the list |
 | **Terms** | *Group:* strong. Profits to be shared, in two writers' words of the time: Shelley reporting Byron's proposal, "share the profits" (26 August 1821); Leigh Hunt to John, "the account of profits to be given in to L^d Byron from the magazine" (14 August 1822). Leigh Hunt also wrote of one poem, "print for our mutual benefit" (8 July 1822, the July days). The letter of 14 August is read in an editor's note. Shelley's letter is also cited under Connectors, which is not graded strong. Limits: Shelley would take no share, and kept that from Byron. Equal shares as a settled term is Hunt's of 1828. | D, the letter of 14 August carried by Prothero; R for 1828 |
 | **Promotion** | *Scene:* weak. Later months: Byron calls an advertisement John Hunt's, and objects to the use of his name in it (9 October 1822). What it advertised is an editor's guess; payment is not shown. The *Examiner*'s own announcement is counted under Record. No designed look was found. | D; R for what was advertised |
 | **Own account** | *Scene:* weak. Naming: the journal is named, not the group. *Hesperides* was Byron's own by Hunt's letter of 8 July 1822, the July days, and was dropped. *The Liberal* was Byron's by Hunt's book of 1828 only; it was before the public in October 1822. Telling: the Preface, in public, speaks as "we" and mourns the friend "who was to share our task". How small: four persons by the ruling. | D; R for who named *The Liberal* |
@@ -576,3 +563,27 @@ and it was John Hunt who was indicted. [D; D, web page, for the petition]
 
 Two rows are graded strong: Stakes and Terms. Each rests partly on the July
 days.
+
+## About this text
+
+This is `working/chapter-v3.md` with its opening notes moved here and "the
+README" written as "the method page" (`METHOD.md`); nothing else differs.
+`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+
+*Version 3 (2026-12-17). Version 2 was read through once
+(`readthrough-v2.md`); this version mends what that found
+(`corrections-v3.json`) and no reader has read it. Draft 1 (`draft-v1.md`) was
+written from `dossier.md` alone, then fact-checked (`factcheck.md`) and read
+cold (`review.md`). Version 2 was made from it by cuts and by source words,
+each read on its page first; the changes are in `corrections-v2.json`. The
+first number was read in its second edition; the newspapers and the trial
+reports were not opened. Evidence tags: **[D]** documented: a text of the time
+says so, or the text is itself the evidence. It means that the thing was said,
+not that it is true. **[R]** reconstructed: later memory, a later editor's
+note, inference, or a count. Remembered or reported speech is [R] even in
+quotation marks; a letter of the time that reports what someone said is [D] as
+a report. A tag covers the sentences back to the tag before it. Where a tag
+adds nothing, the words were read on a picture of the printed page. Otherwise
+it says how they were read: machine-read (a computer's reading of the scan),
+web page (short extracts returned from a web page), or carried by the later
+writer who quotes them. Old spellings are kept.*

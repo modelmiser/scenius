@@ -1,6 +1,6 @@
 # Checked claims: Society of Arts 1754
 
-Built by `tools/build_checked.py` from the fact-check files, against `chapter-v3.md`.
+Built by `tools/build_checked.py` from the fact-check files, against `chapter-v4.md`.
 Do not edit by hand; run the script again after any change to the chapter.
 
 What is on this list: each row a fact-checker judged faithful, where the words the
@@ -239,3 +239,13 @@ stands in the current chapter. No check covers it. Listed from
 84. new
 
 Listed: 84. Replacements that only removed text: 0. No longer in the chapter as applied: 0.
+
+## Not checked: wording put in after the fact-check
+
+Each passage below replaced an earlier one after the last fact-check and still
+stands in the current chapter. No check covers it. Listed from
+`corrections-v4.json`, the replacements as they were applied.
+
+85. new
+
+Listed: 85. Replacements that only removed text: 0. No longer in the chapter as applied: 0.

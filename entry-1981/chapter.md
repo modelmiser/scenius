@@ -1,35 +1,9 @@
 # 7th St. Entry, Minneapolis, September 5, 1981
 
-*Version 5 (2026-12-16). Row 15, Own account, was added to the driver sheet:
-the paragraph on it was moved from "What has no row" into the sheet, unchanged
-but for its grade word; the quoted wording, now in the README, and the words
-"part sighting" were cut. Nothing else differs from version 4, whose header
-follows.*
-
-*Version 4 (2026-12-16). Row 14, Promotion, was added to the driver sheet: the
-paragraph on it was moved from "What has no row" into the sheet, unchanged but
-for its grade word. Nothing else differs from version 3, whose header
-follows.*
-
-*Version 3 (2026-12-16). Row 13, Terms, was added to the driver sheet: the
-paragraph on it was moved from "What has no row" into the sheet, unchanged but
-for a grade word where it had none. A ruling on who counts as inside the scene
-was also written in, labelled as the project's own (owner delegated the
-decision), and the answer to the second question now uses it. Nothing else
-differs from version 2, whose header follows.*
-
-*Version 2. Draft 1 after its one fact-check (`factcheck.md`) and one cold
-read (`review.md`), corrected by cutting: where the fact-check faulted a
-claim, the claim or the faulted words were taken out, or the source's own
-words, as the fact-check read them, were put in their place. Where a cut left
-a sentence broken, a few joining words were changed. `corrections-v2.json`
-lists every change. No further check has been run; `CHECKED.md` in this folder
-lists the claims a check covers. Written only from `entry-1981/dossier.md`.
-Evidence tags: **[D]** documented, a source says so. **[R]** reconstructed:
-later memory, one account, or inference. Remembered speech is [R] even when it
-is given in quotation marks. A tag covers the sentences back to the tag before
-it, and says so where the source is a later listing, a firm's own later web
-page, or a transcription.*
+*Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
+the marks used for sources and the history of this text are under "About
+this text" at the foot. Sources are listed in `SOURCES.md` and the row
+definitions are in `METHOD.md`.*
 
 Five limits apply throughout. Nobody on this project has listened to or
 watched any recording, so the music is described in the words of reviewers and
@@ -518,7 +492,7 @@ the other. It does not support an immediate signing or a rejection in 1979.
 
 ## Driver sheet
 
-Rows are defined in the project `README.md`. The work is two bands' songs,
+Rows are defined in the project `METHOD.md`. The work is two bands' songs,
 played and recorded. *The room* is the 7th St. Entry on September 5, 1981.
 *The group* is one band and the people who worked for it. *The scene* is as
 defined at the head of the chapter: the Minneapolis and St. Paul bands, rooms,
@@ -587,3 +561,40 @@ not sold.
 The Record row carries the limit of this chapter. The night was chosen because
 both bands were billed in one room where a local label was recording. No
 report of it written afterwards was found.
+
+## About this text
+
+This is `working/chapter-v5.md` with its opening notes moved here and "the
+README" written as "the method page" (`METHOD.md`); nothing else differs.
+`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+
+*Version 5 (2026-12-16). Row 15, Own account, was added to the driver sheet:
+the paragraph on it was moved from "What has no row" into the sheet, unchanged
+but for its grade word; the quoted wording, now in the method page, and the words
+"part sighting" were cut. Nothing else differs from version 4, whose header
+follows.*
+
+*Version 4 (2026-12-16). Row 14, Promotion, was added to the driver sheet: the
+paragraph on it was moved from "What has no row" into the sheet, unchanged but
+for its grade word. Nothing else differs from version 3, whose header
+follows.*
+
+*Version 3 (2026-12-16). Row 13, Terms, was added to the driver sheet: the
+paragraph on it was moved from "What has no row" into the sheet, unchanged but
+for a grade word where it had none. A ruling on who counts as inside the scene
+was also written in, labelled as the project's own (owner delegated the
+decision), and the answer to the second question now uses it. Nothing else
+differs from version 2, whose header follows.*
+
+*Version 2. Draft 1 after its one fact-check (`factcheck.md`) and one cold
+read (`review.md`), corrected by cutting: where the fact-check faulted a
+claim, the claim or the faulted words were taken out, or the source's own
+words, as the fact-check read them, were put in their place. Where a cut left
+a sentence broken, a few joining words were changed. `corrections-v2.json`
+lists every change. No further check has been run; `CHECKED.md` in this folder
+lists the claims a check covers. Written only from `entry-1981/dossier.md`.
+Evidence tags: **[D]** documented, a source says so. **[R]** reconstructed:
+later memory, one account, or inference. Remembered speech is [R] even when it
+is given in quotation marks. A tag covers the sentences back to the tag before
+it, and says so where the source is a later listing, a firm's own later web
+page, or a transcription.*

@@ -1,20 +1,9 @@
 # Spring Gardens, London, November 1797
 
-*Version 3 (2026-12-17). Version 2 was read through once
-(`readthrough-v2.md`); this version mends what that found
-(`corrections-v3.json`) and no reader has read it. Draft 1 (`draft-v1.md`) was
-written from `dossier.md` and its supplement `dossier-b.md` alone, then
-fact-checked (`factcheck.md`) and read cold (`review.md`). Version 2 was made
-from it by cuts, by source words read on their page images, and by a few
-joining sentences (`corrections-v2.json`). Evidence tags: **[D]** documented:
-a text of the time says so, or the text is itself the evidence. **[R]**
-reconstructed: later memory, one later account, inference, or a count.
-Reported or remembered speech is [R] even in quotation marks. A tag covers the
-sentences back to the tag before it. A tag says so where the source was not
-read as a page image: "machine-read" (a scan as a machine read it), "relayed"
-(a fragment of a web page or catalogue passed on by a search tool; the page
-was not seen), or the name of the later writer who carries it. **[Ruling]**
-marks this project's own rule for sorting people, which states no fact.*
+*Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
+the marks used for sources and the history of this text are under "About
+this text" at the foot. Sources are listed in `SOURCES.md` and the row
+definitions are in `METHOD.md`.*
 
 Two limits apply throughout. The paper was read only in a collected edition of
 1799, called on its title page "Fourth Edition, Revised and Corrected", and
@@ -503,7 +492,7 @@ any print. [R, relayed] Of the time there is Frere's "our".
 
 ## Driver sheet
 
-Rows are defined in the project `README.md`. The work is the paper: its prose
+Rows are defined in the project `METHOD.md`. The work is the paper: its prose
 against other newspapers and its verse. *The room* is Spring Gardens as
 Frere's letter gives it on 14 November 1797. *The group* is Frere and Canning,
 by the ruling, and is two persons. *The scene* is those two and the paper,
@@ -571,3 +560,25 @@ giving the paper anything. [R]
 No row is graded strong. The Record row carries the limit of the chapter. The
 start of the paper is known from one letter, kept by the friend it was sent to
 and printed, with cuts, in 1909.
+
+## About this text
+
+This is `working/chapter-v3.md` with its opening notes moved here and "the
+README" written as "the method page" (`METHOD.md`); nothing else differs.
+`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+
+*Version 3 (2026-12-17). Version 2 was read through once
+(`readthrough-v2.md`); this version mends what that found
+(`corrections-v3.json`) and no reader has read it. Draft 1 (`draft-v1.md`) was
+written from `dossier.md` and its supplement `dossier-b.md` alone, then
+fact-checked (`factcheck.md`) and read cold (`review.md`). Version 2 was made
+from it by cuts, by source words read on their page images, and by a few
+joining sentences (`corrections-v2.json`). Evidence tags: **[D]** documented:
+a text of the time says so, or the text is itself the evidence. **[R]**
+reconstructed: later memory, one later account, inference, or a count.
+Reported or remembered speech is [R] even in quotation marks. A tag covers the
+sentences back to the tag before it. A tag says so where the source was not
+read as a page image: "machine-read" (a scan as a machine read it), "relayed"
+(a fragment of a web page or catalogue passed on by a search tool; the page
+was not seen), or the name of the later writer who carries it. **[Ruling]**
+marks this project's own rule for sorting people, which states no fact.*
