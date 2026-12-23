@@ -1,6 +1,7 @@
 # Sources: Wednesday Night at the OK Hotel, 1991
 
-Drawn from the research dossier. 'How read' is the researcher's own note.
+Drawn from the research dossier, which is not published
+(see `working/DOSSIER-HELD.md`); the line references are kept for the record. 'How read' is the researcher's own note.
 
 ## Read
 - Everett True, "Sub Pop. Seattle: Rock City", *Melody Maker* (18 March 1989). How read: typed copy, Nirvana section only. [dossier.md:94]

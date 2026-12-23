@@ -555,7 +555,8 @@ two ways in his own later accounts.
 
 This is `working/chapter-v6.md` with its opening notes moved here and "the
 README" written as "the method page" (`METHOD.md`); nothing else differs.
-`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+`CHECKED.md` cites the line numbers of that file. The notes, newest first
+("whose header follows" means the next note below):
 
 *Version 6 (2026-12-17). On the owner's decision that the method page's wording for
 the Slack row holds in every chapter, what members' families gave or lent was
@@ -575,8 +576,8 @@ one cold read (`review.md`), corrected by cutting: where the fact-check
 faulted a claim, the claim or the faulted words were taken out, or the
 source's own words, as the fact-check read them, were put in their place. By
 the owner's delegated decisions the ruling was brought into line with the
-the method page (things hired or bought are not Outside resources; Promotion as the
-the method page words it), six grades were lowered, the occasion is said to be also a
+method page (things hired or bought are not Outside resources; Promotion as the
+method page words it), six grades were lowered, the occasion is said to be also a
 first hearing in print, and a section "What has no row" was added.
 `corrections-v2.json` lists every change. No further check has been run;
 `CHECKED.md` in this folder lists the claims a check covers. The fact-check
@@ -586,7 +587,7 @@ after one read-through (`readthrough-v2.md`), by cuts only, the sentence on a
 first hearing in print taken out again; the cuts are at the end of
 `corrections-v2.json`. Version 4 (2026-12-16) mends evidence tags that the
 cuts had left covering the wrong sentences; no sentence of the chapter was
-changed. Written from `bronx-1978/dossier.md`, with a few passages in source
+changed. Written from `bronx-1978/working/dossier.md`, with a few passages in source
 words taken from `factcheck.md`. Evidence tags: **[D]** documented: a text or
 object of the time (1971 to 1979) says so, or the text is itself the evidence.
 **[R]** reconstructed: later memory, one account, inference, or the

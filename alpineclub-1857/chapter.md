@@ -15,7 +15,7 @@ mountainous ranges." [D, M, 1957]
 The occasion is one meeting: Tuesday 22 December 1857, called for half past
 seven in the evening at Ashley's Hotel, 12 Henrietta Street, Covent Garden.
 [D, M, 1957] In this project's terms it is a founding. On a founding the
-the method page lets the rows about how the scene worked be filled from later months,
+method page lets the rows about how the scene worked be filled from later months,
 and here each cell says what year its matter is from. The occasion was chosen
 for its record and its bearing. The rules, who could join and what it cost
 were all before it. Of the occasions the researcher tested, it is the only one
@@ -521,7 +521,8 @@ the span. [R, M-later] No row is strong.
 
 This is `working/chapter-v3.md` with its opening notes moved here and "the
 README" written as "the method page" (`METHOD.md`); nothing else differs.
-`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+`CHECKED.md` cites the line numbers of that file. The notes, newest first
+("whose header follows" means the next note below):
 
 *Version 3 (2026-12-20), made from version 2 by cuts, source words and a few
 tags, after one read-through. Evidence tags: **[D]** documented: a text of the

@@ -1,6 +1,7 @@
 # Sources: San Francisco, December 9, 1968
 
-Drawn from the research dossier. 'How read' is the researcher's own note.
+Drawn from the research dossier, which is not published
+(see `working/DOSSIER-HELD.md`); the line references are kept for the record. 'How read' is the researcher's own note.
 
 ## Read
 - D. C. Engelbart, "Augmenting Human Intellect: A Conceptual Framework" (1962). How read: front matter machine text; body typed copy. [dossier.md:70]

@@ -502,11 +502,12 @@ strong by the fact-check, and are left at present.
 
 This is `working/chapter-v3.md` with its opening notes moved here and "the
 README" written as "the method page" (`METHOD.md`); nothing else differs.
-`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+`CHECKED.md` cites the line numbers of that file. The notes, newest first
+("whose header follows" means the next note below):
 
 *Version 3 (2026-12-22), made from draft 1 by cuts, source words and regraded
 cells after one fact-check, one cold read and one read-through. The draft was
-written from `holyclub-1730/dossier.md`; the words put in here from Tyerman's
+written from `holyclub-1730/working/dossier.md`; the words put in here from Tyerman's
 pp. 14, 28, 29 and 158 and from Curnock's pp. 90, 94 and 97 and from
 Whitehead's p. 247 were read on those pages; Whitefield's clause on who
 attended and Gambold's "slow in coming" were taken from the fact-check's

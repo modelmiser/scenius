@@ -611,7 +611,8 @@ The four who proposed the meeting left no notes of it that were found.
 
 This is `working/chapter-v4.md` with its opening notes moved here and "the
 README" written as "the method page" (`METHOD.md`); nothing else differs.
-`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+`CHECKED.md` cites the line numbers of that file. The notes, newest first
+("whose header follows" means the next note below):
 
 *Version 4 (2026-12-16). Row 15, Own account, was added to the driver sheet:
 the paragraph on it was moved from "What has no row" into the sheet, unchanged
@@ -640,7 +641,7 @@ decisions the ruling on Slack was brought into line with the method page, the th
 question was narrowed, three grades were lowered, and a section "What has no
 row" was added. `corrections-v2.json` lists every change. No further check has
 been run; `CHECKED.md` in this folder lists the claims a check covers. Written
-from `dartmouth-1956/dossier.md` and nothing else. Evidence tags: **[D]**
+from `dartmouth-1956/working/dossier.md` and nothing else. Evidence tags: **[D]**
 documented: a text of 1955 or 1956 says so, or the text is itself the
 evidence. **[R]** reconstructed: later memory, one later account, inference,
 or a count or search made by the researcher or for this chapter. Remembered or

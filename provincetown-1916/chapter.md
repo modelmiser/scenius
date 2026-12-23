@@ -594,7 +594,8 @@ of it written at the time were not opened.
 
 This is `working/chapter-v3.md` with its opening notes moved here and "the
 README" written as "the method page" (`METHOD.md`); nothing else differs.
-`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+`CHECKED.md` cites the line numbers of that file. The notes, newest first
+("whose header follows" means the next note below):
 
 *Version 3 (2026-12-16). After one read-through of version 2
 (`readthrough-v2.md`), by its list of cuts: fifteen cuts; the Connectors and

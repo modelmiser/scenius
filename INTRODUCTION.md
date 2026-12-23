@@ -53,7 +53,8 @@ each read on the page. A thin row is reported thin.
 
 ## The tags
 
-Every claim in a chapter carries a tag. **[D]** means documented: a text of
+Claims in a chapter carry tags, and a tag covers the sentences back to the
+tag before it. **[D]** means documented: a text of
 the time says so. **[R]** means reconstructed: later memory, one later
 account, or inference. Remembered speech is [R] even inside quotation
 marks.

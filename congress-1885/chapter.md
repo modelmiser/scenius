@@ -510,15 +510,16 @@ passages of the time reach us inside the organisers' own book.
 
 This is `working/chapter-v5.md` with its opening notes moved here and "the
 README" written as "the method page" (`METHOD.md`); nothing else differs.
-`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+`CHECKED.md` cites the line numbers of that file. The notes, newest first
+("whose header follows" means the next note below):
 
 *Version 5 (2026-12-21): the occasion is named as the three days the chapter
-tells, by the ruling on occasions in the project the method page. Version 4 changed one
+tells, by the ruling on occasions in the project's method page. Version 4 changed one
 grade, Record from present to strong, by the ruling on "independent".*
 
 *Version 3 (2026-12-21), made from draft 1 by cuts and source words after one
 fact-check, one cold read and one read-through. The draft was written from
-`congress-1885/dossier.md`; four wordings added since were read on the page
+`congress-1885/working/dossier.md`; four wordings added since were read on the page
 images. Tags: **[D]** documented: a text of the time says so, or is itself the
 evidence. **[R]** reconstructed: later memory, one later account, inference,
 or a count. A tag covers the sentences back to the tag before it and says

@@ -570,7 +570,8 @@ in a room, if its documents could be read.
 
 This is `working/chapter-v5.md` with its opening notes moved here and "the
 README" written as "the method page" (`METHOD.md`); nothing else differs.
-`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+`CHECKED.md` cites the line numbers of that file. The notes, newest first
+("whose header follows" means the next note below):
 
 *Version 5 (2026-12-16). Row 15, Own account, was added to the driver sheet:
 the paragraph on it was moved from "What has no row" into the sheet, unchanged
@@ -595,7 +596,7 @@ written in, about when the recording was issued, after the page they cite was
 opened. Where a cut left a sentence broken, a few joining words were changed.
 `corrections-v2.json` lists every change. No further check has been run;
 `CHECKED.md` in this folder lists the claims a check covers. Written only from
-`townhall-1945/dossier.md`. Evidence tags: **[D]** documented, a source says
+`townhall-1945/working/dossier.md`. Evidence tags: **[D]** documented, a source says
 so. **[R]** reconstructed: inferred, or told only in later memory. Remembered
 speech is [R] even when the wording is exact. A tag covers the sentences back
 to the tag before it. A sentence says so where it rests on a later listing, on

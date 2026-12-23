@@ -1,6 +1,7 @@
 # Sources: Hanover, New Hampshire, July 23, 1956
 
-Drawn from the research dossier. 'How read' is the researcher's own note.
+Drawn from the research dossier, which is not published
+(see `working/DOSSIER-HELD.md`); the line references are kept for the record. 'How read' is the researcher's own note.
 
 ## Read
 - McCarthy, Minsky, Rochester, Shannon, "A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence" (1955). How read: page images, in part. [dossier.md:72]

@@ -547,7 +547,8 @@ that an editor printed 84 years on.
 
 This is `working/chapter-v5.md` with its opening notes moved here and "the
 README" written as "the method page" (`METHOD.md`); nothing else differs.
-`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+`CHECKED.md` cites the line numbers of that file. The notes, newest first
+("whose header follows" means the next note below):
 
 *Version 5 (2026-12-23). By the ruling of this date on Density (the method page): a meeting on a fixed
 day that recurs without a fresh summons is a standing occasion and counts. The

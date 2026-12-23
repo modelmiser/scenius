@@ -564,7 +564,8 @@ in 1930 that none of his group accepted it.
 
 This is `working/chapter-v5.md` with its opening notes moved here and "the
 README" written as "the method page" (`METHOD.md`); nothing else differs.
-`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+`CHECKED.md` cites the line numbers of that file. The notes, newest first
+("whose header follows" means the next note below):
 
 *Version 5 (2026-12-17). On the owner's decision that the method page's wording for
 the Slack row holds in every chapter, what members' families gave was moved
@@ -592,7 +593,7 @@ claim, the claim or the faulted words were taken out, or the source's own
 words, as the fact-check read them, were put in their place. Where a cut left
 a sentence broken, a few joining words were changed. `corrections-v2.json`
 lists every change. No further check has been run; `CHECKED.md` in this folder
-lists the claims a check covers. Written from `chateau-1929/dossier.md` and
+lists the claims a check covers. Written from `chateau-1929/working/dossier.md` and
 nothing else. Evidence tags: **[D]** documented, a text of the time says so,
 or the text is itself the evidence. **[R]** reconstructed: later memory, one
 account, or inference. Remembered or reported speech is [R] even when it is

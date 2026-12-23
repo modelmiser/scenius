@@ -626,7 +626,8 @@ pictures. Nobody whose words were opened wrote down the opening day.
 
 This is `working/chapter-v6.md` with its opening notes moved here and "the
 README" written as "the method page" (`METHOD.md`); nothing else differs.
-`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+`CHECKED.md` cites the line numbers of that file. The notes, newest first
+("whose header follows" means the next note below):
 
 *Version 6 (2026-12-16). Row 15, Own account, was added to the driver sheet:
 the paragraph on it was moved from "What has no row" into the sheet, unchanged
@@ -639,7 +640,7 @@ one cold read (`review.md`), corrected by cutting: where the fact-check
 faulted a claim, the claim or the faulted words were taken out, or the
 source's own words, as the fact-check read them, were put in their place. By
 the owner's delegated decisions the ruling was brought into line with the
-the method page (a critic's article is Record; Promotion as the method page words it), two
+method page (a critic's article is Record; Promotion as the method page words it), two
 grades were lowered, the false anchor on the opening day was taken out, four
 passages the fact-check read at the source were put in, and a section "What
 has no row" was added. `corrections-v2.json` lists every change. No further
@@ -652,7 +653,7 @@ article as reconstructed, on Duret's word of 1919 as the fact-check read it,
 in six places; nothing else was changed. Version 5 (2026-12-16), on the
 owner's delegated decision, rules the payers of the subscription inside the
 scene; three passages follow from it. Written from
-`impressionists-1874/dossier.md`, with a few passages in source words taken
+`impressionists-1874/working/dossier.md`, with a few passages in source words taken
 from `factcheck.md`. Evidence tags: **[D]** documented: a text of the time
 (1873 to 1877) says so, or the text is itself the evidence. **[R]**
 reconstructed: later memory, one account, inference, or a count. Remembered or

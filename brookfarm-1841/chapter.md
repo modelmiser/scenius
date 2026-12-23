@@ -559,12 +559,13 @@ disagree.
 
 This is `working/chapter-v3.md` with its opening notes moved here and "the
 README" written as "the method page" (`METHOD.md`); nothing else differs.
-`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+`CHECKED.md` cites the line numbers of that file. The notes, newest first
+("whose header follows" means the next note below):
 
 *Version 3 (2026-12-18). Version 2 was read through once (`readthrough-v2.md`,
 run on Opus 5.5); this version mends what that found (`corrections-v3.json`),
 and no reader has read it. Draft 1 was written from
-`brookfarm-1841/dossier.md` and nothing else; it was fact-checked
+`brookfarm-1841/working/dossier.md` and nothing else; it was fact-checked
 (`factcheck.md`) and read cold (`review.md`), both run on Opus 5.5. Version 2
 was made from it by cuts and by source words read on their page images
 (`corrections-v2.json`). Evidence tags: **[D]** documented, a text of the time

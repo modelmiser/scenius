@@ -1,6 +1,7 @@
 # Sources: 7th St. Entry, Minneapolis, September 5, 1981
 
-Drawn from the research dossier. 'How read' is the researcher's own note.
+Drawn from the research dossier, which is not published
+(see `working/DOSSIER-HELD.md`); the line references are kept for the record. 'How read' is the researcher's own note.
 
 ## Read
 - Longhorn advertisement (1980, by the database's dating). How read: page image. [dossier.md:104]

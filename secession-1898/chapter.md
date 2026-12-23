@@ -539,7 +539,8 @@ opened.
 
 This is `working/chapter-v4.md` with its opening notes moved here and "the
 README" written as "the method page" (`METHOD.md`); nothing else differs.
-`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+`CHECKED.md` cites the line numbers of that file. The notes, newest first
+("whose header follows" means the next note below):
 
 *Version 4 (2026-12-21): Incumbent goes from present to strong, by the ruling on "independent" in the project
 the method page; nothing else differs from version 3.*

@@ -631,7 +631,8 @@ not agree.
 
 This is `working/chapter-v6.md` with its opening notes moved here and "the
 README" written as "the method page" (`METHOD.md`); nothing else differs.
-`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+`CHECKED.md` cites the line numbers of that file. The notes, newest first
+("whose header follows" means the next note below):
 
 *Version 6 (2026-12-16). Row 15, Own account, was added to the driver sheet:
 the paragraph on it was moved from "What has no row" into the sheet, unchanged
@@ -656,7 +657,7 @@ before that date as outside; that moves Cutler's first half-year's money to
 Outside resources. Two men shown of the council by the charter are said to be
 so. Version 5 (2026-12-16) mends evidence tags that the cuts had left covering
 the wrong sentences; no sentence of the chapter was changed. Written from
-`royalsociety-1660/dossier.md`, with a few passages in source words taken from
+`royalsociety-1660/working/dossier.md`, with a few passages in source words taken from
 `factcheck.md`. Evidence tags: **[D]** documented, a text of the time says so,
 or the text is itself the evidence. **[R]** reconstructed: later memory, one
 account, inference, or a count. Reported speech is [R] even in quotation

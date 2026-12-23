@@ -1,6 +1,7 @@
 # Sources: The PDP-1 at MIT, April 1962
 
-Drawn from the research dossier. 'How read' is the researcher's own note.
+Drawn from the research dossier, which is not published
+(see `working/DOSSIER-HELD.md`); the line references are kept for the record. 'How read' is the researcher's own note.
 
 ## Read
 - Invitation from the Dean of Engineering, MIT, to the presentation of a PDP computer (1961). How read: page image. [dossier.md:50]

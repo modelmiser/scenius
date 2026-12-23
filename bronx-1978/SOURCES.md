@@ -1,6 +1,7 @@
 # Sources: Taft High School field, the Bronx, June 1978
 
-Drawn from the research dossier. 'How read' is the researcher's own note.
+Drawn from the research dossier, which is not published
+(see `working/DOSSIER-HELD.md`); the line references are kept for the record. 'How read' is the researcher's own note.
 
 ## Read
 - Nelson George, "D.J. Herc and his "B-beats"", a newspaper clipping. How read: photograph of the clipping, whole text. [dossier.md:64]

@@ -510,7 +510,8 @@ founders and members told it later.
 
 This is `working/chapter-v4.md` with its opening notes moved here and "the
 README" written as "the method page" (`METHOD.md`); nothing else differs.
-`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+`CHECKED.md` cites the line numbers of that file. The notes, newest first
+("whose header follows" means the next note below):
 
 *Version 4 (2026-12-23). By the ruling of this date on Tools (the method page): the grade goes by
 whether the equipment was new or newly affordable; an older means of copying
@@ -520,7 +521,7 @@ header follows.*
 
 *Version 3 (2026-12-22), made from draft 1 by cuts and source words after one
 fact-check, one cold read and one read-through. The draft was written from
-`arts-1754/dossier.md`; Baker's account (N) has since been read on its page,
+`arts-1754/working/dossier.md`; Baker's account (N) has since been read on its page,
 in Nichols's *Literary Anecdotes*, vol. v (1812), pp. 275-276, and the words
 put in from it here are from that page. Evidence tags: **[D]** documented: a
 text of the time says so. **[R]** reconstructed: later memory, one account,

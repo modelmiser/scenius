@@ -598,7 +598,8 @@ outsider's account of the hall was read.
 
 This is `working/chapter-v5.md` with its opening notes moved here and "the
 README" written as "the method page" (`METHOD.md`); nothing else differs.
-`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+`CHECKED.md` cites the line numbers of that file. The notes, newest first
+("whose header follows" means the next note below):
 
 *Version 5 (2026-12-16). Row 15, Own account, was added to the driver sheet:
 the paragraph on it was moved from "What has no row" into the sheet, unchanged
@@ -622,7 +623,7 @@ every claim resting on those is faithful to the dossier and no more. Version 3
 cuts only, with a few grade words lowered; the cuts are at the end of
 `corrections-v2.json`. Version 4 (2026-12-16) mends evidence tags that the
 cuts had left covering the wrong sentences; no sentence of the chapter was
-changed. Written from `engelbart-1968/dossier.md`, with a few passages in
+changed. Written from `engelbart-1968/working/dossier.md`, with a few passages in
 source words taken from `factcheck.md`. Evidence tags: **[D]** documented, a
 text or film of the time says so. **[R]** reconstructed: later memory, one
 account, inference, or a count made by the researcher or for this chapter.

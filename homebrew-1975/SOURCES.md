@@ -1,6 +1,7 @@
 # Sources: Wednesday Night in Gordon French's Garage, 1975
 
-Drawn from the research dossier. 'How read' is the researcher's own note.
+Drawn from the research dossier, which is not published
+(see `working/DOSSIER-HELD.md`); the line references are kept for the record. 'How read' is the researcher's own note.
 
 ## Read
 - *Popular Electronics*, January 1975: cover, editorial, and "Altair 8800 ... Part I". How read: machine text. [dossier.md:107]

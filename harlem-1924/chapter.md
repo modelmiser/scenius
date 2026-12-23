@@ -607,7 +607,8 @@ to day or what they held about their own work.
 
 This is `working/chapter-v5.md` with its opening notes moved here and "the
 README" written as "the method page" (`METHOD.md`); nothing else differs.
-`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+`CHECKED.md` cites the line numbers of that file. The notes, newest first
+("whose header follows" means the next note below):
 
 *Version 5 (2026-12-16). The Own account cell was regraded from "present, by
 the ruling" to weak, with one sentence in the ruling's own words saying why:
@@ -641,7 +642,7 @@ on who is inside the scene. Draft 1 sorted by race, which the pages do not
 state; it now sorts by the report's own words for members, visitors and
 guests. Two grades were changed. `corrections-v2.json` lists every change. No
 further check has been run; `CHECKED.md` in this folder lists the claims a
-check covers. Written from `harlem-1924/dossier.md`, with a few passages in
+check covers. Written from `harlem-1924/working/dossier.md`, with a few passages in
 source words taken from `factcheck.md`. Evidence tags: **[D]** documented, a
 text of the time says so, or the text is itself the evidence. **[R]**
 reconstructed: later memory, one later account, inference, or a researcher's

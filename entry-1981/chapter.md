@@ -566,7 +566,8 @@ report of it written afterwards was found.
 
 This is `working/chapter-v5.md` with its opening notes moved here and "the
 README" written as "the method page" (`METHOD.md`); nothing else differs.
-`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+`CHECKED.md` cites the line numbers of that file. The notes, newest first
+("whose header follows" means the next note below):
 
 *Version 5 (2026-12-16). Row 15, Own account, was added to the driver sheet:
 the paragraph on it was moved from "What has no row" into the sheet, unchanged
@@ -592,7 +593,7 @@ claim, the claim or the faulted words were taken out, or the source's own
 words, as the fact-check read them, were put in their place. Where a cut left
 a sentence broken, a few joining words were changed. `corrections-v2.json`
 lists every change. No further check has been run; `CHECKED.md` in this folder
-lists the claims a check covers. Written only from `entry-1981/dossier.md`.
+lists the claims a check covers. Written only from `entry-1981/working/dossier.md`.
 Evidence tags: **[D]** documented, a source says so. **[R]** reconstructed:
 later memory, one account, or inference. Remembered speech is [R] even when it
 is given in quotation marks. A tag covers the sentences back to the tag before

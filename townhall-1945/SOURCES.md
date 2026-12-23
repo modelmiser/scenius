@@ -1,6 +1,7 @@
 # Sources: Town Hall, New York, June 22, 1945
 
-Drawn from the research dossier. 'How read' is the researcher's own note.
+Drawn from the research dossier, which is not published
+(see `working/DOSSIER-HELD.md`); the line references are kept for the record. 'How read' is the researcher's own note.
 
 ## Read
 - *Down Beat*, issue and page given per row (1944–45). How read: page image. [dossier.md:81]

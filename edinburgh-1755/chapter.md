@@ -502,11 +502,12 @@ the printed numbers and on the Scots Magazine.
 
 This is `working/chapter-v3.md` with its opening notes moved here and "the
 README" written as "the method page" (`METHOD.md`); nothing else differs.
-`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+`CHECKED.md` cites the line numbers of that file. The notes, newest first
+("whose header follows" means the next note below):
 
 *Version 3 (2026-12-22), made from version 2 by cuts after one read-through;
 version 2 was made from draft 1 by cuts and source words after one fact-check
-and one cold read. The draft was written from `edinburgh-1755/dossier.md`.
+and one cold read. The draft was written from `edinburgh-1755/working/dossier.md`.
 Words put in here from the Scots Magazine for August 1755 (pp. 375, 377, 416)
 and September 1755 (pp. 432, 433), from Rae p. 125 and from the reprint's p.
 xiv were read on images of those pages first, and the read-through then read

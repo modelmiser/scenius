@@ -528,11 +528,12 @@ No row is strong.
 
 This is `working/chapter-v3.md` with its opening notes moved here and "the
 README" written as "the method page" (`METHOD.md`); nothing else differs.
-`CHECKED.md` cites the line numbers of that file. The notes, newest first:
+`CHECKED.md` cites the line numbers of that file. The notes, newest first
+("whose header follows" means the next note below):
 
 *Version 3 (2026-12-20), made from draft 1 by cuts and source words after one
 fact-check, one cold read and one read-through. The draft was written from
-`menlopark-1879/dossier.md`; three wordings added since are from the
+`menlopark-1879/working/dossier.md`; three wordings added since are from the
 fact-check. Evidence tags: **[D]** documented, a text of the time says so, or
 the text is itself the evidence. **[R]** reconstructed: later memory, one
 account, a modern editor's statement, inference, or a count. Reported speech
