@@ -1,0 +1,197 @@
+# Monday Night at Minton's, 1941
+
+*Version 3. Corrected against `factcheck-v2.md` (72 claims checked in version
+2). This version's new wording has not had its own check. Evidence tags:
+**[D]** documented, a source says so. **[R]** reconstructed, resting on later
+memoir, one account, or inference. Sources are in the two fact-check files;
+the main one is Scott DeVeaux, The Birth of Bebop (1997), ch. 5.*
+
+## What this is about
+
+Bebop is the new jazz style that emerged in the early 1940s and was on record
+by 1945. The music before it, swing, was mostly dance music for big bands,
+though it had small groups and jam sessions too. Bebop was fast, its solos
+were long, and its harmony was more chromatic, meaning it used more notes
+from outside the key. Its rhythm section also played differently: the steady
+beat moved to the cymbal and the accents became unpredictable. [D]
+
+Two terms come up below. The "changes" are a tune's chord sequence. A
+"chorus" is one full pass through the tune. Jazz soloists, in swing and
+bebop alike, improvise new melodies over the changes, chorus after chorus.
+
+The usual story says bebop was invented at one Harlem club, Minton's
+Playhouse, in jam sessions around 1941. That story is partly true and a good
+deal tidier than what happened. This chapter looks at one recorded night
+there and then sorts what made the room work.
+
+## One night: Monday 12 May 1941
+
+Minton's was a bar with a back room for music, in the former dining room of
+the Hotel Cecil on West 118th Street. [D] On this Monday a Columbia University
+student named Jerry Newman was in the back room with a portable Wilcox-Gay
+Recordio, a machine that cut sound straight onto acetate discs. [D] He was
+about 22 and played trombone in the college marching band. [D]
+
+The date comes from discographies, the catalogues of who recorded what and
+when. Three of them give 12 May. DeVeaux says only "c. 1941". [D]
+
+On the stand was the house drummer, Kenny Clarke, 27. Sitting in was Charlie
+Christian, 24, the electric guitarist from Benny Goodman's band, one of the
+best-known bands in the country. [D] Goodman's band was based in New York
+through much of 1940 and early 1941, so Christian could come uptown after
+work and sit in regularly. [D] Who played piano that night is disputed.
+Older listings say Thelonious Monk and newer ones say Kenny Kersey. [D]
+
+The tune was "Topsy", a swing number. Christian played it chorus after
+chorus, and Newman's disc caught it. [D] What the recording shows is a swing
+musician doing something new with time. Christian's harmony was not advanced.
+But his lines blurred the usual difference between strong and weak beats,
+though the downbeat still held the frame. [D] Clarke answered him with
+accents on the snare drum. [D] Clarke's usual method, the pulse on a cymbal
+and sudden accents on the bass drum, was what musicians called "dropping
+bombs". [D]
+
+A few weeks later Christian was in hospital with tuberculosis. He died on
+2 March 1942, aged 25. [D] Newman's disc was first issued in 1947 as
+"Charlie's Choice", and again in 1951, on Newman's own label, as "Swing to
+Bop". [D] One source says the 1951 issue was made without the musicians'
+consent. [R]
+
+## How the room came to exist
+
+Henry Minton, a tenor saxophonist, opened the club in 1938 or 1939. [D] In
+late 1940 or 1941, depending on the source, he hired Teddy Hill to run the
+music. Hill was a bandleader whose big band had just failed, and he was hired
+to bring in business. [D]
+
+Hill made Clarke the leader of a house band. That is an odd choice on its
+face, because Hill had fired Clarke from his own band a year or so earlier.
+Gillespie's memoir has a veteran trombonist complaining that Clarke "breaks
+up the time too much". [R] One account says the firing was brief and Clarke
+came back. [R] Clarke's own account is that his style began by accident, on a
+tune too fast for his foot to keep up on the bass drum. [D]
+
+The rest of the band was Joe Guy on trumpet, Nick Fenton on bass, and on
+piano Thelonious Monk, 23. [D] DeVeaux says Clarke chose them. Clarke said in
+1955 that Hill did. [D]
+
+Monday was the night theatres were closed. Hill made it "Celebrity Night",
+with a buffet supper for the whole cast of that week's show at the Apollo
+Theater. [D] One account says the Apollo's owners paid for it. [R] Anyone
+could sit in. [D] The house band was paid, poorly. The visitors were not paid
+at all. [D] The policy, as Clarke's biographer puts it, was that musicians
+who ate for nothing would play for nothing. [R]
+
+There was one more thing in the club's favour. The musicians' union, Local
+802, forbade members to play for free, and fined them for jamming. [D] Minton
+had been the union's first Black delegate, in 1926. [D] Dizzy Gillespie, then
+23 and a regular visitor from Cab Calloway's band, wrote in his 1979 memoir
+that "we were somewhat immune from this at Minton's" because of it. [D that
+he wrote it; R that it was so.] We found no union record that confirms it,
+and neither fact-check searched the union's own files.
+
+## What the usual story gets wrong
+
+**Charlie Parker was not there.** He spent all of 1941 touring the Midwest
+and Southwest with Jay McShann's band. He had played in New York in 1939 and
+returned in February 1942. [D] The picture of every founder in one room in
+1941 is false.
+
+**Minton's was not the only room.** It closed at the 4 a.m. curfew, and the
+players then went sixteen blocks north to Clark Monroe's Uptown House, an
+after-hours club open since 1935. [D] DeVeaux says Monroe's house band
+"deserves no less to be called" the nucleus of bebop. [D] Its regulars
+included Allen Tinney, Max Roach, Vic Coulsen and George Treadwell. [D]
+
+**Much of the music was still swing.** Newman's discs are full of swing
+players: Hot Lips Page, Roy Eldridge, Don Byas, Helen Humes. [D] DeVeaux
+notes that sometimes the only difference from a ballroom was that the
+soloists played as long as they liked, and that when Goodman dropped in the
+house band deferred to him. [D]
+
+**The best-known literary witness was wary of the legend.** Ralph Ellison's
+1959 essay on Minton's warns that the facts are "too easily lost in legend
+and glamour" and calls the club "part of a national pattern", while still
+granting that modern jazz took shape there. He disliked the bebop
+generation's stance toward older players. [D, from snippets of the essay;
+it was not read whole.]
+
+## The difficult-music story, and its two readings
+
+The best-known Minton's story is that the players made the music hard on
+purpose, to keep others off the stand. Calling difficult keys to test a
+newcomer was an old trick, older than bebop. [D] The question is who it was
+aimed at here, and whether it was a plan.
+
+**Reading one: against weak players.** Gillespie said in 1952 that he and
+Monk worked out difficult chord changes in the afternoons "to scare away the
+no-talent guys". [D] Clarke said the same in 1955: "We did that to discourage
+the sitters-in at night we didn't want." [D]
+
+**Reading two: against being copied.** Mary Lou Williams, a pianist close to
+these players, quoted Monk: "We're going to create something that they can't
+steal because they can't play it." [D that she reported it.] Ellison wrote
+that the new harmonies "sprang partially from their desire to create a jazz
+which could not be so easily imitated and exploited". [D] In context, "they"
+means the white bandleaders and the music business, which had profited from
+swing far more than the Black musicians who shaped it. [R, our gloss.]
+
+**Against both: the players' own later denials.** Clarke said in 1963 there
+was "no truth to the story that we purposely played weird things to keep
+musicians outside the clique off the stand". Monk said in 1965 it was not a
+conscious aim. [D] DeVeaux warns against imagining the musicians plotting a
+revolution step by step. [D]
+
+The same people said yes and no at different times. The chapter does not
+settle it.
+
+## Driver sheet
+
+| Driver | Minton's, 1941 | Evidence |
+|---|---|---|
+| **Incumbent** | Swing, as a big-band industry. The house band was partly its castoffs: Clarke fired, Hill's band failed. | D |
+| **Shelter** | A back room where jamming went unfined. | The fines: D. The immunity: R |
+| **Slack** | Monday off. Free supper. A star whose band was in town, so he could come uptown after work. A paid house band, so there was always a rhythm section. | D |
+| **Rules** | Union ban on free playing. The 4 a.m. curfew, which sent players on to an after-hours room. | D |
+| **Tools** | The electric guitar, which let a guitarist solo like a horn. The portable disc cutter. | Guitar: D, one general source. Recorder: D |
+| **Density** | The Apollo cast every Monday. Big bands based in New York. Monroe's for the hours after four. | D |
+| **Filter** | Present as an old trick. Whether it was deliberate, and against whom, is disputed by the players themselves. Monday was open to all. | Disputed |
+| **Connectors** | Hill, who built the night. Newman, who recorded it. | D |
+| **Stakes** | Two contemporaries say the difficulty was partly a defence against being copied and exploited. Ellison's "rejection of the traditional entertainer's role" is from his 1962 essay on Parker, and is about the bebop generation in general. | D for the statements. R for this room in this year |
+| **Record** | Amateur acetates from a run of nights in spring and summer 1941, Christian on two of them. First issued in 1947, on LP in 1951. | D |
+
+**Luck, kept outside the sheet.** A student happened to own a disc cutter.
+Goodman's band happened to be based in town. Clarke's style began, by his own
+account, with a tempo too fast for his foot. Christian had less than ten
+months to live.
+
+## What the sheet shows
+
+The strongest rows are the dull ones. Slack, Rules and Density are all
+documented, and they describe a business arrangement: a manager who needed
+customers, a free meal, a night when good players had nowhere else to be.
+
+The two rows that carry the legend are the hardest to pin down. For the
+Filter and the Stakes, the statements are documented. What they meant in this
+room in 1941 is not.
+
+The Record row may explain part of the legend. Newman took his machine to
+Monroe's too, and caught guests there, but the house band at Monroe's was
+barely recorded. That may be part of why Minton's has the legend and Monroe's
+does not. [R, our inference.]
+
+## Not settled
+
+- Whether Minton's union standing really protected the sessions.
+- How much of Minton's Ellison saw first-hand.
+- Whether the difficult music was a plan, and against whom.
+- Whether Hill fired Clarke for good or only briefly.
+- What happened to the music between 1942 and 1945. A musicians' strike
+  stopped most recording from August 1942, and the standard account says
+  bebop therefore reached the public fully formed. DeVeaux is cited for the
+  view that the big labels would probably not have recorded the new music in
+  wartime anyway. That is a separate chapter.
+- Not read whole: Ellison's two essays (snippets only) and Kelley's Monk
+  biography (one quoted sentence, on Newman). Read directly: DeVeaux ch. 5,
+  the Minton's chapter of *Hear Me Talkin' to Ya*, and the "somewhat immune"
+  passage of Gillespie's memoir.

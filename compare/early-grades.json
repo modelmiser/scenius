@@ -1,0 +1,227 @@
+{
+ "note": "Comparison grades only, given 2026-12-22 by reading each cell as it stands, with no new research, for cells that carry no grade word at their head. The chapters are not changed. No cell is given strong here. Each has a one-line reason.",
+ "grades": {
+  "minton-1941": {
+   "Incumbent": {
+    "grade": "present",
+    "reason": "tagged D"
+   },
+   "Shelter": {
+    "grade": "weak",
+    "reason": "the immunity from fines is tagged R"
+   },
+   "Slack": {
+    "grade": "present",
+    "reason": "tagged D"
+   },
+   "Rules": {
+    "grade": "present",
+    "reason": "tagged D; the curfew is shown sending players on"
+   },
+   "Tools": {
+    "grade": "present",
+    "reason": "tagged D"
+   },
+   "Density": {
+    "grade": "present",
+    "reason": "tagged D"
+   },
+   "Connectors": {
+    "grade": "present",
+    "reason": "tagged D"
+   },
+   "Stakes": {
+    "grade": "weak",
+    "reason": "the statements are D but R for this room in this year"
+   },
+   "Record": {
+    "grade": "present",
+    "reason": "D for the acetates"
+   },
+   "Place": {
+    "grade": "present",
+    "reason": "one place, D for the two rooms"
+   },
+   "Promotion": {
+    "grade": "absent",
+    "reason": "the cell says not found"
+   }
+  },
+  "seattle-1991": {
+   "Incumbent": {
+    "grade": "present",
+    "reason": "D for the chart and his statements"
+   },
+   "Shelter": {
+    "grade": "weak",
+    "reason": "the cell says weak for the room; tagged R"
+   },
+   "Slack": {
+    "grade": "weak",
+    "reason": "the cell says thin; mostly R"
+   },
+   "Rules": {
+    "grade": "present",
+    "reason": "the cell says present, effect not shown"
+   },
+   "Tools": {
+    "grade": "present",
+    "reason": "tagged D"
+   },
+   "Density": {
+    "grade": "present",
+    "reason": "D for the institutions"
+   },
+   "Filter": {
+    "grade": "present",
+    "reason": "D for the label owners and scouts"
+   },
+   "Connectors": {
+    "grade": "present",
+    "reason": "tagged D"
+   },
+   "Stakes": {
+    "grade": "present",
+    "reason": "D for two of three"
+   },
+   "Record": {
+    "grade": "present",
+    "reason": "tagged D"
+   },
+   "Place": {
+    "grade": "present",
+    "reason": "D for practice, first performance and recording"
+   },
+   "Outside resources": {
+    "grade": "present",
+    "reason": "D for the advance; all after the night told"
+   }
+  },
+  "homebrew-1975": {
+   "Incumbent": {
+    "grade": "present",
+    "reason": "tagged D"
+   },
+   "Slack": {
+    "grade": "present",
+    "reason": "D for the club description and one job; the rest R"
+   },
+   "Rules": {
+    "grade": "weak",
+    "reason": "the effect rests on one undated memory"
+   },
+   "Tools": {
+    "grade": "present",
+    "reason": "tagged D"
+   },
+   "Density": {
+    "grade": "present",
+    "reason": "D for the meetings"
+   },
+   "Filter": {
+    "grade": "present",
+    "reason": "D for the invitations and the demonstration"
+   },
+   "Connectors": {
+    "grade": "present",
+    "reason": "D for the acts the newsletter records"
+   },
+   "Stakes": {
+    "grade": "present",
+    "reason": "D for Moore and the members"
+   },
+   "Record": {
+    "grade": "present",
+    "reason": "tagged D"
+   },
+   "Place": {
+    "grade": "present",
+    "reason": "tagged D"
+   },
+   "Outside resources": {
+    "grade": "present",
+    "reason": "D for the club"
+   },
+   "Promotion": {
+    "grade": "absent",
+    "reason": "the cell says not found"
+   }
+  },
+  "quantum-1927": {
+   "Incumbent": {
+    "grade": "present",
+    "reason": "D for the quotations"
+   },
+   "Shelter": {
+    "grade": "weak",
+    "reason": "private letters are D; shelter from critics none shown"
+   },
+   "Slack": {
+    "grade": "weak",
+    "reason": "posts only; pay and terms not found"
+   },
+   "Rules": {
+    "grade": "present",
+    "reason": "tagged D, effects shown"
+   },
+   "Density": {
+    "grade": "present",
+    "reason": "D for Copenhagen and the hotel"
+   },
+   "Filter": {
+    "grade": "present",
+    "reason": "tagged D"
+   },
+   "Connectors": {
+    "grade": "present",
+    "reason": "tagged D"
+   },
+   "Stakes": {
+    "grade": "weak",
+    "reason": "words are D; what was at stake is the chapter's reading"
+   },
+   "Record": {
+    "grade": "present",
+    "reason": "tagged D"
+   },
+   "Place": {
+    "grade": "present",
+    "reason": "tagged D"
+   },
+   "Outside resources": {
+    "grade": "present",
+    "reason": "tagged D"
+   },
+   "Terms": {
+    "grade": "absent",
+    "reason": "the cell says not found under this wording"
+   },
+   "Promotion": {
+    "grade": "absent",
+    "reason": "the cell says not found"
+   }
+  },
+  "townhall-1945": {
+   "Incumbent": {
+    "grade": "weak",
+    "reason": "the participants' own words are absent; reviewers' yardstick only"
+   },
+   "Slack": {
+    "grade": "weak",
+    "reason": "jobs are D; spare time or pay not shown"
+   },
+   "Tools": {
+    "grade": "weak",
+    "reason": "not shown to be new; second-hand"
+   },
+   "Place": {
+    "grade": "present",
+    "reason": "D for clubs, hall and channels"
+   },
+   "Terms": {
+    "grade": "absent",
+    "reason": "the cell says not found"
+   }
+  }
+ }
+}

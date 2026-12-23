@@ -1,0 +1,932 @@
+[
+ {
+  "chapter": "royalsociety-1660",
+  "A": {
+   "verdict": "yes",
+   "count": "3 named (Wren, Rooke as Gresham lecturers; Pepys at his office); 6 of the original twelve 'not found'; Sprat says most members were gentlemen",
+   "quote": "Wren and Rooke lectured at Gresham College.",
+   "line": 418,
+   "contrary": "Thin: 'What either man was paid in 1660 was not found' (423); Hooke, inside from 1662, was paid by the Society as curator (336)."
+  },
+  "B": {
+   "verdict": "not-known",
+   "what": "Rooke's chamber at Gresham College (an insider's chamber in an outside body's house); who gave leave and on what terms was not found",
+   "quote": "gave leave for a society to meet there, and on what terms, was not found.",
+   "line": 444,
+   "contrary": "Leans yes: heading 'The rooms were not theirs' (439) and the sheet lists the chamber under Outside resources. Leans no: Howard's Arundel House rooms count as a member's (elected six weeks before), though his offer (19 Sept 1666) predates his election."
+  },
+  "C": {
+   "verdict": "not-known",
+   "who": "John Martyn and James Allestry, stationers chosen as the Society's printers (Micrographia, 1664); who bore the cost is not said",
+   "quote": "printed by John Martyn, and James Allestry, Printers to the said Society.",
+   "line": 351,
+   "contrary": "The Transactions were an insider's own venture: Oldenburg printed that he published them 'upon his Private account' (517), which points to 'no' for that title."
+  },
+  "D": {
+   "verdict": "no",
+   "quote": "No quarrel over copying or profit was found for 1660-67.",
+   "line": 610,
+   "date": "n/a",
+   "contrary": "Nearest thing: Hooke taken on 'expecting no recompence till the society should get a stock' (333), a minute's report of deferred pay, not a refusal; he was later voted £80."
+  }
+ },
+ {
+  "chapter": "holyclub-1730",
+  "A": {
+   "verdict": "yes",
+   "count": "4 of 8 inside: John Wesley (Fellow and tutor), Charles Wesley (pupils), Clayton (pupils), Morgan (father's remittances); nothing for Kirkham, Boyce, Smith, the unnamed gentleman",
+   "quote": "John Wesley was a Fellow of Lincoln College and a tutor",
+   "line": 134,
+   "contrary": "'No figure for a fellowship, a studentship or a tutor's fees was found' (373); Wesley's fellowship is named only in his 1765 list; the work itself was unpaid charity."
+  },
+  "B": {
+   "verdict": "no",
+   "what": "Meetings in insiders' own college chambers (Wesley's room; 'his chamber or one of the others' in Gambold's later memory). The work was done inside two prisons, a school and a workhouse, entered by leave, not lent as rooms",
+   "quote": "I desired his company to my room, and then commenced our acquaintance.",
+   "line": 218,
+   "contrary": "Borderline: Clayton 'obtained leave to go to St. Thomas's workhouse twice a week' (291) and the Bishop's permission is reported for the gaol (192); the terms on which college rooms were held are not stated."
+  },
+  "C": {
+   "verdict": "no",
+   "who": "none within the span; the pamphlet 'The Oxford Methodists' is after the span, by an outsider, and who paid for it is 'not settled'",
+   "quote": "None of these papers was public within the span.",
+   "line": 232,
+   "contrary": "The only print in the span was a hostile letter in Fog's Weekly Journal, 9 Dec 1732, by an outsider."
+  },
+  "D": {
+   "verdict": "no",
+   "quote": "no text searched says what the group held about who might copy, sell or profit by its papers.",
+   "line": 467,
+   "date": "n/a",
+   "contrary": "Wesley, Oct 1732, 'what we thus lay out He will pay us again' (323-324) concerns reputation and alms, not a refusal of pay."
+  }
+ },
+ {
+  "chapter": "arts-1754",
+  "A": {
+   "verdict": "yes",
+   "count": "6 of 11 given a calling (Messiter, Hales, Baker, Brander, Short, Crisp), plus 2 peers who paid ten guineas each; Shipley, Goodchild, Lawrence not found",
+   "quote": "Messiter a surgeon (the advertisement of 1754); Hales a clergyman, Baker a naturalist, Brander a merchant, Short a maker of telescopes, Crisp a watchmaker",
+   "line": 471,
+   "contrary": "Only Messiter's calling is from a text of the span; the rest are later writers. 'What Shipley lived on in London in 1754 was not found' (344)."
+  },
+  "B": {
+   "verdict": "not-known",
+   "what": "Rawthmell's coffee-house (payment not found); the circulating library in Crane Court from 24 April 1754, by 'leave', owner and terms not found",
+   "quote": "Whose library it was, and on what terms, was not found.",
+   "line": 352,
+   "contrary": "Leans yes: 'where leave had been obtained' (351), told by M 1763. Leans no: from 1 March 1755 'their office in Craig's court' (395-396)."
+  },
+  "C": {
+   "verdict": "not-known",
+   "who": "the Daily Advertiser carried the advertisement; no printer is named for the thousand copies of the plan",
+   "quote": "M does not say what the newspaper was paid.",
+   "line": 356,
+   "contrary": "Leans no: the Society itself resolved 'that one thousand copies of Mr. Baker's plan should be forthwith printed and dispersed' (391-392), which reads as its own issue."
+  },
+  "D": {
+   "verdict": "later-or-outsider-only",
+   "quote": "performed it gratis",
+   "line": 335,
+   "date": "M 1763 (a member's book, not by one of the eleven), about Shipley's year 1754-55; a report of unpaid work, not a stated principle",
+   "contrary": "The method was money rewards: 'Profit and honour are two sharp spurs' (86, Shipley 1753); 'No word of 1754 from any of the eleven on what he stood to gain or lose was found' (477); Shipley later voted a salary, Crisp took premiums."
+  }
+ },
+ {
+  "chapter": "lunar-1781",
+  "A": {
+   "verdict": "yes",
+   "count": "3 of 8 from texts of the span (Boulton's business, Darwin's patients, Priestley's congregation); Watt, Keir, Withering have callings only from a later list; Galton and Johnson nothing",
+   "quote": "Chemistry has for some time been my hobby-horse, but I am prevented from riding it by cursed business, except now and then of a Sunday.",
+   "line": 252,
+   "contrary": "Sheet: 'For Watt, Keir, Withering, Galton and Johnson no text of the time on spare hours or a living was gathered' (496)."
+  },
+  "B": {
+   "verdict": "no",
+   "what": "dinners in the diners' own houses (Keir's, Watt's, Galton's, Priestley's)",
+   "quote": "For the dinners themselves nothing from outside the company was found.",
+   "line": 303,
+   "contrary": "Priestley's house, where the Society dined in 1787, was by his memoir supplied by an outsider: Wilkinson 'soon provided a house for me' (202; later memory, terms not stated)."
+  },
+  "C": {
+   "verdict": "not-known",
+   "who": "the Royal Society, an outside body, printed members' papers in its Philosophical Transactions; who bore the cost is not said",
+   "quote": "The Royal Society was the London body that read papers and printed them in its *Philosophical Transactions*",
+   "line": 156,
+   "contrary": "Leans yes: Priestley's 1791 paper was printed for the Transactions with extra copies for each member (369-370); who paid for the extras is not stated."
+  },
+  "D": {
+   "verdict": "later-or-outsider-only",
+   "quote": "The Doctor says he never did intend or think of making any pecuniary advantage from any of his experiments",
+   "line": 315,
+   "date": "10 March 1781, within the span, but reported by Wedgwood (outside by the ruling); reported speech, tagged R",
+   "contrary": "Watt, 15 May 1784: 'to have had my ideas pirated' (287), a claim to credit; Boulton and Watt were manufacturers; Priestley's experiments ran on others' subscriptions."
+  }
+ },
+ {
+  "chapter": "anti-jacobin-1797",
+  "A": {
+   "verdict": "yes",
+   "count": "1 of 2 firmly (Canning, Under-Secretary); Frere's seat and Foreign Office place rest on a later dictionary, so 2 of 2 on later writers",
+   "quote": "Canning, born in 1770, was Under-Secretary of State for Foreign Affairs.",
+   "line": 247,
+   "contrary": "Tagged R (an editor of 1913); 'What Canning and Frere were paid. No salary was found for either' (502); whether Canning took the 700l. sinecure was not found."
+  },
+  "B": {
+   "verdict": "not-known",
+   "what": "Spring Gardens, where Frere wrote and one poem was copied out",
+   "quote": "The letter does not say whose house or office in Spring Gardens it is.",
+   "line": 248,
+   "contrary": "An account of 1851 (not counted by the chapter) has the editors taking a house and keeping its first floor over Wright's shop, which would be their own premises."
+  },
+  "C": {
+   "verdict": "not-known",
+   "who": "J. Wright of Piccadilly is named as publisher; printer unknown",
+   "quote": "On what terms Wright published, who printed the sheet, and who paid for paper and print were not found.",
+   "line": 379,
+   "contrary": "Gillray's Knife-Grinder print was published by a print-seller, Hannah Humphrey, 4 Dec 1797 (318-320), but no letter says the print came of the writers' asking."
+  },
+  "D": {
+   "verdict": "yes",
+   "quote": "the motives of Profit, as will readily, we believe, be granted to us, have little influence on our minds",
+   "line": 389,
+   "date": "last number, 9 July 1798 (the paper's own voice, inside by the ruling)",
+   "contrary": "Unsigned, and the sheet says 'No participant's own word was found' (529); opponents charged they 'bark to serve your private ends' (181); read only in the 1799 edition."
+  }
+ },
+ {
+  "chapter": "edinburgh-1802",
+  "A": {
+   "verdict": "yes",
+   "count": "3 of 17 shown by text (Horner, Jeffrey at the bar, Smith's pupils); about 10 of 17 are given a profession by Cockburn and others (advocates, medical men)",
+   "quote": "Though to all of us it is only a matter of temporary amusement, and subordinate occupation",
+   "line": 294,
+   "contrary": "From 1803 the work paid: Jeffrey, 11 May 1803, 'I really want the money' (438), with £10 a sheet for contributors; Smith's £400 per pupil is his daughter's later word."
+  },
+  "B": {
+   "verdict": "no",
+   "what": "the first talks were in Jeffrey's flat in Buccleuch Place, an insider's home",
+   "quote": "They place them in Jeffrey's flat in Buccleuch Place.",
+   "line": 205,
+   "contrary": "Rests only on accounts of 1839-1871; 'No account was found of anybody in any room on the day' (41-42)."
+  },
+  "C": {
+   "verdict": "yes",
+   "who": "Archibald Constable, publisher (Longman of London joined him in 1803)",
+   "quote": "three numbers were *given* to the publisher—he taking the risk and defraying",
+   "line": 421,
+   "contrary": "Later accounts only (Jeffrey 1846, Constable's son 1873): 'Who met the cost of paper and printing is not said in any text of 1802 that was found' (419-420)."
+  },
+  "D": {
+   "verdict": "yes",
+   "quote": "we give the MS. for nothing",
+   "line": 418,
+   "date": "Horner to Loch, 7 November 1802 (first quoted at lines 271-272)",
+   "contrary": "Smith pressed Constable to pay and called an independent review 'profitable to those who are engaged in it' (384-385); pay was agreed by May 1803 and Jeffrey took it."
+  }
+ },
+ {
+  "chapter": "liberal-1822",
+  "A": {
+   "verdict": "yes",
+   "count": "2 of 4 clearly (Byron's income; Shelley's quarterly money, by an editor's note an allowance from his father); the Hunts had the Examiner, an outside body by the ruling",
+   "quote": "his income, which is now about £4,000 a-year ;",
+   "line": 435,
+   "contrary": "Shelley, 4 July 1822, on Leigh Hunt: 'He places his whole dependence upon this scheme of a journal' (257)."
+  },
+  "B": {
+   "verdict": "no",
+   "what": "Casa Lanfranchi, Pisa: an insider's (Byron's) house, with rooms given by him to the Hunts",
+   "quote": "Byron gave rooms in his house.",
+   "line": 421,
+   "contrary": "On what terms Byron himself held the house is not stated; the printing was done in London."
+  },
+  "C": {
+   "verdict": "no",
+   "who": "John Hunt printed and published, at his own risk, but he is inside by the ruling, so it is the group's own press",
+   "quote": "must publish it at his *own* risk, as it is at his own desire.",
+   "line": 270,
+   "contrary": "Turns wholly on the ruling: were John Hunt counted outside this is a clear yes (he bore the risk and was prosecuted). Murray, outside, held the 'Vision' and declined to publish."
+  },
+  "D": {
+   "verdict": "yes",
+   "quote": "nothing would induce me to share in the profits",
+   "line": 180,
+   "date": "Shelley to Leigh Hunt, 26 August 1821",
+   "contrary": "One man's refusal, kept secret from Byron; the plan itself was to 'share the profits' (73-74) and Hunt hoped Byron would 'set up' his finances (186-187). Byron's 'I can have no advantage in it' (374) is 9 Oct 1822."
+  }
+ },
+ {
+  "chapter": "transcendental-1836",
+  "A": {
+   "verdict": "yes",
+   "count": "3 from texts of the time (Emerson's capital and lecture fees, Ripley's church contract, Alcott's school); about 11 of 14 inside are given a calling by later biographies (mostly ministers; Fuller's paid classes)",
+   "quote": "I have, I believe, $22,000, whose income in ordinary years is six percent.",
+   "line": 427,
+   "contrary": "Sermons and lectures are part of 'the work' as the chapter defines it; Alcott's school income fell to $343; Ripley gave up his contract on 1 Oct 1840; the source of the $22,000 is unnamed."
+  },
+  "B": {
+   "verdict": "not-known",
+   "what": "Mr. Clark's house at Newton (6 Sept 1837) and Mr. Morse's (1839), both outside by the ruling, terms not given",
+   "quote": "Rooms: meetings at Mr. Clark's and Mr. Morse's houses, outside by the ruling, on terms not given.",
+   "line": 584,
+   "contrary": "Leans yes: 'No payment for a room is mentioned' (424). Leans no: the first four named houses (Ripley's, Alcott's, Emerson's, Bartol's) were insiders' own."
+  },
+  "C": {
+   "verdict": "not-known",
+   "who": "Weeks, Jordan & Co., first publishers of The Dial, who signed the prospectus; a Cambridge press printed it",
+   "quote": "Whether a publisher carried any cost unpaid is not shown.",
+   "line": 584,
+   "contrary": "Leans yes: the publishers signed the prospectus and contracted to give twelve numbers a quarter to contributors (457-459); their failure is after the span."
+  },
+  "D": {
+   "verdict": "yes",
+   "quote": "all claims upon you for the fulfillment of any pecuniary contract",
+   "line": 434,
+   "date": "Ripley to his church, 1 October 1840 (also The Dial, July 1840: 'free-will offerings of many coöperators', line 380)",
+   "contrary": "Qualified: it concerns Ripley's pulpit salary, not the joint work; Terms row is absent, 'No statement by a participant on who might copy the work, sell it or profit from it was found' (585); The Dial was sold at $3 a year."
+  }
+ },
+ {
+  "chapter": "brookfarm-1841",
+  "A": {
+   "verdict": "no",
+   "count": "0 of 6 inside shown with a current living elsewhere; they lived and boarded at the farm on its labour",
+   "quote": "one year's board for one year's labor",
+   "line": 371,
+   "contrary": "Borderline with not-known: Ripley, 17 Dec 1841, 'our personal resources are sufficient, when available' (414-415), whose is not said; Hawthorne's $1,000 share was 'saved from his government earnings' (Swift 1900), prior savings."
+  },
+  "B": {
+   "verdict": "no",
+   "what": "the farm, bought of Charles and Maria Ellis by a deed of 11 October 1841 and mortgaged the same day (Swift's reading, 1900)",
+   "quote": "The consideration for the whole estate is stated to be $10,500.",
+   "line": 396,
+   "contrary": "Not-known for April to October: 'On what footing the farm was held from April to October, no text of the time says' (389-390); in August Ripley could 'bring Mr. Ellis to no terms' (327)."
+  },
+  "C": {
+   "verdict": "no",
+   "who": "nothing printed or issued by the group within 1841",
+   "quote": "Nothing put before the public by a person inside was found for 1841.",
+   "line": 524,
+   "contrary": "The earliest public account is in The Dial, January 1842, after the span and by 'A sympathizing critic' not shown inside; newspapers of 1841 were not searched."
+  },
+  "D": {
+   "verdict": "yes",
+   "quote": "renounce all claim on any profits accruing to",
+   "line": 423,
+   "date": "Articles of Association, Article VII, 29 September 1841 (the Association's own act)",
+   "contrary": "Qualified: a cap, not a refusal. Article VI guarantees 5% interest; Ripley, 17 Dec 1841, asks friends 'not to endow us' but to invest and 'receive therefor a just equivalent' (377-379), and reports the farming 'in a pecuniary view' successful."
+  }
+ },
+ {
+  "chapter": "prb-1849",
+  "A": {
+   "verdict": "yes",
+   "count": "2 of 7 with a job (William Rossetti's Excise salary, Stephens at the Museum); 3 more with family support (Millais, Collinson, Dante Rossetti); Hunt and Woolner none shown",
+   "quote": "still engaged during the day at the Museum.",
+   "line": 432,
+   "contrary": "Painters also lived by the work: pictures of 1849 sold for about £80, £150 and 160 guineas (496-501); 'others were struggling or really poor' (439-440)."
+  },
+  "B": {
+   "verdict": "yes",
+   "what": "Millais's parents' house in Gower Street, where the group met (15 May and 19 November 1849) and Millais had his studio; supplied by his parents, outside by the ruling",
+   "quote": "Millais lived in his parents' house and had his studio there.",
+   "line": 435,
+   "contrary": "Tagged R (later accounts). The occasion's own room, 72 Newman Street, was rented by Rossetti: 'Gabriel has made the landlord accept £26' (165)."
+  },
+  "C": {
+   "verdict": "yes",
+   "who": "Tupper and Sons, printers, carried numbers 3 and 4 at their own risk (George Tupper later 'a clear loser by some £30'); Aylott and Jones published on a 10% commission",
+   "quote": "propose to carry it on at their own risk for a No. or two",
+   "line": 469,
+   "contrary": "Numbers 1 and 2 were the group's own cost: 'The cost of these two numbers fell on the proprietors' (458), with Tupper's bill of £33 left to pay."
+  },
+  "D": {
+   "verdict": "later-or-outsider-only",
+   "quote": "Nobody was paid for writing or drawing.",
+   "line": 477,
+   "date": "later memory by an insider: William Rossetti's account of about 1895-99 ('foreseen from the first as being \"in the bond\"'), tagged R",
+   "contrary": "Dante Rossetti, about January 1850: 'I find unluckily that the class of pictures which has my natural preference is not for the market' (412-413), a regret, not a refusal; the pictures were sold."
+  }
+ },
+ {
+  "chapter": "alpineclub-1857",
+  "A": {
+   "verdict": "yes",
+   "count": "about 16 of 28 listed names have a calling or means given (land agent, solicitors, barristers, clergy, college fellows, a publisher, an artist, one inheritance); most come from the club's Register of 1923",
+   "quote": "his father had left him \"amply provided for\"",
+   "line": 127,
+   "contrary": "The work is unpaid climbing, so nobody could live on it; Albert Smith alone earned from a Mont Blanc show; Hinchliff \"never practised\"; Hort and Blomfield left their posts that year."
+  },
+  "B": {
+   "verdict": "yes",
+   "what": "The Leasowes, house of William Mathews senior (outside by the ruling), for the dinner of 6 November 1857. Weak: one later account (Longman, 1878), and it is a private dinner, not the chosen meeting.",
+   "quote": "the house of William Mathews senior, who by the ruling is outside; that rests",
+   "line": 384,
+   "contrary": "For Ashley's Hotel (the meeting itself) and the Thatched House Tavern, who paid and on what terms was not found; the host is an insider's father."
+  },
+  "C": {
+   "verdict": "not-known",
+   "who": "No outside press within the span. Only the club's circulars were printed, and who paid the printer was not found. Longmans published a member's book in 1856 and the club's book in 1859, both outside the span.",
+   "quote": "Who paid for the room at Ashley's Hotel, and who paid the printer of the",
+   "line": 379,
+   "contrary": "The Register calls the 1859 book Longman's \"individual enterprise\", but he is an insider, it is after the span, and \"The firm's terms are not shown\" (line 398)."
+  },
+  "D": {
+   "verdict": "no",
+   "quote": "The members paid.",
+   "line": 372,
+   "date": "n/a",
+   "contrary": "Nothing of the kind either way; the money talk in the span is Hort objecting to the cost of membership (lines 183-186, 242-246)."
+  }
+ },
+ {
+  "chapter": "impressionists-1874",
+  "A": {
+   "verdict": "not-known",
+   "count": "0 of 30 exhibitors; no job, salary, allowance or private income is named for anyone",
+   "quote": "Nothing of the time says what any of them lived on.",
+   "line": 646,
+   "contrary": "Guillaumin in 1877 expects costs advanced by \"les 2 ou 3 capitalistes de la bande\", unnamed (lines 410-411); Duret later speaks of want for those living wholly by the brush."
+  },
+  "B": {
+   "verdict": "not-known",
+   "what": "Nadar's former studio, 35 boulevard des Capucines. The chapter leans to rented (Castagnary 1874, Duret, accounts showing rent of 2,020 francs) but declines to rule, because English Wikipedia alone says Nadar lent it free.",
+   "quote": "The chapter does not choose.",
+   "line": 443,
+   "contrary": "Three sources say rented, which would make it \"no\"; the other way, Castagnary says Durand-Ruel had earlier put a room at their disposal (lines 146-148, one source, terms unstated)."
+  },
+  "C": {
+   "verdict": "no",
+   "who": "The company issued its own catalogue and poster (742 francs for print in its accounts as reported) and ran its own show on members' subscriptions.",
+   "quote": "The company made two records in print: its catalogue, twenty numbered pages,",
+   "line": 222,
+   "contrary": "The trade weekly La Chronique des arts printed the statutes, sender and payer not stated (lines 156-158); the 1875 sale went through the Hôtel Drouot."
+  },
+  "D": {
+   "verdict": "later-or-outsider-only",
+   "quote": "starvation—and some perhaps are loyally keeping their haughty vow",
+   "line": 399,
+   "date": "30 May 1874, by the critic Philippe Burty (outsider, within the span), who also says they \"renounce success\" for \"a purely artistic end\"",
+   "contrary": "The company's own statutes refuse jury and honours, not money: the second object is the sale of works, with income shared by stake (lines 164, 171-176)."
+  }
+ },
+ {
+  "chapter": "menlopark-1879",
+  "A": {
+   "verdict": "not-known",
+   "count": "0; not found for any laboratory man",
+   "quote": "What the laboratory's men lived on apart from this work. It was not found in",
+   "line": 467,
+   "contrary": "Leans \"no\": they \"worked for Thomas A. Edison\", who was funded by the company for this work, and Upton's stock \"hung on the lamp\" (line 486); one man was \"Hired as unpaid laborer\" (line 277)."
+  },
+  "B": {
+   "verdict": "no",
+   "what": "Edison's own laboratory at Menlo Park, an insider's premises. The chapter calls it \"his\" and states no lease or other terms.",
+   "quote": "the men who worked for Thomas A. Edison, in his",
+   "line": 28,
+   "contrary": "Ownership rests only on \"his laboratory\"; outside help in kind was Western Union poles for the wire to Edison's house (lines 333-335), not a room."
+  },
+  "C": {
+   "verdict": "no",
+   "who": "Nothing was manufactured or issued in the span. The patent was applied for in Edison's name, and lamp manufacture came in 1880 through a works organised with insiders.",
+   "quote": "The Edison Lamp Works was organised in the summer of 1880 with Upton and",
+   "line": 395,
+   "contrary": "If press reports count as publication it is \"yes\": Scientific American (18 Oct 1879) and the New York Herald (Dec 1879) printed descriptions; the Edison Electric Light Company bore the cost of the work ($30,000 cash)."
+  },
+  "D": {
+   "verdict": "no",
+   "quote": "what Edison gave me worth about $7,400, a good years pay I think",
+   "line": 320,
+   "date": "2 November 1879 (Upton to his father); shows the opposite",
+   "contrary": "None; Edison before the span wanted \"to be provided with funds to push the light rapidly\" (lines 149-150), and work was kept secret until patented (Jehl, 1910)."
+  }
+ },
+ {
+  "chapter": "congress-1885",
+  "A": {
+   "verdict": "yes",
+   "count": "about 63 of 72 listed (about 37 lawyers, 12 newspaper men, 5 merchants, 4 landholders, 3 teachers, 2 medical men; researcher's approximate counts)",
+   "quote": "By the list, 1885, the men had other callings: about 37 lawyers, about 12 newspaper men, merchants, landholders, teachers.",
+   "line": 476,
+   "contrary": "None; the work was unpaid politics and each man was expected to pay his own fare; Hume was retired from the service (later account)."
+  },
+  "B": {
+   "verdict": "yes",
+   "what": "The hall and buildings of the Goculdas Tejpal Sanskrit College, Bombay, lent by the managers of its trust (outside), who also supervised furnishing and lighting; the men were lodged there too.",
+   "quote": "The hall and the buildings round it were lent, as told above.",
+   "line": 370,
+   "contrary": "It was placed at the disposal of the Bombay Presidency Association, whose Secretary (Wacha) is inside; who bore the furnishing cost is not stated; rests on the organisers' own report."
+  },
+  "C": {
+   "verdict": "not-known",
+   "who": "Nothing shown printed by an outsider at its own cost. The organisers' report was \"duly published\" later, with no publisher or payer named. The telegram to the London Daily News was sent by the Bombay Presidency Association (outside body) for the Telegraph Union.",
+   "quote": "whether a paper printed it is not shown",
+   "line": 483,
+   "contrary": "The Bombay Gazette and the Times printed their own pieces on the meeting; the Telegraph Union \"was to provide funds\", whose is not said (line 391)."
+  },
+  "D": {
+   "verdict": "no",
+   "quote": "Nothing was found on copying, selling or profit.",
+   "line": 486,
+   "date": "n/a",
+   "contrary": "The only \"free\" language is hospitality: the circular promised carriage, lodging and food \"provided for them gratuitously\" (lines 126-127)."
+  }
+ },
+ {
+  "chapter": "hullhouse-1889",
+  "A": {
+   "verdict": "yes",
+   "count": "1 of 18 listed by name (Addams, private means, from an outsider's letter of 1889); also unnamed men residents of 1893 who kept \"their professional or business life\"; Kelley became state Inspector of Factories in 1893",
+   "quote": "sufficient to place her beyond the need of remunerative occupation",
+   "line": 184,
+   "contrary": "Size and source of Addams's means are not settled; Starr's means and Keyser's pay were not found (line 463)."
+  },
+  "B": {
+   "verdict": "yes",
+   "what": "Hull-House itself and the adjacent lots; the owner, Helen Culver (outside), forwent the rent: free leasehold from spring 1890 by the memoir, \"No rent is paid\" in 1894. Rockford College also lent rooms rent-free for a summer school.",
+   "quote": "rent \"largely eliminated through the courtesy of Miss Culver, the owner\"",
+   "line": 472,
+   "contrary": "In 1889 \"The house was of course rented\" and part sublet (memoir, lines 199-203); who let it then and for what is not settled (lines 442-443)."
+  },
+  "C": {
+   "verdict": "yes",
+   "who": "The Forum, a New York magazine, printed Addams's two lectures in autumn 1892, and they appeared in a book of 1893 (publisher not named). Weak: the chapter does not state who bore the cost.",
+   "quote": "a New York magazine, and in a book of 1893",
+   "line": 20,
+   "contrary": "The house's own pamphlet of 1 February 1894 was published by its two founders (line 21); the work itself is the settlement, not print."
+  },
+  "D": {
+   "verdict": "yes",
+   "quote": "All the management and teaching are voluntary and unpaid",
+   "line": 300,
+   "date": "1892 (Addams's lecture, printed that autumn)",
+   "contrary": "The house took large sums from \"generous friends\", kept a relief fund and ran a coffee house; \"No public appeal for funds has ever been made\" (1894) points the same way as the yes."
+  }
+ },
+ {
+  "chapter": "secession-1898",
+  "A": {
+   "verdict": "not-known",
+   "count": "0 shown; 3 of the 25 Vienna names (Alt, Hellmer, Myrbach) carry \"k. k. Professor\" on the list, salary not stated",
+   "quote": "whether a salary went with it is not said",
+   "line": 493,
+   "contrary": "The three titles hint at posts; otherwise \"What any one member lived on in 1897 was not found\" (lines 390-391)."
+  },
+  "B": {
+   "verdict": "not-known",
+   "what": "The Gartenbaugesellschaft's building at Parkring 12 for the first exhibition, an outside society's rooms, terms not found.",
+   "quote": "Rooms: the Gartenbaugesellschaft's building for the first exhibition; terms not found.",
+   "line": 502,
+   "contrary": "Leans yes on ground: the city \"made over\" a building plot in November 1897 (lines 245-247), conditions and tenure unknown; the show cost 40,000 gulden on one later account."
+  },
+  "C": {
+   "verdict": "not-known",
+   "who": "Gerlach & Schenk (outside by the ruling) is named as publisher of the journal Ver Sacrum; who bore the cost is not stated.",
+   "quote": "The publisher was the firm of Gerlach & Schenk.",
+   "line": 261,
+   "contrary": "The inside cover says the journal is \"PUBLISHED BY THE SAME\" (the Vereinigung, line 258), and Hevesi says its makers built it \"out of their voluntary gifts\" (lines 388-390)."
+  },
+  "D": {
+   "verdict": "yes",
+   "quote": "of exhibitions free of the character of a market",
+   "line": 275,
+   "date": "January 1898 (the Vereinigung's statutes in Ver Sacrum no. 1; researcher's translation); also the group's appeal of March 1897, \"without corporate and material considerations\" (line 186, as Hevesi quotes it)",
+   "contrary": "The sharper lines (\"you are manufacturers, we want to be painters\", \"business or art\") are by Bahr and Burckhard, outsiders; the show sold, made a net profit, and Hevesi called it \"the most brilliant art market\"."
+  }
+ },
+ {
+  "chapter": "vorticists-1914",
+  "A": {
+   "verdict": "yes",
+   "count": "1 of 13 clearly (Dismorr, on a present-day web page, not dated to 1914); Aldington also held a post as assistant editor of The Egoist; Gaudier-Brzeska's clerkship and Atkinson's singing teaching are \"in years not given\"",
+   "quote": "Dismorr was \"independently wealthy\".",
+   "line": 557,
+   "contrary": "\"What most of them lived on in 1914 was not found\" (line 401); Pound says \"I have next to no income\" (memory of 1916)."
+  },
+  "B": {
+   "verdict": "yes",
+   "what": "The Rebel Art Centre, 38 Great Ormond Street; three months' rent paid by Kate Lechmere, who is outside only by the chapter's ruling. Weak: later writers' word alone.",
+   "quote": "Lechmere: three months' rent, whether given or lent not stated",
+   "line": 566,
+   "contrary": "The premises were rented at a price, so it is \"no\" if a paid rent rules it out; lease and landlord were not found, and no text of 1914 says who paid for anything in the house (lines 421-423)."
+  },
+  "C": {
+   "verdict": "not-known",
+   "who": "John Lane, The Bodley Head, is named as publisher of \"Blast\" no. 1 (printer Leveridge and Co.); what he paid, if anything, is not shown.",
+   "quote": "who paid for the printing beyond the £100 is not shown",
+   "line": 566,
+   "contrary": "Leans yes: Lane's bound-in list says \"The publisher takes the entire risks of all books published at the Bodley Head\" (lines 427-428), a general notice; Lechmere (outside) lent £100 towards printing."
+  },
+  "D": {
+   "verdict": "no",
+   "quote": "A living: Lewis in \"Blast\" on \"cheap artisans\" who \"compete in earning with the true artist\".",
+   "line": 563,
+   "date": "\"Blast\" no. 1, dated 20 June 1914; a complaint about earning, not a refusal",
+   "contrary": "None found; the Terms row is absent, with nothing on copying or how sales were shared (line 567)."
+  }
+ },
+ {
+  "chapter": "provincetown-1916",
+  "A": {
+   "verdict": "yes",
+   "count": "2 named (Cook and Glaspell, by her memoir of 1927), plus Hapgood writing a book, novel and essay in July 1916; others not found",
+   "quote": "We were making our living by writing",
+   "line": 364,
+   "contrary": "A later memoir; \"What Reed, O'Neill and the others lived on that summer was not found\" (lines 372-373); writing is close kin to the plays."
+  },
+  "B": {
+   "verdict": "not-known",
+   "what": "The fish-house on the wharf, let to the players by its tenant Margaret Steele, whom the ruling does not place; the wharf's owners (Vorse and O'Brien, by Murphy) are insiders. Leans \"no\": no outside lender is shown.",
+   "quote": "the ruling does not place the tenant, Margaret Steele, and no rent is shown either way",
+   "line": 572,
+   "contrary": "\"She let us have this\" (Glaspell 1927, line 170) reads as a loan; the first evening of 1915 was in Neith Boyce's own house (insider)."
+  },
+  "C": {
+   "verdict": "not-known",
+   "who": "Frank Shay, 137 Macdougal Street, New York, published The Provincetown Plays in 1916 with his own copyright line; who bore the cost is not stated, and it belongs to New York, after the Provincetown summers.",
+   "quote": "Frank Shay published in New York that year",
+   "line": 39,
+   "contrary": "Leans yes (an outside publisher with a copyright stake, line 494); against, nothing was printed at Provincetown and the group produced its own bills on subscriptions."
+  },
+  "D": {
+   "verdict": "yes",
+   "quote": "By resolution of September 1916, \"this theatre is not to be run for pecuniary profit.\"",
+   "line": 573,
+   "date": "4 or 5 September 1916 (the group's resolutions, \"framed by Jack Reed\", in the minute-book as Williams quotes it, relayed)",
+   "contrary": "Subscriptions were sold; the 1916 print reserves copyright and acting rights; Cook's \"we did not need to take money that would threaten what we were\" is memory of 1927."
+  }
+ },
+ {
+  "chapter": "harlem-1924",
+  "A": {
+   "verdict": "yes",
+   "count": "1 clearly (Locke, professor at Howard); Charles S. Johnson and Fauset held editors' posts at the magazines that printed the work, dependence not shown; Cullen was an undergraduate in 1925",
+   "quote": "Locke's professorship at Howard University (1924).",
+   "line": 593,
+   "contrary": "\"What Hughes, Walrond, Bennett, Jackman, Anderson or White lived on in 1924 is on no page read\" (lines 435-436); no salary found."
+  },
+  "B": {
+   "verdict": "not-known",
+   "what": "The Civic Club, New York (outside body), for the dinner of 21 March 1924; who paid and on what terms was not found.",
+   "quote": "whether the room was lent or hired were not found",
+   "line": 453,
+   "contrary": "The Crisis says the dinner \"was given by the Writers' Guild\", which hints the group met the bill, but neither magazine says who paid."
+  },
+  "C": {
+   "verdict": "yes",
+   "who": "Opportunity (National Urban League) and The Crisis (N.A.A.C.P.), both outside bodies by the ruling, printed the writers; publishers too (Liveright handled Toomer's \"Cane\"; White's novel was accepted).",
+   "quote": "The work was printed by magazines and publishers.",
+   "line": 595,
+   "contrary": "Insiders in their posts (Johnson, Fauset, Du Bois) decided those pages; that the bodies bore the cost is implied by \"published by\", not stated."
+  },
+  "D": {
+   "verdict": "no",
+   "quote": "Nothing was found in the writers' own words of 1924 or 1925 on who might publish, copy or profit from the work.",
+   "line": 603,
+   "date": "n/a",
+   "contrary": "The editors' texts point the opposite way: a contest \"to foster a market for Negro writers\" (line 394) and The Crisis's \"why not buy a book!\" (line 375)."
+  }
+ },
+ {
+  "chapter": "quantum-1927",
+  "A": {
+   "verdict": "yes",
+   "count": "6 named with university posts (Born, Bohr, Pauli, Heisenberg, Dirac, Schrödinger), from later reference pages; de Broglie not found",
+   "quote": "They held university posts.",
+   "line": 326,
+   "contrary": "Judgment call: these were physicists' posts, so the work was arguably the job (which would make it \"no\"); two 1927 chairs are listed under Stakes; pay was not found."
+  },
+  "B": {
+   "verdict": "yes",
+   "what": "The Solvay institute's premises (in the Institute of Physiology, Parc Léopold, Brussels) for the conference; the institute ran on Ernest Solvay's endowment and the guests' travel was paid.",
+   "quote": "the guests' travel within Europe was paid; the institute ran on an industrialist's endowment",
+   "line": 469,
+   "contrary": "Terms for the room are never stated and the room itself is not named; the institute's committee included participants (Lorentz chaired it; a seat went to Einstein)."
+  },
+  "C": {
+   "verdict": "not-known",
+   "who": "The papers appeared in journals (\"a German journal\", unnamed) and the proceedings came out in Paris in December 1928, after the span; no publisher or payer is named.",
+   "quote": "Who paid for the note-takers and the volume is not shown.",
+   "line": 469,
+   "contrary": "Leans yes: physicists met the work \"in journals, before the meeting\" (line 467), so it was not self-printed."
+  },
+  "D": {
+   "verdict": "no",
+   "quote": "Nothing here concerns selling, and no participant is quoted on who may use whose result.",
+   "line": 470,
+   "date": "n/a",
+   "contrary": "There are sharing practices (proofs and letters passed on before print) but no statement of them; the Terms row is \"Not found under this wording\"."
+  }
+ },
+ {
+  "chapter": "chateau-1929",
+  "A": {
+   "verdict": "yes",
+   "count": "3 named with newspaper work (Vailland, Bernier, Desnos) plus Breton's household (family advance, sales of pictures); 32 listed in the room, 73 written to; most livings not gathered",
+   "quote": "Newspaper work: Vailland at *Paris-Midi*, Bernier's sports column at *L'Humanité*, Desnos's journalism.",
+   "line": 527,
+   "contrary": "Lines 508-510: what Aragon, Queneau, Unik, Thirion, Fourrier and the others lived on in 1929 was not gathered; Breton's case rests on Polizzotti [R]."
+  },
+  "B": {
+   "verdict": "yes",
+   "what": "The office at 15 rue de Grenelle (Bureau of Surrealist Research, 1924), rented by Pierre Naville's father and offered to the group; a member's family is outside by the chapter's ruling",
+   "quote": "The space, which was rented by Pierre Naville's father and offered to his son's friends",
+   "line": 326,
+   "contrary": "Rests on Polizzotti alone [R]; what the Bar du Château was paid is not settled (496-498); cafés sold drink at a price; the gallery was the group's own."
+  },
+  "C": {
+   "verdict": "yes",
+   "who": "Gallimard (carried the earlier review's expenses as an unpaid debt; general depositary 1925); also Variétés/van Hecke and a Brussels printer for the 1929 account, Corti for sale. Weak yes.",
+   "quote": "to reimburse the publisher 500 francs per month against old expenses from Littérature",
+   "line": 397,
+   "contrary": "Lines 507 and 589: who paid the Brussels printer for the 2,000 copies is not stated; the Gallimard debt means the group was meant to repay; [R], Polizzotti."
+  },
+  "D": {
+   "verdict": "yes",
+   "quote": "It is not admissible that thought should be at the orders of money.",
+   "line": 374,
+   "date": "June 1926 (protest signed by Aragon and Breton in their review)",
+   "contrary": "Vailland's letter of 14 March 1929 defends writing for bourgeois papers 'to earn my living'; Aragon and Breton had contributed to paying reviews (273-274); Breton's household sold pictures and manuscripts."
+  }
+ },
+ {
+  "chapter": "minton-1941",
+  "A": {
+   "verdict": "yes",
+   "count": "2 named (Christian in Goodman's band, Gillespie in Calloway's band) of about 6 named core players",
+   "quote": "Some visitors held paid jobs in big bands and came after work; others were out of work.",
+   "line": 215,
+   "contrary": "The four-man house band was paid by the club for playing there (line 111); other visitors were out of work."
+  },
+  "B": {
+   "verdict": "no",
+   "what": "Minton's Playhouse back room: the premises of Henry Minton (a saxophonist) run by Teddy Hill; the chapter's Outside resources row does not count the room as coming from outside the scene",
+   "quote": "We found nothing else put in from outside the scene in the sources read; several were read only in part.",
+   "line": 224,
+   "contrary": "If Minton and Hill are read as outside the players, this becomes yes: sitters-in paid nothing and were fed; one account [R] has the Apollo's owners paying for the supper."
+  },
+  "C": {
+   "verdict": "no",
+   "who": "Nothing issued in 1941. Jerry Newman, an outside student, cut the acetates on his own machine and issued them in 1947 and 1951, after the span",
+   "quote": "Newman's disc was first issued in 1947 as \"Charlie's Choice\"",
+   "line": 81,
+   "contrary": "An outsider did bear the cost of recording in 1941; one source [R] says the 1951 issue was made without the musicians' consent."
+  },
+  "D": {
+   "verdict": "no",
+   "quote": "The house band was paid, poorly. The visitors were not paid at all.",
+   "line": 111,
+   "date": "none found",
+   "contrary": "Nearest things are not refusals of money: Monk's 'they can't steal' as reported later by Williams, and Ellison (outsider, 1959) on being 'imitated and exploited'; the union forbade free playing."
+  }
+ },
+ {
+  "chapter": "townhall-1945",
+  "A": {
+   "verdict": "yes",
+   "count": "2 (Gillespie and Parker, in the Hines and Eckstine big bands) of about 7 named players; Haig and Catlett also shown with other engagements; pay not found",
+   "quote": "The players held paid jobs: the Hines band, the Eckstine band, a 52nd Street club.",
+   "line": 514,
+   "contrary": "Borderline: these were music jobs in which the new tunes were also played; the 52nd Street club, the concerts and the records were the new work itself; line 514 says it is not shown these jobs paid for the new work."
+  },
+  "B": {
+   "verdict": "not-known",
+   "what": "Town Hall, for the concert put on by the New Jazz Foundation (Kay and Torin); who paid for the hall was not found",
+   "quote": "who paid for the hall and the recording was not found.",
+   "line": 523,
+   "contrary": "The audience paid for tickets; the clubs on 52nd Street were commercial employers; nothing shows a room lent free."
+  },
+  "C": {
+   "verdict": "yes",
+   "who": "Small record firms owned by non-musicians: Guild, Manor, Savoy, Apollo, Comet (and the publisher Leeds for 'Salt Peanuts', 1943)",
+   "quote": "every record of this music found for 1944 and 1945 was issued by a small firm, and no owner found was a musician.",
+   "line": 523,
+   "contrary": "No contract or ledger was opened; fees and royalties not found; that owners' money seeded sessions rests on one second-hand phrase about 'the money men' (393-394, [R])."
+  },
+  "D": {
+   "verdict": "no",
+   "quote": "Not found in the participants' words of the time.",
+   "line": 524,
+   "date": "none found",
+   "contrary": "Lines 495-496: no statement by a musician from 1942-45 was found; what is shown is paid concerts, agency booking and record contracts."
+  }
+ },
+ {
+  "chapter": "dartmouth-1956",
+  "A": {
+   "verdict": "yes",
+   "count": "5 shown plainly (the four proposers' posts, plus Solomonoff at Technical Research Group); affiliations noted for about 7 more; 1 entered 'Not affiliated'",
+   "quote": "Each proposer had a post. The proposal expected Bell and IBM to support their own people.",
+   "line": 581,
+   "contrary": "Rochester, Samuel and Bernstein were IBM men working on the subject, so partly employed to do it; the chapter does not rule on the pay of a man sent by his employer (110-111)."
+  },
+  "B": {
+   "verdict": "yes",
+   "what": "Rooms of Dartmouth College's mathematics department at Hanover; the college is outside by the chapter's ruling",
+   "quote": "Rooms and letterhead: the college's mathematics department.",
+   "line": 590,
+   "contrary": "Terms are not stated and what the college as a body did is not settled (555-556); the room itself rests on More's memory of 2011; McCarthy was on that department's staff."
+  },
+  "C": {
+   "verdict": "no",
+   "who": "Nobody: the project issued no report",
+   "quote": "The project itself issued nothing.",
+   "line": 245,
+   "contrary": "Solomonoff 'got report reproduced' as a Multilith of about 55 pages (who paid not stated; the grant had a duplicating line); More's report was an IBM internal report."
+  },
+  "D": {
+   "verdict": "no",
+   "quote": "No quarrel of 1956 over copying, credit or profit was found.",
+   "line": 591,
+   "date": "none found",
+   "contrary": "Nearest thing is the proposal's rule that members 'will circulate their previous work and their ideas' (1955), a rule of circulation among members, not a refusal of money; salaries of $1,200 were asked for."
+  }
+ },
+ {
+  "chapter": "spacewar-1962",
+  "A": {
+   "verdict": "yes",
+   "count": "4 of 7 (Russell, Graetz, Samson with jobs per The Tech [D, typed copy]; Edwards's salary [R]); Kotok, Saunders, Wiitanen not stated",
+   "quote": "Jobs for Russell, Graetz and Samson in *The Tech*. A spare-time project, in Russell's words; nights; Edwards's salary.",
+   "line": 527,
+   "contrary": "Graetz [R]: 'I wound up mostly writing Spacewar! while I was getting paid by Doug Ross'; whom Russell worked for is not settled (506-508); Samson remembered being a full-time student."
+  },
+  "B": {
+   "verdict": "yes",
+   "what": "The PDP-1 room (26-260) in MIT's Building 26: the machine was DEC's gift to MIT and time on it was allowed by Jack Dennis; all outside by the ruling",
+   "quote": "The time on it was Dennis's to allow",
+   "line": 562,
+   "contrary": "Later memories (Graetz, Samson) say time was given in return for writing programs; whether Dennis asked anything is not settled (510-511); the Hingham Street flat was insiders' own."
+  },
+  "C": {
+   "verdict": "no",
+   "who": "For the program itself, the makers: Russell handed out tapes. DECUS (outside) printed the makers' notice and Graetz's paper about it",
+   "quote": "Mr. Russell also said that symbolic and binary tapes were available. Please contact Mr. Russell for additional information.",
+   "line": 325,
+   "contrary": "The DECUS newsletter and Proceedings printed the notice and paper (cost not stated); by later memory DEC loaded the game on machines and the users' library copied it, undated and probably after the span."
+  },
+  "D": {
+   "verdict": "later-or-outsider-only",
+   "quote": "\"software ought to be open\" was one of the hallmarks of our cooperative effort.",
+   "line": 497,
+   "date": "2018 (Edwards, later memory); Russell and Saunders likewise 2017-2018",
+   "contrary": "Of 1962 there is only the offer of tapes with no price named; Russell [R] says they thought of selling 'for about a week'; Saunders called the 'hacker ethic' 'a basically nonexistent concept'."
+  }
+ },
+ {
+  "chapter": "engelbart-1968",
+  "A": {
+   "verdict": "not-known",
+   "count": "0 shown",
+   "quote": "Nothing was found on the staff's spare time, hours, second jobs or housing.",
+   "line": 568,
+   "contrary": "Leans to no: they were the laboratory's staff, SRI is called their employer (82, 461) and the system was their daily work; but line 91 says what paid the staff is not ruled on."
+  },
+  "B": {
+   "verdict": "not-known",
+   "what": "The Arena of the San Francisco Civic Auditorium (a conference session) and the laboratory's rooms at SRI; terms stated for neither",
+   "quote": "Who paid for the session is not settled by any text of the time that was read.",
+   "line": 464,
+   "contrary": "Toward yes: by Engelbart's 1986 memory [R] the programme committee 'consented' to give a full session. Toward no: the laboratory's rooms were its employer's."
+  },
+  "C": {
+   "verdict": "not-known",
+   "who": "Herman Miller Research produced the prototype console; the conference's printed proceedings carried the paper. The laboratory made its own film and reports",
+   "quote": "Whether the console was given or paid for.",
+   "line": 539,
+   "contrary": "The film, the reports and the system were the laboratory's own; the patent went to SRI; 'donated' for the console is 1986 memory only."
+  },
+  "D": {
+   "verdict": "no",
+   "quote": "No quarrel of the time over who might copy, sell or profit was found.",
+   "line": 578,
+   "date": "none found",
+   "contrary": "Nearest thing: the 1968 paper's hope that the system 'can hopefully be transferred ... to help others' (423-424) and films kept for loan; against it, a patent assigned to the Institute."
+  }
+ },
+ {
+  "chapter": "homebrew-1975",
+  "A": {
+   "verdict": "yes",
+   "count": "About 5 cases (French, contract programmer; Shustek, graduate student; a machinist; Wozniak at Hewlett-Packard; a schoolboy), mostly later memory; Moore's living not known",
+   "quote": "Named cases, mostly from later memory: a contract programmer, a graduate student, an engineer at Hewlett-Packard, a schoolboy with an after-school job.",
+   "line": 439,
+   "contrary": "What Moore lived on is not known (424); some members made the work their trade (Marsh's Processor Technology, Spergel's parts, Apple in 1976)."
+  },
+  "B": {
+   "verdict": "yes",
+   "what": "The auditorium of the Stanford Linear Accelerator Center (federal laboratory) from May 1975, and Peninsula School's auditorium; no rent in the club's accounts",
+   "quote": "From outside: rooms at a school and a federal laboratory, and one announced at a university laboratory",
+   "line": 448,
+   "contrary": "The first meeting was in a member's own garage; the laboratory room came through members who worked there and carried a no-selling rule."
+  },
+  "C": {
+   "verdict": "no",
+   "who": "The club ran its own newsletter from the hat money; boards and machines were made by members' own firms",
+   "quote": "The first newsletter came out on March 15, one page. Copying cost $10.90 and postage $4.00.",
+   "line": 234,
+   "contrary": "One exception: a February 1976 newsletter went out with 'the ACM is paying for this mailing' (317); Apple's parts came on thirty days' credit [R]."
+  },
+  "D": {
+   "verdict": "yes",
+   "quote": "share ideas and stop trying to have many small business men trying to make a few dollars",
+   "line": 384,
+   "date": "1975-76, a member's written answer, not dated in the chapter; also the newsletter's 'no private or commercial deals' (387-388)",
+   "contrary": "'Quantity buying' was the first purpose listed; Moore, June 1975: 'I'm all in favor of the splash MITS is having'; 'software is something to share' is Gates's (a supplier's) charge; the selling ban was the laboratory's rule."
+  }
+ },
+ {
+  "chapter": "bronx-1978",
+  "A": {
+   "verdict": "yes",
+   "count": "1 of about 11 named (Hank's job, reported speech of 2013, undated); also the two Campbells as schoolchildren 'not depending on the money' in 1973; later memory only",
+   "quote": "Hank then took a job, in Caz's reported words",
+   "line": 396,
+   "contrary": "Herc lived on the parties: door charges, a hired ballroom, 'Herc's own disco', and Coke La Rock's memory of 'this is a business' and $350 a night; the Slack row is graded weak."
+  },
+  "B": {
+   "verdict": "no",
+   "what": "Where terms are stated the rooms were hired (recreation room $25 in 1973 [R]; ballroom $350 in 1975). The Taft High School field itself is not-known",
+   "quote": "The ballroom of 1975 was hired, for $350, on the catalogued contract.",
+   "line": 408,
+   "contrary": "Lines 407-408: the Taft field was a school's and no source says on what terms; parks and street-light current are later memory."
+  },
+  "C": {
+   "verdict": "yes",
+   "who": "Sugar Hill Records ('Rapper's Delight', 1979), outside by the ruling. Weak yes",
+   "quote": "A record had arrived, \"Rapper's Delight\", on Sugar Hill Records",
+   "line": 444,
+   "contrary": "Only Hank among its rappers is shown as an insider; the article dates rapping from the midtown/Harlem discos, outside by the ruling; who bore the cost is not stated; the parties were self-promoted."
+  },
+  "D": {
+   "verdict": "no",
+   "quote": "No participant's words on this from before 1979 were found.",
+   "line": 544,
+   "date": "none found",
+   "contrary": "The chapter shows the opposite in later memory: door prices, 'this is a business', Herc's hope to produce an album; Cindy Campbell's 'We weren't depending on the money' (2023) is not a refusal."
+  }
+ },
+ {
+  "chapter": "entry-1981",
+  "A": {
+   "verdict": "yes",
+   "count": "4 of 7 band members (all three of Hüsker Dü [D, transcription]; Westerberg's janitor job by a later undated page); also the label partner Hallman, a sportswriter [R]",
+   "quote": "We all work, but I usually do sound for other bands, odd jobs and things like that.",
+   "line": 338,
+   "contrary": "Westerberg, 1985: 'We get fifteen dollars a day. And when we're home, we don't get nothing. We're way in debt.'; Mould's sound work was itself inside the scene."
+  },
+  "B": {
+   "verdict": "no",
+   "what": "The 7th St. Entry and the Longhorn: bars and clubs whose keepers the chapter counts inside the scene, with cover charges; Stark's studio was in his own house",
+   "quote": "ran the rooms, sold the records, recorded the bands and wrote about them.",
+   "line": 63,
+   "contrary": "Price, pay and terms for the night were not found (295-296); on tour an outsider, Biafra, housed Hüsker Dü and got them four club dates."
+  },
+  "C": {
+   "verdict": "yes",
+   "who": "For Hüsker Dü: New Alliance and SST, California labels outside by the ruling",
+   "quote": "SST has the machinery, the extended credit, stuff like that",
+   "line": 239,
+   "contrary": "Twin/Tone (the Replacements) and Reflex (Hüsker Dü's own) are inside by the ruling; who paid, record by record, is not shown (416-417, 514-515)."
+  },
+  "D": {
+   "verdict": "yes",
+   "quote": "look where they are—on fuckin' CBS, a huge corporate structure",
+   "line": 370,
+   "date": "1982 (Mould on the Clash, interview speech printed then); also 1980: 'we're not going to sell ourselves that way'",
+   "contrary": "Interview speech, not a written text, and one band's only; Hüsker Dü agreed with Warner Bros. in June 1985 and the Replacements signed with Sire; the 1984 'selling out' charge came from fans."
+  }
+ },
+ {
+  "chapter": "seattle-1991",
+  "A": {
+   "verdict": "yes",
+   "count": "Not countable: 'the band' in the late 1980s, no member named; not shown for 1991",
+   "quote": "In the late 1980s, janitor work, food stamps and a $137.50 apartment.",
+   "line": 279,
+   "contrary": "Janitor work is [R]; the row says 'thin by 1991'; by one account they played the show for gas money, and a $287,000 advance followed."
+  },
+  "B": {
+   "verdict": "not-known",
+   "what": "The OK Hotel, a club with $8 paid at the door, booked at a week's notice; the Tacoma practice barn; terms stated for neither",
+   "quote": "Why the show was put on, and how much the band made from it.",
+   "line": 255,
+   "contrary": "Leans to no: a paid, reportedly sold-out club show, and Cobain's own apartment was rented at $137.50; nothing shows a room lent free."
+  },
+  "C": {
+   "verdict": "yes",
+   "who": "DGC, part of a large record company (Nevermind, September 1991; advance of $287,000)",
+   "quote": "that had put out their first album, for DGC, part of a large record company.",
+   "line": 102,
+   "contrary": "Before 1991 the issuer was Sub Pop, which the chapter treats as part of the scene, and a friend who later joined the band paid the $606.17 to record the first album."
+  },
+  "D": {
+   "verdict": "yes",
+   "quote": "Hello, we're major label, corporate rock, sellouts.",
+   "line": 100,
+   "date": "April 17, 1991 (Cobain, spoken from the stage)",
+   "contrary": "Borderline: spoken, ironic and aimed at his own band, which was signing; Cobain gave 'better distribution' and 'more money' as reasons; Sub Pop sold with 'maximum hype' and paid for a press visit."
+  }
+ }
+]

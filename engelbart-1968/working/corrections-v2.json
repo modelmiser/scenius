@@ -1,0 +1,294 @@
+[
+[
+"*Draft 1 (2026-12-16). Not yet fact-checked and not yet read cold. Written from `engelbart-1968/dossier.md` and nothing else.",
+"*Version 2 (2026-12-16). Draft 1 after its one fact-check (`factcheck.md`) and one cold read (`review.md`), corrected by cutting: where the fact-check faulted a claim, the claim or the faulted words were taken out, or the source's own words, as the fact-check read them, were put in their place. By the owner's delegated decisions the ruling no longer says what paid the staff, things leased or hired are no longer counted as Outside resources, five grades were lowered, five passages from the stage and the conference paper that the fact-check confirmed were put in, and a section \"What has no row\" was added. `corrections-v2.json` lists every change. No further check has been run; `CHECKED.md` in this folder lists the claims a check covers. The fact-check could not open the laboratory's scanned reports or the *Wired* collage, so every claim resting on those is faithful to the dossier and no more. Written from `engelbart-1968/dossier.md` and nothing else."
+],
+[
+"The work was a computer system that the staff used for their own daily work.",
+"The work was a computer system on which, in Engelbart's words from the stage, \"we try nowadays to do our daily work\". [D, transcript]"
+],
+[
+"nearest to a first hearing: the first public showing of one piece of work.",
+"nearest to a first hearing: a showing of one piece of work to a public hall."
+],
+[
+"and the project at Berkeley whose software ran the machine.",
+"and a research project at Berkeley."
+],
+[
+"Staff salaries were paid through the Institute from the funders' contracts for this very work. So they are not Slack. They go under Outside resources, with money, equipment, lines, rooms or goods lent or given by an outside body.",
+"Money, equipment, rooms or goods lent or given by an outside body go under Outside resources; what was leased or hired at a price is a purchase and is told in the history. What paid the staff is not ruled on. No text of the time that was read says, and one of 1969, on a later presentation, has \"personnel time will be charged as SRI overhead\". [D, as the dossier gives it; not opened by the fact-check]"
+],
+[
+"The staff were their own test subjects: \"Thus the research group is also the subject group in the experiment.\" [D, typed copy]",
+"The staff were their own test subjects: \"Thus the research group is also the subject group in the experiment.\" The paper states the aim: \"In other words we are concentrating fully upon reaching the point where we can do all of our work on line--placing in computer store all of our specifications, plans, designs, programs, documentation, reports, memos, bibliography and reference notes, etc., and doing all of our scratch work, planning, designing, debugging, etc., and a good deal of our intercommunication, via the consoles.\" [D, typed copy]"
+],
+[
+"Whether a funder urged the session is also later memory, and the two memories differ.",
+"Whether a funder urged the session is also later memory."
+],
+[
+"Who did pay is not in any text of the time that was read.",
+"One of the film's opening cards, made at a time not known, reads \"UNDER THE JOINT SPONSORSHIP OF:\" and names ARPA, NASA and the Rome Air Development Center. It does not say what was so sponsored. [D, typed copy, as the fact-check read it]"
+],
+[
+"TV PROJECTOR)\". [D, film still]",
+"TV PROJECTOR)\". [D, film still; the word NASA is small on the still, and a later typed copy of the card reads \"NACA\" and has no \"TV\"]"
+],
+[
+"\"a number of rehearsals were held, some of them with live audiences\".",
+"\"a number of rehearsals were held, some of them with live audiences, both professional and lay, sophisticated and naive\"."
+],
+[
+"and outside the scene by the ruling, remembered otherwise:",
+"and outside the scene by the ruling, remembered:"
+],
+[
+"where fresh film was loaded. [D, typed copy]",
+"where fresh film was loaded. [D, typed copy; made at a time not known, after the session]"
+],
+[
+"The programme entry and both reports say 9 December.",
+"The programme entry and the report to the Air Force centre say 9 December."
+],
+[
+"The cards were added to the film, and when is not known. This chapter takes the 9th.",
+"When the card was made is not known. This chapter takes the 9th."
+],
+[
+"The film's sound begins after applause, and after the introduction. Who",
+"The transcript begins with applause. Who"
+],
+[
+"He named the group and said how he meant to go on:",
+"He put the programme as a question: \"if in your office, you as an intellectual worker were supplied with a computer display, backed up by a computer that was alive for you all day and was instantly responsible, responsive… [Laughter]\" and then: \"Instantly responsive to every action you had, how much value could you derive from that?\" [D, transcript]\n\nHe named the group and said how he meant to go on:"
+],
+[
+"The first example was a shopping list. \"Let me go",
+"One of his examples: \"Let me go"
+],
+[
+"conjunction with movements of that mouse.\" [D, transcript]",
+"conjunction with movements of that mouse.\" Of the name he said: \"I don’t know why we call it a mouse, sometimes I apologize. It started that way and we never did change it.\" [D, transcript]"
+],
+[
+"The transcript has the join, at about an hour and a quarter: \"Hi, Bill. That’s great. Now we’re connected audio, you can see my work, you can point out at it and I can see your face, we can talk. So let’s do some collaborating. You’re silent. What do you want me to say? There’s nobody here but a large audience, Bill. Alright!\" [D, transcript]",
+"The transcript has the join, at about an hour and a quarter: \"Hi, Bill. That’s great. Now we’re connected audio, you can see my work, you can point out at it and I can see your face, we can talk. So let’s do some collaborating. You’re silent.\" Then, in a paragraph of its own with no speaker marked: \"What do you want me to say?\" Then: \"There’s nobody here but a large audience, Bill.\" And: \"Alright!\" [D, transcript]\n\nHe told the hall what was coming: \"And our forthcoming involvement is this __ computer network, the experimental network that’s going to come into being in its first form in about a year and end up sometime later with some 20 experimental computers in the network.\" The blank is the transcriber's. Where in the session he said it is not given here. [D, transcript]"
+],
+[
+"He ran over. At about an hour and thirty-four minutes:",
+"He ran over. Past an hour and a half:"
+],
+[
+"At the time, the laboratory set its system apart from ordinary shared computing: \"The system is not intended to serve a general community of time-sharing users\". [D, typed copy]",
+"At the time, the laboratory said whom its system was for: \"The system is not intended to serve a general community of time-sharing users, but is being shaped in its entire design toward the special needs of the \"bootstrapping\" experiment.\" [D, typed copy]"
+],
+[
+"says it was meant \"to hit a general audience rather lightly with some",
+"says: \"This is not designed for high-level audiences, but serves doubly as a means to shake down our new personnel and techniques for movie making, and to hit a general audience rather lightly with some"
+],
+[
+"Who paid for the session is not in any text of the time that was read. One funder's report says it did not.",
+"Who paid for the session is not settled by any text of the time that was read. The laboratory's own report to the Air Force centre says that centre did not sponsor it, and a card on the film names the centre among three joint sponsors."
+],
+[
+"and a shorter reel made afterwards for a meeting",
+"and a shorter reel for a meeting"
+],
+[
+"By December 1972 English was elsewhere: Stewart Brand's article in *Rolling Stone* of that month calls him a colleague",
+"Stewart Brand's article in *Rolling Stone* of December 1972 calls English a colleague"
+],
+[
+"Later figures climb:",
+"Later figures are larger:"
+],
+[
+"otherwise matching, leaves the sentence out.",
+"otherwise matching, does not have the sentence."
+],
+[
+"Later memory says ARPA. One funder's report says it did not pay.",
+"Later memory says ARPA. The laboratory's report to the Air Force centre says that centre did not sponsor it."
+],
+[
+"| **Incumbent** | *Industry:* present. On record as set against: general time-sharing service, in the 1968 paper; typewriter terminals, in Engelbart's words of 1986. What led the market was not gathered. | D, typed copy, for the 1968 paper. R, Engelbart 1986, for the typewriters |",
+"| **Incumbent** | *Industry:* weak. On record as set against: typewriter terminals, in Engelbart's words of 1986 alone. What led the market was not gathered. | R, Engelbart 1986 |"
+],
+[
+"| **Shelter** | *Group:* present.",
+"| **Shelter** | *Group:* weak."
+],
+[
+"That the funders were kept from knowing, to protect them, is later memory,",
+"That Engelbart wanted to be able to say the funders \"didn’t know\" is later memory,"
+],
+[
+"| **Slack** | *Group:* absent. Nothing was found on the staff's spare time, hours, second jobs or housing. By the ruling their salaries are Outside resources. |",
+"| **Slack** | *Group:* absent. Nothing was found on the staff's spare time, hours, second jobs or housing, and what paid them is not in a text of the time that was read. Not found is not the same as shown absent. |"
+],
+[
+"| **Rules** | *Group:* present, effect shown in one case. The Air Force centre's contract did not cover the session, and the report to that centre says so twice.",
+"| **Rules** | *Group:* present, effect not shown. The laboratory's report to the Air Force centre says twice that the centre did not sponsor or fund the session."
+],
+[
+"| D for the contract. R, Engelbart 1986, for the committee |",
+"| D for the report. R, Engelbart 1986, for the committee |"
+],
+[
+"| **Tools** | *Group:* strong.",
+"| **Tools** | *Group:* present."
+],
+[
+"Inside the group: rehearsal audiences changed the scenario.",
+"Before the day: rehearsal audiences, \"both professional and lay, sophisticated and naive\", changed the scenario."
+],
+[
+"Butler Lampson, by his own later words, between the Berkeley project and the laboratory, where a 1967 report lists him as a contributor; Stewart Brand, who brought his own time and, by his later words, knowledge of putting on a show. Robert Taylor, who brought money, is under Outside resources. |",
+"Butler Lampson, of the Berkeley project by his later words, whom a 1967 report lists as a contributor; Stewart Brand, who gave his own time. |"
+],
+[
+"R, Wired 2018, for Lampson and for Brand's knowledge |",
+"R, Wired 2018, for Lampson |"
+],
+[
+"| **Record** | *Room:* present. All of it the laboratory's own: a film",
+"| **Record** | *Room:* present. Not the laboratory's: the conference's programme entry and the committee's plate. The laboratory's own: a film"
+],
+[
+"The work was made in one place, the laboratory in Menlo Park. On the day",
+"The laboratory was in Menlo Park; by the ruling's own list a project at Berkeley and Herman Miller's research firm, both outside, made parts. On the day"
+],
+[
+"| **Outside resources** | *Group:* strong. By the ruling. Money: contracts from ARPA, NASA and RADC, run through the Institute, one of $1,515,222 for two years from April 1968; these paid the staff. Equipment for the day: a projector lent by a NASA centre (rented, in one later memory); a link leased from the telephone company; a console made by Herman Miller's research firm in cooperation (donated, in later memory); a technician retained; the Institute's general support. Who paid for the session is not in a text of the time. | D for the contract, the loan, the lease and the console. D for the three funders, in the programme entry. D, film still, for the Institute. D, transcript, for the technician. R, Engelbart 1986, for rented and donated |",
+"| **Outside resources** | *Group:* present. By the ruling. Money: contracts from ARPA, NASA and RADC, run through the Institute, one of $1,515,222 for two years from April 1968. Equipment for the day: a projector lent by a NASA centre (rented, in one later memory); a console made by Herman Miller's research firm in cooperation (donated, in later memory); the Institute's general support. The leased link and the retained technician are purchases and are not counted. Who paid for the session is not settled in a text of the time. | D for the contract, the loan and the console. D for the three funders, in the programme entry. D, film still, for the Institute. R, Engelbart 1986, for rented and donated |"
+],
+[
+"| **Promotion** | *Group:* present. A look was designed, for the group: English is credited with the design of the audio-video show, the session had a scenario and rehearsals before audiences, and in 1967 the laboratory was making a film for a general audience.",
+"| **Promotion** | *Group:* weak. Nearest to a designed look, for the group: the session had a scenario and rehearsals before audiences, and in 1967 the laboratory was making a film partly for a general audience. English's credit is for the \"SHOW SETUP\", which Engelbart on the stage described as intercoms, switching, controls and mixers."
+],
+[
+" The loan of the projector, which Engelbart on the stage called \"saving our life\", is explained by rows: Outside resources and Connectors. That nothing failed badly on the day is not an event. The date on the film's cards changed only what can be known. It is not luck.",
+"\n\n## What has no row\n\nTwo things are logged in the project's `MISFITS.md` as mattering and having no row. The verdicts here were added after the fact-check. They are this project's, built from sentences above.\n\n**The scene's own account of itself.** The wording: \"People inside the scene named it and wrote or told its story while it was still small.\" A part sighting, and a close call. The naming is here: the laboratory called itself the Augmented Human Intellect Research Center, and on the day it was \"about 17\". It told a public hall, in a paper, a film and a session, what it was doing and why. What it wrote of its own history is one clause, in a report of 1970: \"active as a coordinated team effort since 1963\". Saying what one is doing is not yet telling one's story.\n\n**A gap the supplier left.** The wording: \"An outside supplier could not or would not deliver something the scene needed, and people in the scene made it.\" Not found. No supplier is shown failing to deliver; what came from outside for the day was lent or made to order."
+],
+[
+" A question period and a cost are in no text of the time that was read.",
+""
+],
+[
+"nearly everything material came from outside the scene: the contracts that paid the staff, the projector, the link, the console, and a technician's help. The Outside resources row is graded strong, and the Slack row came back absent. On who paid for the day itself the record of the time holds one statement, a funder's that it did not. The rest is later memory.",
+"nearly everything material came from outside the scene: the contracts, the projector and the console. That follows from where the ruling draws its line, and is not a finding about this laboratory. On who paid for the day itself the record of the time does not agree with itself: a card on the film names three joint sponsors, and the laboratory's report says one of the three did not sponsor it. The rest is later memory."
+],
+[
+"and wrote its own reports, and one of those reports leaves out the one sentence about what the audience did.",
+"and wrote its own reports, and no outsider's account of the hall was read."
+],
+[
+"Written from `engelbart-1968/dossier.md` and nothing else.",
+"Version 3 (2026-12-16) is version 2 after one read-through (`readthrough-v2.md`), by cuts only, with a few grade words lowered; the cuts are at the end of `corrections-v2.json`. Written from `engelbart-1968/dossier.md`, with a few passages in source words taken from `factcheck.md`."
+],
+[
+", and a card on the film names the centre among three joint sponsors",
+""
+],
+[
+"On who paid for the day itself the record of the time does not agree with itself: a card on the film names three joint sponsors, and the laboratory's report says one of the three did not sponsor it. The rest is later memory.",
+"On who paid for the day itself nothing here is settled."
+],
+[
+"One thing about the money is in a text of the time. ",
+""
+],
+[
+", and one of 1969, on a later presentation, has \"personnel time will be charged as SRI overhead\"",
+""
+],
+[
+" [D, as the dossier gives it; not opened by the fact-check]",
+""
+],
+[
+"The rest is later memory. Engelbart in 1986",
+"Engelbart in 1986"
+],
+[
+"; by the ruling's own list a project at Berkeley and Herman Miller's research firm, both outside, made parts. On the day it was in two,",
+". On the day the work was in two places,"
+],
+[
+"; Stewart Brand, who gave his own time",
+""
+],
+[
+" and for Brand's time",
+""
+],
+[
+"English's credit is for the \"SHOW SETUP\", which Engelbart on the stage described as intercoms, switching, controls and mixers. ",
+""
+],
+[
+"D, film still, for the credit. ",
+""
+],
+[
+"*Group:* present, effect not shown. The laboratory's report to the Air Force centre says twice that the centre did not sponsor or fund the session. ",
+"*Group:* weak. "
+],
+[
+"D for the report. R, Engelbart 1986, for the committee",
+"R, Engelbart 1986, for the committee"
+],
+[
+" or agreed not to be told",
+""
+],
+[
+"\n- When the cards that say 8 December were added to the film.",
+""
+],
+[
+"; what came from outside for the day was lent or made to order",
+""
+],
+[
+" Stewart Brand's article in *Rolling Stone* of December 1972 calls English a colleague of Alan Kay, whom it places at \"Xerox Research Center\". [D, typed copy, as printed in 1972]",
+""
+],
+[
+" from every other text",
+" from the programme entry and the report"
+],
+[
+"He told the hall who they were and who paid.",
+"He told the hall who they were."
+],
+[
+" a leased microwave link,",
+""
+],
+[
+", the link and the filming",
+" and the filming"
+],
+[
+", and what paid them is not in a text of the time that was read",
+""
+],
+[
+"the cuts are at the end of `corrections-v2.json`.",
+"the cuts are at the end of `corrections-v2.json`. Version 4 (2026-12-16) mends evidence tags that the cuts had left covering the wrong sentences; no sentence of the chapter was changed."
+],
+[
+"says that centre did not sponsor it. Taylor's",
+"says that centre did not sponsor it. [D] Taylor's"
+],
+[
+"added to the film at a time not known]",
+"made at a time not known]"
+],
+[
+"| D for the film, reports and register. D, typed copy, for the gaps.",
+"| D for the programme entry, the plate, the film, reports and register. D, typed copy, made at a time not known, for the gaps."
+]
+]

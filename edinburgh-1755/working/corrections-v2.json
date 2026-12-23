@@ -1,0 +1,302 @@
+[
+ {
+  "old": "the appearance of Number I, July to August 1755\n",
+  "new": "the appearance of Number I, 26 August 1755\n"
+ },
+ {
+  "old": "*Draft 1 (2026-12-22). Not yet fact-checked or read cold. Written from `edinburgh-1755/dossier.md` and nothing else. Evidence tags:",
+  "new": "*Version 2 (2026-12-22), made from draft 1 by cuts and source words after one fact-check and one cold read. The draft was written from `edinburgh-1755/dossier.md`. Words put in here from the Scots Magazine for August 1755 (pp. 375, 377, 416) and September 1755 (pp. 432, 433), from Rae p. 125 and from the reprint's p. xiv were read on images of those pages first; they are marked \"page\". Evidence tags:"
+ },
+ {
+  "old": "SM is the Scots Magazine of 1755-56, read only through a fetch tool as clauses of about 120 characters, not seen on a page and not quoted to the end of the sentence; each is marked \"(clause, by fetch)\", and so are MK",
+  "new": "SM is the Scots Magazine of 1755-56; where it is not marked \"page\" it was read only through a fetch tool as clauses of about 120 characters, not seen on a page and not quoted to the end of the sentence, and is marked \"(clause, by fetch)\"; so are MK"
+ },
+ {
+  "old": "RAE is Rae, 1895, machine-read.",
+  "new": "RAE is Rae, 1895, machine-read unless marked \"page\"."
+ },
+ {
+  "old": "The record of the time is the two unsigned numbers and a few clauses from five numbers of the Scots Magazine. Everything about who wrote the Review and why it stopped is of 1807 or later.",
+  "new": "The record of the time that was opened is the two unsigned numbers and some pages of the Scots Magazine."
+ },
+ {
+  "old": "A second number is dated 1756. [D, ER1, ER2, page]",
+  "new": "A second number covers \"From JULY 1755 to JANUARY 1756.\" [D, ER1, ER2, page]"
+ },
+ {
+  "old": "The occasion is the appearance of Number I, within July and August 1755. In this project's terms it is nearest a first hearing of one piece of work. The researcher chose it from seven candidates because the preface, the group's one statement of what it was doing, is in it, and because a hand not the group's answered it in print within the month.",
+  "new": "The occasion is the appearance of Number I. The Scots Magazine, an Edinburgh monthly, reprinted its preface in its number for August 1755 under the words \"Published August 26. 1755.\" [D, SM Aug 1755, p. 375, page] In this project's terms it is nearest a first hearing of one piece of work. It was chosen because the preface, the group's one statement of what it was doing, is in it, and because a hand not the group's answered it in print within the month."
+ },
+ {
+  "old": "The occasion fails in four ways. No day is documented. There is no account",
+  "new": "The occasion fails in three ways. There is no account"
+ },
+ {
+  "old": "no text of the time that the researcher opened names a writer.",
+  "new": "no text of the time that was opened names a writer."
+ },
+ {
+  "old": "Matter from after May 1756 is named as later wherever a cell uses it, and no cell is graded on it alone. Matter",
+  "new": "Matter from after May 1756 is named as later wherever a cell uses it. Matter"
+ },
+ {
+  "old": "Outside: Gavin Hamilton and John Balfour, the booksellers",
+  "new": "Outside: G. Hamilton and J. Balfour, the booksellers"
+ },
+ {
+  "old": " Five cases are arguable. Russel, Wedderburn and Smith are inside by attribution only. The booksellers and Hume are outside.",
+  "new": ""
+ },
+ {
+  "old": "It names none of them. [D, ER1, page] What the London reviews were the dossier did not establish, and nothing is said of them here.",
+  "new": "It names none of them. [D, ER1, page] The Scots Magazine, reprinting the preface, added a note of its own: \"A Monthly Review, a work of the same nature with this, is published at London, which began with that for May 1749.\" [D, SM Aug 1755, p. 377, page]"
+ },
+ {
+  "old": " The books came from several towns: the first article's is \"Aberdeen, Printed by Douglass and Murray.\" [D, ER1, page]",
+  "new": ""
+ },
+ {
+  "old": "For Number II the price is in the Scots Magazine's list alone.",
+  "new": "For Number II the price that was found is in the Scots Magazine's list."
+ },
+ {
+  "old": "[D, a list of 1759 in STW, a print of 1802, page; one name machine-read]",
+  "new": "[R, a list of 1759, after the span, in STW, a print of 1802, page; one name machine-read]"
+ },
+ {
+  "old": "The parties in it are described only in the reprint's preface of 1818:",
+  "new": "The parties in it are described in the reprint's preface of 1818:"
+ },
+ {
+  "old": "Alexander Fraser Tytler, Lord Woodhouselee, a younger Edinburgh lawyer, wrote",
+  "new": "Alexander Fraser Tytler, Lord Woodhouselee, wrote"
+ },
+ {
+  "old": "Only John Rae, in a life of Adam Smith of 1895, says who wrote that preface: Sir James Mackintosh. [R, RAE 1895, machine-read] By the researcher's count of the brackets, the reprint gives Robertson eight articles, Jardine eight, Blair four, Russel three, Wedderburn three and the note in Number II, Smith the notice of Johnson and the letter in Number II, and leaves eight with no name. Its preface also gives Wedderburn the preface of 1755. [R, the researcher's count, R18 1818, page]",
+  "new": "John Rae, in a life of Adam Smith of 1895, writes of \"Sir James Mackintosh, who republished these two numbers of the first Edinburgh Review in 1818\", in a sentence that continues. [R, RAE 1895, page] The reprint's brackets give articles to Robertson, Jardine, Blair, Russel, Wedderburn and Smith, and leave some with no name. Its preface also gives Wedderburn the preface of 1755. [R, R18 1818, page]"
+ },
+ {
+  "old": "; the researcher takes them to be copied from the reprint.",
+  "new": "."
+ },
+ {
+  "old": "Who the six were in 1755, by attribution throughout, with ages by the researcher's arithmetic:",
+  "new": "Who the six were, by attribution throughout, with ages in 1755 by the researcher's arithmetic:"
+ },
+ {
+  "old": "[R, DNB 1891, (clause, by fetch)] He was son-in-law of the Provost, George Drummond. [R, CAR, machine-read]",
+  "new": "[R, DNB, (clause, by fetch)]"
+ },
+ {
+  "old": "- Adam Smith: \"Adam Smith, Professor of Ethics at Glasgow.\" [D, the list of 1759, STW, page]",
+  "new": "- Adam Smith: \"Adam Smith, Professor of Ethics at Glasgow.\" on the list of 1759. [R, the list of 1759, after the span, STW, page]"
+ },
+ {
+  "old": "\"James Russell (afterwards Professor of Natural Philosophy).\"; the words in brackets are Stewart's of 1802. [D, STW, page]",
+  "new": "\"James Russell (afterwards Professor of Natural Philosophy).\" [R, the list of 1759, after the span, as printed in STW, page]"
+ },
+ {
+  "old": "The researcher read 18 pages of the two numbers on images of a Cambridge copy and the rest in the reprint of 1818. Five numbers of the Scots Magazine, an Edinburgh monthly, were read only as clauses returned by a fetch tool; Mackenzie, Burton and the DNB were read the same way.",
+  "new": "Eighteen pages of the two numbers were read on images of a Cambridge copy and the rest in the reprint of 1818. Five pages of the Scots Magazine were read on images; the rest of it, and Mackenzie, Burton and the DNB, only as clauses returned by a fetch tool."
+ },
+ {
+  "old": "\n\nAfter typing, the researcher says, three page images were re-opened and rows compared with them word by word; the two it names are one of the reprint's preface and one of Tytler. Eight rows from Numbers I and II were compared with images open earlier in the same session. No difference was found. Nothing else was re-read, and the clauses by fetch could not be.",
+  "new": ""
+ },
+ {
+  "old": "No letter of the time naming the Review was found in what was opened.",
+  "new": "No letter of 1755-56 by one of the six or by Hume that names the Review was found in what was opened."
+ },
+ {
+  "old": "## The occasion: Number I, July to August 1755",
+  "new": "## The occasion: Number I, 26 August 1755"
+ },
+ {
+  "old": "The only names on the page are the two booksellers'. It has no day or month, no printer and no writer.",
+  "new": "It has no day or month, no printer and no writer. Its list of articles names authors of the books noticed, among them \"Mr. WIL. ROBERTSON's Sermon\" and \"DAVID HUME Esq;\"."
+ },
+ {
+  "old": "Its day is not known. The Scots Magazine for August 1755 lists it among new books at Edinburgh. [D, SM Aug 1755, (clause, by fetch)] Tytler in 1807 and Rae in 1895 say July. [R] A web search summary gives 26 August 1755; the researcher could not trace that to a text of the time.",
+  "new": "The Scots Magazine for August 1755 gives the day, 26 August, and lists the number among new books at Edinburgh: \"To be published every six months. No. 1. From January 1. to July 1. 1755. 1 s. Hamilton & Balfour.\" [D, SM Aug 1755, pp. 375 and 416, page] Tytler in 1807 and Rae in 1895 say July. [R]"
+ },
+ {
+  "old": " Robertson is thus the author of a book noticed and, by attribution of 1807, one of the company; the ruling does not place that case.",
+  "new": ""
+ },
+ {
+  "old": "Two notices bear on what followed. One is of a pamphlet against Hume and an author it calls \"Sopho\", whom the reprint and Rae say was Henry Home, Lord Kames, a judge. The Review",
+  "new": "One notice is of a pamphlet against Hume and an author it calls \"Sopho\". The Review"
+ },
+ {
+  "old": "The other is of \"The History of the Rebellion",
+  "new": "Another is of \"The History of the Rebellion"
+ },
+ {
+  "old": "[D, ER1 as reprinted 1818; R, R18 and RAE, for who \"Sopho\" was]",
+  "new": "[D, ER1 as reprinted 1818]"
+ },
+ {
+  "old": "That notice was answered within the month, and the answer is the one text by another hand that the occasion has. The Scots Magazine for August 1755 prints it under a heading which the machine read as \"Extraa of a letter to the author of the E- dinburgh Review, occafoned by bis re- marks on the biftory of the rebellion.\" From the letter: \"Well, Sir, and how do you support this heavy charge?\" And: \"We hope, Sir, you conceive it possible to do injustice even to rebels.\" It cites \"the preface to the Edinburgh Review.\" It speaks to one \"author\" and, in the part the tool returned, names no one; the end of the letter was not seen. [D, SM Aug 1755, (clauses, by fetch)]",
+  "new": "That notice was answered twice. In its number for August the Scots Magazine reprinted the notice with notes of its own, saying: \"To refute the censure, therefore, if it be intended against us, we shall subjoin some notes\", in a sentence that continues. [D, SM Aug 1755, p. 377, page] In its number for September it printed an \"Extract of a letter to the author of the Edinburgh Review, occasioned by his remarks on the history of the rebellion.\" From the letter: \"Well, Sir, and how do you support this heavy charge?\" And: \"We hope, Sir, you conceive it possible to do injustice even to rebels.\" It speaks to one \"author\" and names no one of the Review. It is signed \"FRANCIS DOUGLASS. WILLIAM MURRAY.\"; the book censured was printed at Aberdeen \"by and for F. Douglas and W. Murray\". [D, SM Sept 1755, pp. 432-433, and SM Aug 1755, p. 377, page]"
+ },
+ {
+  "old": "\"They kept the secret of their Review from Mr. Hume, the most intimate friend of some of them.\" [R, R18 1818, page]",
+  "new": "\"They kept the secret of their Review from Mr. Hume, the most intimate friend of some of them. They forbore to notice his History of the Stuarts, of which the first volume appeared at Edinburgh two months before the publication of the Review; though it is little to say that it was the most remarkable work which ever issued from the Scottish press.\" [R, R18 1818, page]"
+ },
+ {
+  "old": "In September 1755 the Scots Magazine reprinted matter from the Review: its article on a book by Hutcheson, and a contents line names another on a collection of poems. The tool reported no words of the magazine's own with them. [D, SM Sept 1755, (clause, by fetch)]",
+  "new": "In September 1755 the Scots Magazine reprinted more from the Review: its article on a book by Hutcheson, and a contents line names another on a collection of poems. [D, SM Sept 1755, (clause, by fetch)]"
+ },
+ {
+  "old": "Its last leaf carries the booksellers' advertisement of another work, which names",
+  "new": "Its last leaf carries proposals for another work, \"Printed for John Knapton in Ludgate-Street\", which name"
+ },
+ {
+  "old": "It censures two more sermons, by ministers of the Church. [D, ER2 as reprinted 1818] It also looks ahead.",
+  "new": "It censures more sermons, among them two by \"Thomas Boston Minister at Oxnam\". [D, ER2, machine-read] It also looks ahead."
+ },
+ {
+  "old": "lists a pamphlet, \"A View of the Edinburgh Review\", with the words \"fpirit and tendency of that paper.\", and after it",
+  "new": "lists a pamphlet, \"A View of the Edinburgh Review\", and after it"
+ },
+ {
+  "old": "The Review's own pages show one outside party, the booksellers. Number I",
+  "new": "By the ruling the booksellers are outside. Number I"
+ },
+ {
+  "old": "At the end of Number II the booksellers advertise proposals for another work: \"Subscriptions taken in by G. Hamilton and J. Balfour.\" [D, ER2, page]",
+  "new": "At the end of Number II are the proposals for another publisher's work: \"Subscriptions taken in by G. Hamilton and J. Balfour.\" [D, ER2, page]"
+ },
+ {
+  "old": "Who bore the cost of paper and print is not stated. \"Printed for\" is the usual form for the party at whose charge a book is printed; that it was so here is the researcher's inference. No printer is named. Two books the Review notices are \"Printed by Hamilton, Balfour and Neill\", and that the same press printed the Review is an inference no page states. [R] The researcher searched the reprint's preface, Tytler, Rae and the passages of Carlyle for what any writer was paid and found nothing. No money, room or goods from any other outside party was found.",
+  "new": "Who bore the cost of paper and print is not stated, and no printer is named. What any writer was paid was not found. No money, room or goods from any other outside party was found."
+ },
+ {
+  "old": "One figure was found. The DNB of 1896 says Robertson's income at Gladsmuir was \"considerably under 100_l_. a year.\" [R, DNB, (clause, by fetch)]",
+  "new": "[R]"
+ },
+ {
+  "old": "\n\nWhat the Scots Magazine took in September it took without any objection that the researcher saw in Number II, which was read for this in the reprint; the makers of the Review shaped that record. [R]",
+  "new": ""
+ },
+ {
+  "old": "The researcher searched Number II and the Scots Magazine for March, half of April, and May 1756; the numbers from June 1756 were not searched.",
+  "new": "Number II and the Scots Magazine for March, half of April, and May 1756 were searched; the numbers from June 1756 were not."
+ },
+ {
+  "old": "In 1757, by the DNB, Wedderburn left the Scottish bar; that he went to London is the fetch tool's report of it. [R, DNB 1899, by fetch] On 1 February 1759 Robertson's \"History of Scotland\" appeared. [R, DNB, (clause, by fetch)] On 17 October 1759 all six are on the Select Society's list. [D, STW, page] In August 1760 Blair was made professor of rhetoric by the town council. In 1762, by the dossier's heading, Robertson became principal of Edinburgh University; the clause returned gives no year. On 30 May 1766 Jardine \"died suddenly while attending a meeting of the general assembly.\" [R, DNB, (clauses, by fetch)]\n\n",
+  "new": ""
+ },
+ {
+  "old": "does not mention it: that rests on a search of the machine-read text for the word \"Review\", not checked against the pages. [R]",
+  "new": "does not mention it, by a search of its machine-read text. [R]"
+ },
+ {
+  "old": "Why it stopped is told five ways, all later, and this chapter adopts none.",
+  "new": "Why it stopped is told by later writers, and this chapter adopts none."
+ },
+ {
+  "old": "The reprint's preface, 1818, whose stated means of knowing are \"well-informed persons\" and marked copies, points at one man:",
+  "new": "The reprint's preface, 1818, states no means of knowing this; it points at one man:"
+ },
+ {
+  "old": "Rae, 1895, says Jardine's notice of Erskine \"provoked a sharp pamphlet from Erskine's son\"; he gives no title or date for it. [R, RAE, machine-read; part of a sentence]",
+  "new": "Rae, 1895, calls Tytler's \"undoubtedly the reason\", and adds that Jardine's notice of Erskine \"provoked a sharp pamphlet from Erskine's son, in which the reviewers were accused of teaching unsound theological views\" and, the sentence ends, \"of having David Hume, an atheist, among their number.\" He gives no title or date for it. [R, RAE, page; the sentence is cut in the middle]"
+ },
+ {
+  "old": "- The day each number came out.\n",
+  "new": "- The day Number II came out.\n"
+ },
+ {
+  "old": "- Who wrote any article, by a text of the time. Whether Stewart's account of Smith (1793, not opened) already assigned two pieces to him.\n",
+  "new": ""
+ },
+ {
+  "old": "- What the pamphlet of 1756 said and who wrote it; whether it is the pamphlet Rae gives to Erskine's son.\n",
+  "new": ""
+ },
+ {
+  "old": "\n- What led the market in accounts of books.",
+  "new": ""
+ },
+ {
+  "old": "| The appearance of Number I, July to August 1755, and the scene to May 1756 |",
+  "new": "| The appearance of Number I, 26 August 1755, and the scene to May 1756 |"
+ },
+ {
+  "old": "| **Incumbent** | *Scene:* present. What the Review's own pages find wanting: a kind of preaching (the notice of Erskine's sermons, 1755) and a compiled book called a history, \"extracted from the Scots Magazine\" (1755). The preface sets the work beside the reviews of Europe and against none. What led the market was not established. One hand, the Review's own. What tellers of 1807 and after say of its opponents is theirs. | D, ER1, page, for Erskine and the preface. D, ER1 as reprinted 1818, for the history |",
+  "new": "| **Incumbent** | *Scene:* weak. The preface sets the work beside the reviews of Europe and against none. What the Review's own pages find wanting is a kind of preaching (the notice of Erskine's sermons, 1755) and a compiled book called a history (1755): things it censured, not an established way of giving accounts of books. A London \"Monthly Review\" is named by the Scots Magazine, not by the Review. One hand, the Review's own, for what it found wanting. | D, ER1, page, for Erskine and the preface. D, ER1 as reprinted 1818, for the history. D, SM Aug 1755, page |"
+ },
+ {
+  "old": "| **Shelter** | *Scene:* weak. Number I prints no writer's name, and the answer in the Scots Magazine speaks to one \"author\" and names none in the part returned. That this was a secret kept is told only in 1818 and 1822. Whether it held in 1755-56 is not settled. | D, ER1, page. D, SM Aug 1755, (clause, by fetch). R, R18 1818 and MK 1822, for the secret |",
+  "new": "| **Shelter** | *Scene:* weak. Number I prints no writer's name, and the two answers in the Scots Magazine of August and September 1755 speak to \"the author\" and name no one. That this was a secret kept is told only in 1818 and 1822. No text shows a penalty avoided. | D, ER1, page. D, SM Aug and Sept 1755, page. R, R18 1818 and MK 1822, for the secret |"
+ },
+ {
+  "old": "| **Slack** | *Person:* weak. By attribution of 1807 and 1818 only: three ministers, an advocate and a professor, each with a calling apart from the Review; Robertson's living \"considerably under 100_l_. a year.\" by the DNB of 1896. What any writer was paid for the Review was not found. | R; DNB, (clause, by fetch). D, ER1, page, only for Robertson's post |",
+  "new": "| **Slack** | *Scene:* weak. By attribution of 1807 and 1818 only: three ministers, an advocate and a professor, each with a calling apart from the Review. | R. D, ER1, page, only for Robertson's post |"
+ },
+ {
+  "old": "| **Rules** | *Scene:* present, effect not shown. The Church's courts: the Review's own page reports a pamphleteer \"excommunicated by the Presbytery of Edinburgh\" for a pamphlet; in May 1756 an overture against \"the authors of infidel books\" was put in the Assembly's committee and not transmitted. No text of the time shows a court acting on the Review. That its writers \"were aware of the danger\" is the reprint's, 1818. Three ministers of that Church are inside by attribution of 1807 and 1818. | D, ER1, page. D, SM May 1756, (clauses, by fetch). R, R18 1818 |",
+  "new": "| **Rules** | *Scene:* present, effect not shown. The Church's courts: the Review's own page reports a pamphleteer \"excommunicated by the Presbytery of Edinburgh\" for a pamphlet, before the span; in May 1756 an overture against \"the authors of infidel books\" was put in the Assembly's committee and not transmitted. No text of the time shows a court acting on the Review. That its writers \"were aware of the danger\" is the reprint's, 1818. Three ministers of that Church are inside by attribution of 1807 and 1818. | D, ER1, page. D, SM May 1756, (clauses, by fetch). R, R18 1818 |"
+ },
+ {
+  "old": "| **Tools** | *Industry:* weak. The preface counts the Scottish press as an obstacle \"entirely removed\". Who printed the Review and in how many copies was not found. | D, ER1, page |",
+  "new": "| **Tools** | *Industry:* weak. The preface counts the Scottish press as an obstacle \"entirely removed\" of late, before the span. Who printed the Review and in how many copies was not found. | D, ER1, page |"
+ },
+ {
+  "old": "| **Density** | *Scene:* weak. Span, by attribution of 1807 and 1818: Edinburgh, Gladsmuir, Glasgow. No meeting of the Review's writers is recorded by place or day; the one dinner is undated, of 1822, on hearsay. Before the span and in later memory: a tavern company of 1751 with three of the six (Carlyle). Later: the Select Society's weekly meetings (Tytler, 1807) and its list of 1759 with all six, a list of members and not of who came. | R, CAR and TYT, machine-read. R, MK, (clauses, by fetch). D, STW, page, for the list of 1759 |",
+  "new": "| **Density** | *Scene:* weak, on later memory alone. Span, by attribution of 1807 and 1818: Edinburgh, Gladsmuir, Glasgow. No meeting of the Review's writers is recorded by place or day; the one dinner is undated, of 1822, on hearsay. Before the span and in later memory: a tavern company of 1751 with three of the six (Carlyle). Later: the Select Society's weekly meetings (Tytler, 1807) and its list of 1759 with all six, a list of members and not of who came. | R, CAR and TYT, machine-read. R, MK, (clauses, by fetch). R, the list of 1759 in STW, page |"
+ },
+ {
+  "old": "| **Filter** | *Group:* weak. The preface states how the authors will judge. Number II says letters were received and room found for one. Who chose the books and wrote the judgments no text of the time says; the reprint of 1818 says only that a task \"was allotted\". | D, ER1 and ER2, page. R, R18 1818 |",
+  "new": "| **Filter** | *Group:* weak. Number II says letters were received and room found for one. Number I praises a sermon by a man later named among its writers. Who chose the books and wrote the judgments no text of the time says; the reprint of 1818 says only that a task \"was allotted\". | D, ER1 as reprinted 1818 and ER2, page. R, R18 1818 |"
+ },
+ {
+  "old": "| **Connectors** | *Scene:* weak. With no insider named at the time, only the booksellers can be named: G. Hamilton and J. Balfour, outside by the ruling, whose names stand on the title page and to whom contributions were to be sent. Boundary: the scene to its readers and correspondents. No text shows a carrying done. Who brought each man in was not found. | D, ER1, page |",
+  "new": "| **Connectors** | *Scene:* absent. No insider is named at the time, and no text shows a person or the work carried across a boundary. The preface asks that contributions go \"to the publisher\". | D, ER1, page |"
+ },
+ {
+  "old": "| **Stakes** | *Scene:* weak. The preface names an aim, honour to the country, and no gain or loss of the authors' own. What they stood to lose is said only by later tellers. | D, ER1, page. R, R18 1818 |",
+  "new": "| **Stakes** | *Scene:* weak. The preface names an aim, honour to the country, and no gain or loss of the authors' own. What they stood to lose is said only by tellers of 1807 and 1818. | D, ER1, page. R, TYT 1807 and R18 1818 |"
+ },
+ {
+  "old": "| **Record** | *Scene:* present. Two unsigned numbers, public, at a shilling each, sold by two booksellers. The Scots Magazine listed Number I, printed an answer and reprinted from it within two months, and listed Number II. No minutes, accounts or letters of the makers were found. | D, ER1 and ER2, page. D, SM, (clauses, by fetch), which do not count toward strong |",
+  "new": "| **Record** | *Scene:* present. Two unsigned numbers, public, at a shilling each. The Scots Magazine gave the day of Number I, reprinted its preface and one notice with notes in its own defence, printed a signed answer the next month, reprinted more, and listed Number II and a pamphlet against the Review. Two hands of the time, the second answering the first. No minutes, accounts or letters of the makers were found. | D, ER1 and ER2, page. D, SM Aug and Sept 1755, page. D, SM 1756, (clauses, by fetch) |"
+ },
+ {
+  "old": "| **Place** | *Scene:* weak. Published at Edinburgh; contributions were to go to the publisher there. Where the parts were written is by attribution of 1807 and 1818 only: Edinburgh, Gladsmuir, Glasgow. By what carrier, not found. | D, ER1, page. R for the three places |",
+  "new": "| **Place** | *Scene:* weak. Published at Edinburgh. Where the parts were written is by attribution of 1807 and 1818 only: Edinburgh, Gladsmuir, Glasgow. | D, ER1, page. R for the three places |"
+ },
+ {
+  "old": "| **Outside resources** | *Scene:* weak. The booksellers' firm, outside by the ruling: its name on the title page, an address for contributions, the last leaf of Number II used for its own advertisement. Who paid for paper and print: not found. Nothing from any other outside party was found. | D, ER1 and ER2, page |",
+  "new": "| **Outside resources** | *Scene:* absent. The number was \"Printed for\" two booksellers, outside by the ruling. Who paid for paper and print was not found, and no money, room or goods from any outside party is shown. | D, ER1, page |"
+ },
+ {
+  "old": "| **Terms** | *Scene:* absent. Nothing in the makers' words on who might copy, sell or profit was found. The Scots Magazine reprinted from Number I; the researcher saw no remark on it in Number II, read in the reprint. | D, SM Sept 1755, (clause, by fetch). R for the absence |",
+  "new": "| **Terms** | *Scene:* absent. Nothing in the makers' words on who might copy, sell or profit was found. The Scots Magazine reprinted from Number I in August and September 1755. | D, SM Aug 1755, page; SM Sept 1755, (clause, by fetch) |"
+ },
+ {
+  "old": "One thing fits no row as the rows are defined. The Review bound itself by its own plan to notice every book published in Scotland in the half-year, and its own pages show that plan at work twice: as the excuse for noticing a libel in Number I, and as the thing the letter in Number II says the Review cannot be supported on. [D, ER1, ER2, page] A rule a scene makes for itself is outside the Rules row.",
+  "new": "Nothing was found. The Review's plan to notice every book published in Scotland is a rule the makers set themselves; by the README's entry of 2026-12-17 on the Review of 1802 that is noted and is not a misfit."
+ },
+ {
+  "old": "in each half-year, notice the best from elsewhere, judge freely",
+  "new": "in each half-year, take some notice of books from elsewhere, judge freely"
+ },
+ {
+  "old": "They censured sermons by a seceder and by ministers of the Church, praised",
+  "new": "They censured sermons by a seceder and by other ministers, praised"
+ },
+ {
+  "old": "To the second. By May 1756 other hands had printed, as far as was read: two listings among new books, an answer to one notice, reprinted articles, and the listing of a pamphlet against it with a penny abridgment. All are in the Scots Magazine and all were read as clauses. None names a writer in what was returned. [D, SM, (clauses, by fetch)]",
+  "new": "To the second. By May 1756 other hands had printed, as far as was read: the day of Number I with its preface, a notice reprinted with the magazine's defence, a signed answer from the publishers of the book censured, two listings among new books, more articles reprinted, and the listing of a pamphlet against it with a penny abridgment. All are in the Scots Magazine. None names a writer of the Review in what was read. [D, SM Aug and Sept 1755, page; SM 1756, (clauses, by fetch)]"
+ },
+ {
+  "old": "To the third. None of it rests on a text of the time. That Smith,",
+  "new": "To the third. In what was opened, none of it rests on a text of the time; the pamphlet of 1756 and the newspapers were not opened. That Smith,"
+ },
+ {
+  "old": "Twelve rows of the sheet are weak or absent and none is strong: the rows that ask who the people were, how they met and what they risked can be filled only by attribution. The three rows graded present, Incumbent, Rules and Record, rest on the printed numbers and on clauses of the Scots Magazine.",
+  "new": "Thirteen rows of the sheet are weak or absent and none is strong: the rows that ask who the people were, how they met and what they risked can be filled only by attribution. The two rows graded present, Rules and Record, rest on the printed numbers and on the Scots Magazine."
+ }
+]

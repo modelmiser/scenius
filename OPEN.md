@@ -1,0 +1,44 @@
+# Open questions
+
+Known and not settled when this copy was made. None is hidden in the
+chapters; this page gathers them.
+
+## About the driver sheet
+
+- **Density was graded by two readings of one rule.** Some chapters count a
+  fixed weekly meeting as "a standing occasion" and grade present; others
+  call it "arranged" and grade weak. About eight grades turn on it.
+- **Tools shuts out print.** The row's words "new or newly affordable" keep
+  out the printing press, so every literary scene is graded absent.
+- **Strong was not re-tested everywhere.** The ruling on what "independent"
+  means (2026-12-21) was applied to the later chapters only.
+- **Five early chapters carry comparison grades.** Fifty-three of their
+  cells had no grade word; the grades in `compare/early-grades.json` were
+  given afterward from the cells as they stand.
+- **Rooms and presses.** The research never asked on what terms a room was
+  held or who paid the printer; in 11 and 12 chapters it is not known.
+
+## About particular chapters
+
+- **Unchecked passages.** Every `CHECKED.md` ends with the passages that
+  were not checked. They should be read against their sources before being
+  relied on.
+- **Occasions that show something other than a group at work.** Cold
+  readers found this of several chapters (a programme, an exhibition, one
+  man's hired staff, the record of a name). `METHOD.md` records each and
+  the ruling that the chapters stand as what their record can show.
+- **Seattle 1991.** The stage talk and lyrics rest on a fan's transcription
+  of the night and have not been checked against the released film. The
+  unemployment figures need re-keying from their source.
+- **Minton's 1941.** Kelley's biography of Monk was not read directly;
+  Ellison's two essays were seen only in fragments.
+- **Brussels 1927.** Kramers's Dutch letter was not seen; several later
+  sources were not re-opened in the last check.
+- **Homebrew 1975.** Whether the lender of the $5,000 was inside the scene
+  is not settled.
+- **Edinburgh 1755.** "No text of the time names a writer" holds only for
+  the texts that were opened. A pamphlet of 1756 against the Review was not
+  opened.
+- **The Holy Club.** Outside resources is graded strong on two members'
+  hands about a very small sum; whether meeting the test obliges the word
+  is not ruled.

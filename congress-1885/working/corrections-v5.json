@@ -1,0 +1,14 @@
+[
+ {
+  "old": "# The Indian National Congress, Bombay: the first day's sitting, 28 December 1885",
+  "new": "# The Indian National Congress, Bombay: the first sitting, 28 to 30 December 1885"
+ },
+ {
+  "old": "The occasion is the first day's sitting: Monday 28 December 1885, at noon, in\nthe hall",
+  "new": "The occasion is the three days' sitting, opened on Monday 28 December 1885, at\nnoon, in the hall"
+ },
+ {
+  "old": "*Version 4 (2026-12-21): Record goes from present to strong, by the ruling on \"independent\" in the project\nREADME; nothing else differs from version 3.*",
+  "new": "*Version 5 (2026-12-21): the occasion is named as the three days the chapter\ntells, by the ruling on occasions in the project README. Version 4 changed one\ngrade, Record from present to strong, by the ruling on \"independent\".*"
+ }
+]

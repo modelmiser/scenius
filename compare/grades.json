@@ -1,0 +1,2071 @@
+{
+ "order": [
+  "royalsociety-1660",
+  "holyclub-1730",
+  "arts-1754",
+  "lunar-1781",
+  "anti-jacobin-1797",
+  "edinburgh-1802",
+  "liberal-1822",
+  "transcendental-1836",
+  "brookfarm-1841",
+  "prb-1849",
+  "alpineclub-1857",
+  "impressionists-1874",
+  "menlopark-1879",
+  "congress-1885",
+  "hullhouse-1889",
+  "secession-1898",
+  "vorticists-1914",
+  "provincetown-1916",
+  "harlem-1924",
+  "quantum-1927",
+  "chateau-1929",
+  "minton-1941",
+  "townhall-1945",
+  "dartmouth-1956",
+  "spacewar-1962",
+  "engelbart-1968",
+  "homebrew-1975",
+  "bronx-1978",
+  "entry-1981",
+  "seattle-1991"
+ ],
+ "controls": {
+  "edinburgh-1755": "edinburgh-1802"
+ },
+ "rows": [
+  "Incumbent",
+  "Shelter",
+  "Slack",
+  "Rules",
+  "Tools",
+  "Density",
+  "Filter",
+  "Connectors",
+  "Stakes",
+  "Record",
+  "Place",
+  "Outside resources",
+  "Terms",
+  "Promotion",
+  "Own account"
+ ],
+ "data": {
+  "alpineclub-1857": {
+   "file": "chapter-v3.md",
+   "cells": {
+    "Incumbent": [
+     "weak",
+     "Scene"
+    ],
+    "Shelter": [
+     "weak",
+     "Group"
+    ],
+    "Slack": [
+     "present",
+     "Scene"
+    ],
+    "Rules": [
+     "present",
+     "Scene"
+    ],
+    "Tools": [
+     "weak",
+     "Scene"
+    ],
+    "Density": [
+     "present",
+     "Scene"
+    ],
+    "Filter": [
+     "present",
+     "Group"
+    ],
+    "Connectors": [
+     "present",
+     "Scene"
+    ],
+    "Stakes": [
+     "weak",
+     "Scene"
+    ],
+    "Record": [
+     "present",
+     "Group"
+    ],
+    "Place": [
+     "present",
+     "Scene"
+    ],
+    "Outside resources": [
+     "weak",
+     "Scene"
+    ],
+    "Terms": [
+     "weak",
+     "Group"
+    ],
+    "Promotion": [
+     "absent",
+     "Scene"
+    ],
+    "Own account": [
+     "present",
+     "Group"
+    ]
+   }
+  },
+  "anti-jacobin-1797": {
+   "file": "chapter-v3.md",
+   "cells": {
+    "Incumbent": [
+     "present",
+     "Industry"
+    ],
+    "Shelter": [
+     "present",
+     "Scene"
+    ],
+    "Slack": [
+     "weak",
+     "Group"
+    ],
+    "Rules": [
+     "present",
+     "Industry"
+    ],
+    "Tools": [
+     "absent",
+     "Scene"
+    ],
+    "Density": [
+     "present",
+     "Group"
+    ],
+    "Filter": [
+     "present",
+     "Scene"
+    ],
+    "Connectors": [
+     "present",
+     "Scene"
+    ],
+    "Stakes": [
+     "weak",
+     "Scene"
+    ],
+    "Record": [
+     "present",
+     "Scene"
+    ],
+    "Place": [
+     "weak",
+     "Scene"
+    ],
+    "Outside resources": [
+     "weak",
+     "Scene"
+    ],
+    "Terms": [
+     "weak",
+     "Scene"
+    ],
+    "Promotion": [
+     "weak",
+     "Group"
+    ],
+    "Own account": [
+     "weak",
+     "Scene"
+    ]
+   }
+  },
+  "arts-1754": {
+   "file": "chapter-v3.md",
+   "cells": {
+    "Incumbent": [
+     "present",
+     "Industry"
+    ],
+    "Shelter": [
+     "weak",
+     "Group"
+    ],
+    "Slack": [
+     "present",
+     "Person"
+    ],
+    "Rules": [
+     "absent",
+     "Industry"
+    ],
+    "Tools": [
+     "weak",
+     "Group"
+    ],
+    "Density": [
+     "weak",
+     "Scene"
+    ],
+    "Filter": [
+     "present",
+     "Group"
+    ],
+    "Connectors": [
+     "present",
+     "Scene"
+    ],
+    "Stakes": [
+     "weak",
+     "Person"
+    ],
+    "Record": [
+     "present",
+     "Group"
+    ],
+    "Place": [
+     "present",
+     "Scene"
+    ],
+    "Outside resources": [
+     "weak",
+     "Group"
+    ],
+    "Terms": [
+     "weak",
+     "Group"
+    ],
+    "Promotion": [
+     "weak",
+     "Group"
+    ],
+    "Own account": [
+     "weak",
+     "Group"
+    ]
+   }
+  },
+  "bronx-1978": {
+   "file": "chapter-v6.md",
+   "cells": {
+    "Incumbent": [
+     "present",
+     "Scene"
+    ],
+    "Shelter": [
+     "weak",
+     "Scene"
+    ],
+    "Slack": [
+     "weak",
+     "Person"
+    ],
+    "Rules": [
+     "weak",
+     "Scene"
+    ],
+    "Tools": [
+     "weak",
+     "Scene"
+    ],
+    "Density": [
+     "weak",
+     "Scene"
+    ],
+    "Filter": [
+     "present",
+     "Room"
+    ],
+    "Connectors": [
+     "present",
+     "Scene"
+    ],
+    "Stakes": [
+     "present",
+     "Person"
+    ],
+    "Record": [
+     "weak",
+     "Room"
+    ],
+    "Place": [
+     "present",
+     "Scene"
+    ],
+    "Outside resources": [
+     "weak",
+     "Scene"
+    ],
+    "Terms": [
+     "weak",
+     "Scene"
+    ],
+    "Promotion": [
+     "weak",
+     "Group"
+    ],
+    "Own account": [
+     "weak",
+     "Scene"
+    ]
+   }
+  },
+  "brookfarm-1841": {
+   "file": "chapter-v3.md",
+   "cells": {
+    "Incumbent": [
+     "present",
+     "Scene"
+    ],
+    "Shelter": [
+     "weak",
+     "Group"
+    ],
+    "Slack": [
+     "weak",
+     "Group"
+    ],
+    "Rules": [
+     "present",
+     "Group"
+    ],
+    "Tools": [
+     "absent",
+     "Room"
+    ],
+    "Density": [
+     "present",
+     "Room"
+    ],
+    "Filter": [
+     "weak",
+     "Group"
+    ],
+    "Connectors": [
+     "present",
+     "Scene"
+    ],
+    "Stakes": [
+     "present",
+     "Group"
+    ],
+    "Record": [
+     "present",
+     "Room"
+    ],
+    "Place": [
+     "present",
+     "Scene"
+    ],
+    "Outside resources": [
+     "present",
+     "Group"
+    ],
+    "Terms": [
+     "present",
+     "Group"
+    ],
+    "Promotion": [
+     "absent",
+     "Group"
+    ],
+    "Own account": [
+     "present",
+     "Group"
+    ]
+   }
+  },
+  "chateau-1929": {
+   "file": "chapter-v5.md",
+   "cells": {
+    "Incumbent": [
+     "present",
+     "Scene"
+    ],
+    "Shelter": [
+     "weak",
+     "Room"
+    ],
+    "Slack": [
+     "present",
+     "Scene"
+    ],
+    "Rules": [
+     "present",
+     "Scene"
+    ],
+    "Tools": [
+     "absent",
+     "Scene"
+    ],
+    "Density": [
+     "present",
+     "Scene"
+    ],
+    "Filter": [
+     "present",
+     "Group"
+    ],
+    "Connectors": [
+     "present",
+     "Scene"
+    ],
+    "Stakes": [
+     "present",
+     "Scene"
+    ],
+    "Record": [
+     "present",
+     "Room"
+    ],
+    "Place": [
+     "present",
+     "Scene"
+    ],
+    "Outside resources": [
+     "present",
+     "Scene"
+    ],
+    "Terms": [
+     "present",
+     "Group"
+    ],
+    "Promotion": [
+     "present",
+     null
+    ],
+    "Own account": [
+     "weak",
+     "Scene"
+    ]
+   }
+  },
+  "congress-1885": {
+   "file": "chapter-v5.md",
+   "cells": {
+    "Incumbent": [
+     "present",
+     "Scene"
+    ],
+    "Shelter": [
+     "weak",
+     "Room"
+    ],
+    "Slack": [
+     "present",
+     "Person"
+    ],
+    "Rules": [
+     "weak",
+     "Scene"
+    ],
+    "Tools": [
+     "absent",
+     "Scene"
+    ],
+    "Density": [
+     "weak",
+     "Scene"
+    ],
+    "Filter": [
+     "present",
+     "Group"
+    ],
+    "Connectors": [
+     "weak",
+     "Scene"
+    ],
+    "Stakes": [
+     "present",
+     "Scene"
+    ],
+    "Record": [
+     "strong",
+     "Room"
+    ],
+    "Place": [
+     "present",
+     "Scene"
+    ],
+    "Outside resources": [
+     "present",
+     "Room"
+    ],
+    "Terms": [
+     "weak",
+     "Scene"
+    ],
+    "Promotion": [
+     "weak",
+     "Scene"
+    ],
+    "Own account": [
+     "present",
+     "Scene"
+    ]
+   }
+  },
+  "dartmouth-1956": {
+   "file": "chapter-v4.md",
+   "cells": {
+    "Incumbent": [
+     "present",
+     "Scene"
+    ],
+    "Shelter": [
+     "weak",
+     "Group"
+    ],
+    "Slack": [
+     "present",
+     "Person"
+    ],
+    "Rules": [
+     "present",
+     "Group"
+    ],
+    "Tools": [
+     "present",
+     "Industry"
+    ],
+    "Density": [
+     "weak",
+     "Group"
+    ],
+    "Filter": [
+     "present",
+     "Group"
+    ],
+    "Connectors": [
+     "present",
+     "Scene"
+    ],
+    "Stakes": [
+     "weak",
+     "Person"
+    ],
+    "Record": [
+     "present",
+     "Room"
+    ],
+    "Place": [
+     "present",
+     "Scene"
+    ],
+    "Outside resources": [
+     "present",
+     "Scene"
+    ],
+    "Terms": [
+     "weak",
+     "Group"
+    ],
+    "Promotion": [
+     "absent",
+     "Group"
+    ],
+    "Own account": [
+     "weak",
+     "Scene"
+    ]
+   }
+  },
+  "edinburgh-1755": {
+   "file": "chapter-v3.md",
+   "cells": {
+    "Incumbent": [
+     "weak",
+     "Scene"
+    ],
+    "Shelter": [
+     "weak",
+     "Scene"
+    ],
+    "Slack": [
+     "weak",
+     "Scene"
+    ],
+    "Rules": [
+     "present",
+     "Scene"
+    ],
+    "Tools": [
+     "weak",
+     "Industry"
+    ],
+    "Density": [
+     "weak",
+     "Scene"
+    ],
+    "Filter": [
+     "weak",
+     "Group"
+    ],
+    "Connectors": [
+     "absent",
+     "Scene"
+    ],
+    "Stakes": [
+     "weak",
+     "Scene"
+    ],
+    "Record": [
+     "present",
+     "Scene"
+    ],
+    "Place": [
+     "weak",
+     "Scene"
+    ],
+    "Outside resources": [
+     "absent",
+     "Scene"
+    ],
+    "Terms": [
+     "absent",
+     "Scene"
+    ],
+    "Promotion": [
+     "absent",
+     "Scene"
+    ],
+    "Own account": [
+     "weak",
+     "Scene"
+    ]
+   }
+  },
+  "edinburgh-1802": {
+   "file": "chapter-v6.md",
+   "cells": {
+    "Incumbent": [
+     "present",
+     "Industry"
+    ],
+    "Shelter": [
+     "present",
+     "Scene"
+    ],
+    "Slack": [
+     "weak",
+     "Group"
+    ],
+    "Rules": [
+     "present",
+     "Group"
+    ],
+    "Tools": [
+     "absent",
+     "Scene"
+    ],
+    "Density": [
+     "weak",
+     "Scene"
+    ],
+    "Filter": [
+     "present",
+     "Group"
+    ],
+    "Connectors": [
+     "present",
+     "Scene"
+    ],
+    "Stakes": [
+     "strong",
+     "Group"
+    ],
+    "Record": [
+     "strong",
+     "Scene"
+    ],
+    "Place": [
+     "present",
+     "Scene"
+    ],
+    "Outside resources": [
+     "present",
+     "Scene"
+    ],
+    "Terms": [
+     "strong",
+     "Scene"
+    ],
+    "Promotion": [
+     "absent",
+     "Scene"
+    ],
+    "Own account": [
+     "weak",
+     "Scene"
+    ]
+   }
+  },
+  "engelbart-1968": {
+   "file": "chapter-v5.md",
+   "cells": {
+    "Incumbent": [
+     "weak",
+     "Industry"
+    ],
+    "Shelter": [
+     "weak",
+     "Group"
+    ],
+    "Slack": [
+     "absent",
+     "Group"
+    ],
+    "Rules": [
+     "weak",
+     "Group"
+    ],
+    "Tools": [
+     "present",
+     "Group"
+    ],
+    "Density": [
+     "present",
+     "Group"
+    ],
+    "Filter": [
+     "present",
+     "Group"
+    ],
+    "Connectors": [
+     "present",
+     "Group"
+    ],
+    "Stakes": [
+     "present",
+     "Person"
+    ],
+    "Record": [
+     "present",
+     "Room"
+    ],
+    "Place": [
+     "present",
+     "Group"
+    ],
+    "Outside resources": [
+     "present",
+     "Group"
+    ],
+    "Terms": [
+     "present",
+     "Group"
+    ],
+    "Promotion": [
+     "weak",
+     "Group"
+    ],
+    "Own account": [
+     "weak",
+     "Scene"
+    ]
+   }
+  },
+  "entry-1981": {
+   "file": "chapter-v5.md",
+   "cells": {
+    "Incumbent": [
+     "present",
+     "Group (H\u00fcsker D\u00fc)"
+    ],
+    "Shelter": [
+     "absent",
+     "Room"
+    ],
+    "Slack": [
+     "present",
+     "Group"
+    ],
+    "Rules": [
+     "present",
+     "Scene"
+    ],
+    "Tools": [
+     "present",
+     null
+    ],
+    "Density": [
+     "present",
+     "Scene"
+    ],
+    "Filter": [
+     "present",
+     null
+    ],
+    "Connectors": [
+     "present",
+     null
+    ],
+    "Stakes": [
+     "present",
+     "Group (H\u00fcsker D\u00fc)"
+    ],
+    "Record": [
+     "present",
+     null
+    ],
+    "Place": [
+     "present",
+     null
+    ],
+    "Outside resources": [
+     "present",
+     "Group (H\u00fcsker D\u00fc)"
+    ],
+    "Terms": [
+     "present",
+     null
+    ],
+    "Promotion": [
+     "weak",
+     null
+    ],
+    "Own account": [
+     "weak",
+     "Scene"
+    ]
+   }
+  },
+  "harlem-1924": {
+   "file": "chapter-v5.md",
+   "cells": {
+    "Incumbent": [
+     "present",
+     "Industry"
+    ],
+    "Shelter": [
+     "absent",
+     "Room"
+    ],
+    "Slack": [
+     "weak",
+     "Person"
+    ],
+    "Rules": [
+     "weak",
+     "Scene"
+    ],
+    "Tools": [
+     "absent",
+     "Scene"
+    ],
+    "Density": [
+     "weak",
+     "Group"
+    ],
+    "Filter": [
+     "present",
+     "Industry"
+    ],
+    "Connectors": [
+     "present",
+     "Scene"
+    ],
+    "Stakes": [
+     "present",
+     "Scene"
+    ],
+    "Record": [
+     "present",
+     "Room"
+    ],
+    "Place": [
+     "present",
+     "Scene"
+    ],
+    "Outside resources": [
+     "present",
+     "Scene"
+    ],
+    "Terms": [
+     "absent",
+     "Scene"
+    ],
+    "Promotion": [
+     "absent",
+     "Scene"
+    ],
+    "Own account": [
+     "weak",
+     "Scene"
+    ]
+   }
+  },
+  "holyclub-1730": {
+   "file": "chapter-v3.md",
+   "cells": {
+    "Incumbent": [
+     "present",
+     "Scene"
+    ],
+    "Shelter": [
+     "weak",
+     "Group"
+    ],
+    "Slack": [
+     "present",
+     "Person"
+    ],
+    "Rules": [
+     "present",
+     "Scene"
+    ],
+    "Tools": [
+     "absent",
+     "Group"
+    ],
+    "Density": [
+     "present",
+     "Scene"
+    ],
+    "Filter": [
+     "weak",
+     "Group"
+    ],
+    "Connectors": [
+     "present",
+     "Scene"
+    ],
+    "Stakes": [
+     "present",
+     "Person"
+    ],
+    "Record": [
+     "present",
+     "Scene"
+    ],
+    "Place": [
+     "present",
+     "Scene"
+    ],
+    "Outside resources": [
+     "strong",
+     "Group"
+    ],
+    "Terms": [
+     "absent",
+     "Scene"
+    ],
+    "Promotion": [
+     "absent",
+     "Group"
+    ],
+    "Own account": [
+     "weak",
+     "Group"
+    ]
+   }
+  },
+  "homebrew-1975": {
+   "file": "chapter-v8.md",
+   "cells": {
+    "Incumbent": [
+     "present",
+     "Industry, as a business"
+    ],
+    "Shelter": [
+     "weak",
+     "This night"
+    ],
+    "Slack": [
+     "present",
+     "People"
+    ],
+    "Rules": [
+     "weak",
+     "Room"
+    ],
+    "Tools": [
+     "present",
+     "The work itself was a tool"
+    ],
+    "Density": [
+     "present",
+     "Before the night, region"
+    ],
+    "Filter": [
+     "present",
+     "This night, room"
+    ],
+    "Connectors": [
+     "present",
+     null
+    ],
+    "Stakes": [
+     "present",
+     "This night"
+    ],
+    "Record": [
+     "present",
+     "Captured at the time"
+    ],
+    "Place": [
+     "present",
+     "The work"
+    ],
+    "Outside resources": [
+     "present",
+     "Club"
+    ],
+    "Terms": [
+     "present",
+     null
+    ],
+    "Promotion": [
+     "absent",
+     null
+    ],
+    "Own account": [
+     "present",
+     "Scene"
+    ]
+   }
+  },
+  "hullhouse-1889": {
+   "file": "chapter-v3.md",
+   "cells": {
+    "Incumbent": [
+     "present",
+     "Group"
+    ],
+    "Shelter": [
+     "weak",
+     "Group"
+    ],
+    "Slack": [
+     "present",
+     "Person"
+    ],
+    "Rules": [
+     "present",
+     "Scene"
+    ],
+    "Tools": [
+     "absent",
+     "Scene"
+    ],
+    "Density": [
+     "present",
+     "Group"
+    ],
+    "Filter": [
+     "present",
+     "Group"
+    ],
+    "Connectors": [
+     "present",
+     "Scene"
+    ],
+    "Stakes": [
+     "present",
+     "Person"
+    ],
+    "Record": [
+     "present",
+     "Scene"
+    ],
+    "Place": [
+     "present",
+     "Scene"
+    ],
+    "Outside resources": [
+     "present",
+     "Scene"
+    ],
+    "Terms": [
+     "present",
+     "Group"
+    ],
+    "Promotion": [
+     "weak",
+     "Scene"
+    ],
+    "Own account": [
+     "present",
+     "Group"
+    ]
+   }
+  },
+  "impressionists-1874": {
+   "file": "chapter-v6.md",
+   "cells": {
+    "Incumbent": [
+     "present",
+     "Industry"
+    ],
+    "Shelter": [
+     "weak",
+     "Room"
+    ],
+    "Slack": [
+     "weak",
+     "Person"
+    ],
+    "Rules": [
+     "present",
+     "Industry"
+    ],
+    "Tools": [
+     "weak",
+     "Room"
+    ],
+    "Density": [
+     "weak",
+     "Scene"
+    ],
+    "Filter": [
+     "present",
+     "Group"
+    ],
+    "Connectors": [
+     "present",
+     "Scene"
+    ],
+    "Stakes": [
+     "present",
+     "Person"
+    ],
+    "Record": [
+     "strong",
+     "Group"
+    ],
+    "Place": [
+     "present",
+     "Scene"
+    ],
+    "Outside resources": [
+     "weak",
+     "Group"
+    ],
+    "Terms": [
+     "present",
+     "Group"
+    ],
+    "Promotion": [
+     "weak",
+     "Group"
+    ],
+    "Own account": [
+     "weak",
+     "Scene"
+    ]
+   }
+  },
+  "liberal-1822": {
+   "file": "chapter-v3.md",
+   "cells": {
+    "Incumbent": [
+     "present",
+     "Scene"
+    ],
+    "Shelter": [
+     "weak",
+     "Group"
+    ],
+    "Slack": [
+     "present",
+     "Group"
+    ],
+    "Rules": [
+     "present",
+     "Scene"
+    ],
+    "Tools": [
+     "absent",
+     "Scene"
+    ],
+    "Density": [
+     "present",
+     "Group"
+    ],
+    "Filter": [
+     "weak",
+     "Group"
+    ],
+    "Connectors": [
+     "present",
+     "Scene"
+    ],
+    "Stakes": [
+     "strong",
+     "Group"
+    ],
+    "Record": [
+     "present",
+     "Scene"
+    ],
+    "Place": [
+     "present",
+     "Scene"
+    ],
+    "Outside resources": [
+     "weak",
+     "Scene"
+    ],
+    "Terms": [
+     "strong",
+     "Group"
+    ],
+    "Promotion": [
+     "weak",
+     "Scene"
+    ],
+    "Own account": [
+     "weak",
+     "Scene"
+    ]
+   }
+  },
+  "lunar-1781": {
+   "file": "chapter-v4.md",
+   "cells": {
+    "Incumbent": [
+     "weak",
+     "Scene"
+    ],
+    "Shelter": [
+     "weak",
+     "Group"
+    ],
+    "Slack": [
+     "present",
+     "Person"
+    ],
+    "Rules": [
+     "present",
+     "Industry"
+    ],
+    "Tools": [
+     "present",
+     "Scene"
+    ],
+    "Density": [
+     "weak",
+     "Scene"
+    ],
+    "Filter": [
+     "present",
+     "Group"
+    ],
+    "Connectors": [
+     "weak",
+     "Scene"
+    ],
+    "Stakes": [
+     "present",
+     "Person"
+    ],
+    "Record": [
+     "present",
+     "Scene"
+    ],
+    "Place": [
+     "present",
+     "Scene"
+    ],
+    "Outside resources": [
+     "strong",
+     "Person"
+    ],
+    "Terms": [
+     "present",
+     "Person"
+    ],
+    "Promotion": [
+     "absent",
+     "Scene"
+    ],
+    "Own account": [
+     "present",
+     "Group"
+    ]
+   }
+  },
+  "menlopark-1879": {
+   "file": "chapter-v3.md",
+   "cells": {
+    "Incumbent": [
+     "present",
+     "Industry"
+    ],
+    "Shelter": [
+     "weak",
+     "Room and scene"
+    ],
+    "Slack": [
+     "absent",
+     "Scene"
+    ],
+    "Rules": [
+     "present",
+     "Scene"
+    ],
+    "Tools": [
+     "present",
+     "Group"
+    ],
+    "Density": [
+     "weak",
+     "Scene"
+    ],
+    "Filter": [
+     "weak",
+     "Room and group"
+    ],
+    "Connectors": [
+     "present",
+     "Scene"
+    ],
+    "Stakes": [
+     "present",
+     "Person and scene"
+    ],
+    "Record": [
+     "present",
+     "Room"
+    ],
+    "Place": [
+     "present",
+     "Scene"
+    ],
+    "Outside resources": [
+     "present",
+     "Scene"
+    ],
+    "Terms": [
+     "present",
+     "Scene"
+    ],
+    "Promotion": [
+     "weak",
+     "Scene"
+    ],
+    "Own account": [
+     "weak",
+     "Scene"
+    ]
+   }
+  },
+  "minton-1941": {
+   "file": "chapter-v10.md",
+   "cells": {
+    "Incumbent": [
+     "present",
+     "Industry"
+    ],
+    "Shelter": [
+     "weak",
+     "Room"
+    ],
+    "Slack": [
+     "present",
+     "Players"
+    ],
+    "Rules": [
+     "present",
+     "City and union"
+    ],
+    "Tools": [
+     "present",
+     "Room"
+    ],
+    "Density": [
+     "present",
+     null
+    ],
+    "Filter": [
+     "present",
+     "Room"
+    ],
+    "Connectors": [
+     "present",
+     null
+    ],
+    "Stakes": [
+     "weak",
+     "Players"
+    ],
+    "Record": [
+     "present",
+     "Captured at the time"
+    ],
+    "Place": [
+     "present",
+     null
+    ],
+    "Outside resources": [
+     "weak",
+     null
+    ],
+    "Terms": [
+     "present",
+     null
+    ],
+    "Promotion": [
+     "absent",
+     null
+    ],
+    "Own account": [
+     "absent",
+     "Scene"
+    ]
+   }
+  },
+  "prb-1849": {
+   "file": "chapter-v4.md",
+   "cells": {
+    "Incumbent": [
+     "weak",
+     "Scene"
+    ],
+    "Shelter": [
+     "weak",
+     "Group"
+    ],
+    "Slack": [
+     "present",
+     "Group"
+    ],
+    "Rules": [
+     "present",
+     "Industry"
+    ],
+    "Tools": [
+     "absent",
+     "Group"
+    ],
+    "Density": [
+     "weak",
+     "Scene"
+    ],
+    "Filter": [
+     "present",
+     "Group"
+    ],
+    "Connectors": [
+     "present",
+     "Scene"
+    ],
+    "Stakes": [
+     "present",
+     "Person"
+    ],
+    "Record": [
+     "present",
+     "Room"
+    ],
+    "Place": [
+     "present",
+     "Scene"
+    ],
+    "Outside resources": [
+     "present",
+     "Scene"
+    ],
+    "Terms": [
+     "weak",
+     "Group"
+    ],
+    "Promotion": [
+     "weak",
+     "Group"
+    ],
+    "Own account": [
+     "present",
+     "Group"
+    ]
+   }
+  },
+  "provincetown-1916": {
+   "file": "chapter-v3.md",
+   "cells": {
+    "Incumbent": [
+     "present",
+     "Industry"
+    ],
+    "Shelter": [
+     "weak",
+     "Group"
+    ],
+    "Slack": [
+     "weak",
+     "Person"
+    ],
+    "Rules": [
+     "weak",
+     "Room"
+    ],
+    "Tools": [
+     "absent",
+     "Room"
+    ],
+    "Density": [
+     "present",
+     "Scene"
+    ],
+    "Filter": [
+     "present",
+     "Group"
+    ],
+    "Connectors": [
+     "weak",
+     "Scene"
+    ],
+    "Stakes": [
+     "weak",
+     "Person"
+    ],
+    "Record": [
+     "present",
+     "Group"
+    ],
+    "Place": [
+     "present",
+     "Scene"
+    ],
+    "Outside resources": [
+     "weak",
+     "Group"
+    ],
+    "Terms": [
+     "present",
+     "Group"
+    ],
+    "Promotion": [
+     "absent",
+     "Group"
+    ],
+    "Own account": [
+     "weak",
+     "Group"
+    ]
+   }
+  },
+  "quantum-1927": {
+   "file": "chapter-v8.md",
+   "cells": {
+    "Incumbent": [
+     "present",
+     "Scene, as a practice"
+    ],
+    "Shelter": [
+     "weak",
+     "Scene"
+    ],
+    "Slack": [
+     "weak",
+     "Scene"
+    ],
+    "Rules": [
+     "present",
+     "Room"
+    ],
+    "Tools": [
+     "present",
+     null
+    ],
+    "Density": [
+     "present",
+     "Scene, inside a town"
+    ],
+    "Filter": [
+     "present",
+     "Scene"
+    ],
+    "Connectors": [
+     "present",
+     null
+    ],
+    "Stakes": [
+     "weak",
+     "Room"
+    ],
+    "Record": [
+     "present",
+     "Captured near the time"
+    ],
+    "Place": [
+     "present",
+     "The work"
+    ],
+    "Outside resources": [
+     "present",
+     "Room"
+    ],
+    "Terms": [
+     "absent",
+     null
+    ],
+    "Promotion": [
+     "absent",
+     null
+    ],
+    "Own account": [
+     "weak",
+     "Scene"
+    ]
+   }
+  },
+  "royalsociety-1660": {
+   "file": "chapter-v6.md",
+   "cells": {
+    "Incumbent": [
+     "weak",
+     "Scene"
+    ],
+    "Shelter": [
+     "weak",
+     "Group"
+    ],
+    "Slack": [
+     "present",
+     "Person"
+    ],
+    "Rules": [
+     "present",
+     "Group"
+    ],
+    "Tools": [
+     "present",
+     "Room"
+    ],
+    "Density": [
+     "present",
+     "Scene"
+    ],
+    "Filter": [
+     "strong",
+     "Group"
+    ],
+    "Connectors": [
+     "present",
+     "Scene"
+    ],
+    "Stakes": [
+     "present",
+     "Person"
+    ],
+    "Record": [
+     "weak",
+     "Room"
+    ],
+    "Place": [
+     "present",
+     "Scene"
+    ],
+    "Outside resources": [
+     "present",
+     "Group"
+    ],
+    "Terms": [
+     "present",
+     "Group"
+    ],
+    "Promotion": [
+     "weak",
+     "Group"
+    ],
+    "Own account": [
+     "weak",
+     "Scene"
+    ]
+   }
+  },
+  "seattle-1991": {
+   "file": "chapter-v9.md",
+   "cells": {
+    "Incumbent": [
+     "present",
+     "Industry"
+    ],
+    "Shelter": [
+     "weak",
+     "Band"
+    ],
+    "Slack": [
+     "weak",
+     "Band"
+    ],
+    "Rules": [
+     "present",
+     "City"
+    ],
+    "Tools": [
+     "present",
+     "Scene and band"
+    ],
+    "Density": [
+     "present",
+     "Scene"
+    ],
+    "Filter": [
+     "present",
+     "Room"
+    ],
+    "Connectors": [
+     "present",
+     null
+    ],
+    "Stakes": [
+     "present",
+     "Band"
+    ],
+    "Record": [
+     "present",
+     "Captured at the time"
+    ],
+    "Place": [
+     "present",
+     "The song"
+    ],
+    "Outside resources": [
+     "present",
+     "Band and scene"
+    ],
+    "Terms": [
+     "present",
+     null
+    ],
+    "Promotion": [
+     "present",
+     null
+    ],
+    "Own account": [
+     "present",
+     "Scene"
+    ]
+   }
+  },
+  "secession-1898": {
+   "file": "chapter-v4.md",
+   "cells": {
+    "Incumbent": [
+     "strong",
+     "Scene"
+    ],
+    "Shelter": [
+     "weak",
+     "Group"
+    ],
+    "Slack": [
+     "weak",
+     "Person"
+    ],
+    "Rules": [
+     "present",
+     "Scene"
+    ],
+    "Tools": [
+     "absent",
+     "Group"
+    ],
+    "Density": [
+     "weak",
+     "Scene"
+    ],
+    "Filter": [
+     "present",
+     "Group"
+    ],
+    "Connectors": [
+     "weak",
+     "Scene"
+    ],
+    "Stakes": [
+     "present",
+     "Person"
+    ],
+    "Record": [
+     "present",
+     "Group"
+    ],
+    "Place": [
+     "present",
+     "Scene"
+    ],
+    "Outside resources": [
+     "present",
+     "Group"
+    ],
+    "Terms": [
+     "present",
+     "Group"
+    ],
+    "Promotion": [
+     "present",
+     "Group"
+    ],
+    "Own account": [
+     "weak",
+     "Group"
+    ]
+   }
+  },
+  "spacewar-1962": {
+   "file": "chapter-v4.md",
+   "cells": {
+    "Incumbent": [
+     "weak",
+     "Scene"
+    ],
+    "Shelter": [
+     "weak",
+     "Room"
+    ],
+    "Slack": [
+     "present",
+     "Person"
+    ],
+    "Rules": [
+     "weak",
+     "Scene"
+    ],
+    "Tools": [
+     "present",
+     "Room"
+    ],
+    "Density": [
+     "present",
+     "Scene"
+    ],
+    "Filter": [
+     "weak",
+     "Group"
+    ],
+    "Connectors": [
+     "present",
+     "Scene"
+    ],
+    "Stakes": [
+     "weak",
+     "Person"
+    ],
+    "Record": [
+     "strong",
+     null
+    ],
+    "Place": [
+     "present",
+     "Scene"
+    ],
+    "Outside resources": [
+     "strong",
+     "Scene"
+    ],
+    "Terms": [
+     "weak",
+     "Scene"
+    ],
+    "Promotion": [
+     "absent",
+     "Group"
+    ],
+    "Own account": [
+     "weak",
+     "Group"
+    ]
+   }
+  },
+  "townhall-1945": {
+   "file": "chapter-v5.md",
+   "cells": {
+    "Incumbent": [
+     "weak",
+     null
+    ],
+    "Shelter": [
+     "absent",
+     "Room"
+    ],
+    "Slack": [
+     "weak",
+     "Band"
+    ],
+    "Rules": [
+     "strong",
+     "Industry"
+    ],
+    "Tools": [
+     "weak",
+     null
+    ],
+    "Density": [
+     "present",
+     "Scene"
+    ],
+    "Filter": [
+     "present",
+     null
+    ],
+    "Connectors": [
+     "strong",
+     null
+    ],
+    "Stakes": [
+     "weak",
+     "Band"
+    ],
+    "Record": [
+     "strong",
+     null
+    ],
+    "Place": [
+     "present",
+     null
+    ],
+    "Outside resources": [
+     "present",
+     null
+    ],
+    "Terms": [
+     "absent",
+     null
+    ],
+    "Promotion": [
+     "absent",
+     null
+    ],
+    "Own account": [
+     "weak",
+     "Scene"
+    ]
+   }
+  },
+  "transcendental-1836": {
+   "file": "chapter-v4.md",
+   "cells": {
+    "Incumbent": [
+     "strong",
+     "Industry"
+    ],
+    "Shelter": [
+     "present",
+     "Room"
+    ],
+    "Slack": [
+     "weak",
+     "Person"
+    ],
+    "Rules": [
+     "weak",
+     "Scene"
+    ],
+    "Tools": [
+     "absent",
+     "Scene"
+    ],
+    "Density": [
+     "weak",
+     "Scene"
+    ],
+    "Filter": [
+     "weak",
+     "Group"
+    ],
+    "Connectors": [
+     "present",
+     "Scene"
+    ],
+    "Stakes": [
+     "strong",
+     "Group"
+    ],
+    "Record": [
+     "present",
+     "Scene"
+    ],
+    "Place": [
+     "present",
+     "Scene"
+    ],
+    "Outside resources": [
+     "weak",
+     "Scene"
+    ],
+    "Terms": [
+     "absent",
+     "Scene"
+    ],
+    "Promotion": [
+     "weak",
+     "Scene"
+    ],
+    "Own account": [
+     "present",
+     "Group"
+    ]
+   }
+  },
+  "vorticists-1914": {
+   "file": "chapter-v3.md",
+   "cells": {
+    "Incumbent": [
+     "present",
+     "Scene"
+    ],
+    "Shelter": [
+     "absent",
+     "Group"
+    ],
+    "Slack": [
+     "weak",
+     "Person"
+    ],
+    "Rules": [
+     "weak",
+     "Scene"
+    ],
+    "Tools": [
+     "absent",
+     "Scene"
+    ],
+    "Density": [
+     "weak",
+     "Scene"
+    ],
+    "Filter": [
+     "present",
+     "Group"
+    ],
+    "Connectors": [
+     "weak",
+     "Scene"
+    ],
+    "Stakes": [
+     "present",
+     "Scene"
+    ],
+    "Record": [
+     "weak",
+     "Room"
+    ],
+    "Place": [
+     "present",
+     "Scene"
+    ],
+    "Outside resources": [
+     "present",
+     "Scene"
+    ],
+    "Terms": [
+     "absent",
+     "Group"
+    ],
+    "Promotion": [
+     "present",
+     "Group"
+    ],
+    "Own account": [
+     "present",
+     "Group"
+    ]
+   }
+  }
+ }
+}
