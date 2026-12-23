@@ -7,6 +7,10 @@ documented occasion (usually one day or one night) and then fills in the
 same fifteen-row **driver sheet**, so that the chapters can be laid side by
 side.
 
+Not every occasion turned out to show a group at work. Some show an
+exhibition, a programme, one man's hired staff, or a day that cannot be
+fixed. Where that is so, the chapter says it.
+
 The question was whether the sheets, compared, show what such groups have
 in common. Mostly they do not, and this repository says why.
 
@@ -23,8 +27,8 @@ passes. In short:
   chapter was written, and whether pay records survive.
 - **Four things seemed to recur; three did not hold when checked.** A
   borrowed room, someone else's press and a stated refusal of money are
-  each a clear yes in about a third of the chapters and a clear no in about
-  a third.
+  each a yes in about a third of the chapters and a clear no in about a
+  third, and half of the refusals are qualified.
 - **One thing recurs:** in 25 of 30 chapters, members had another living
   and did not need the new work to pay them. The evidence for it is thin,
   and for unpaid work it could hardly be otherwise.
@@ -37,8 +41,15 @@ stand as histories, each with a list of what in it was checked.
 
 ## The chapters
 
-Counts are of the fifteen cells of each driver sheet. The grades are set out
-row by row in [compare/grades.md](compare/grades.md).
+Chapters are listed by date of the occasion. Counts are of the fifteen cells
+of each driver sheet; the grades are set out row by row in
+[compare/grades.md](compare/grades.md). `*` marks the five chapters written
+first, before cells carried a grade word: 53 of their cells were graded
+afterward for the comparison (`compare/early-grades.json`), so their counts
+are not the chapters' own.
+
+`METHOD.md` and `compare/FINDINGS.md` number chapters in the order they were
+written, which is not the order here.
 
 | | Chapter | Strong | Present | Weak | Absent | Checks |
 |---|---|---|---|---|---|---|
@@ -61,17 +72,17 @@ row by row in [compare/grades.md](compare/grades.md).
 | 17 | [38 Great Ormond Street, March 28, 1914](vorticists-1914/chapter.md) | 0 | 7 | 5 | 3 | [list](vorticists-1914/CHECKED.md) |
 | 18 | [The wharf at Provincetown, July 28, 1916](provincetown-1916/chapter.md) | 0 | 6 | 7 | 2 | [list](provincetown-1916/CHECKED.md) |
 | 19 | [The Civic Club, New York, March 21, 1924](harlem-1924/chapter.md) | 0 | 7 | 4 | 4 | [list](harlem-1924/CHECKED.md) |
-| 20 | [The General Discussion, Brussels, October 1927](quantum-1927/chapter.md) | 0 | 9 | 4 | 2 | [list](quantum-1927/CHECKED.md) |
+| 20 | [The General Discussion, Brussels, October 1927](quantum-1927/chapter.md)* | 0 | 9 | 4 | 2 | [list](quantum-1927/CHECKED.md) |
 | 21 | [Bar du Château, Paris, March 11, 1929](chateau-1929/chapter.md) | 0 | 12 | 2 | 1 | [list](chateau-1929/CHECKED.md) |
-| 22 | [Monday Night at Minton's, 1941](minton-1941/chapter.md) | 0 | 10 | 3 | 2 | [list](minton-1941/CHECKED.md) |
-| 23 | [Town Hall, New York, June 22, 1945](townhall-1945/chapter.md) | 3 | 4 | 5 | 3 | [list](townhall-1945/CHECKED.md) |
+| 22 | [Monday Night at Minton's, 1941](minton-1941/chapter.md)* | 0 | 10 | 3 | 2 | [list](minton-1941/CHECKED.md) |
+| 23 | [Town Hall, New York, June 22, 1945](townhall-1945/chapter.md)* | 3 | 4 | 5 | 3 | [list](townhall-1945/CHECKED.md) |
 | 24 | [Hanover, New Hampshire, July 23, 1956](dartmouth-1956/chapter.md) | 0 | 9 | 5 | 1 | [list](dartmouth-1956/CHECKED.md) |
 | 25 | [The PDP-1 at MIT, April 1962](spacewar-1962/chapter.md) | 2 | 5 | 7 | 1 | [list](spacewar-1962/CHECKED.md) |
 | 26 | [San Francisco, December 9, 1968](engelbart-1968/chapter.md) | 0 | 9 | 5 | 1 | [list](engelbart-1968/CHECKED.md) |
-| 27 | [Wednesday Night in Gordon French's Garage, 1975](homebrew-1975/chapter.md) | 0 | 12 | 2 | 1 | [list](homebrew-1975/CHECKED.md) |
+| 27 | [Wednesday Night in Gordon French's Garage, 1975](homebrew-1975/chapter.md)* | 0 | 12 | 2 | 1 | [list](homebrew-1975/CHECKED.md) |
 | 28 | [Taft High School field, the Bronx, June 1978](bronx-1978/chapter.md) | 0 | 5 | 10 | 0 | [list](bronx-1978/CHECKED.md) |
 | 29 | [7th St. Entry, Minneapolis, September 5, 1981](entry-1981/chapter.md) | 0 | 12 | 2 | 1 | [list](entry-1981/CHECKED.md) |
-| 30 | [Wednesday Night at the OK Hotel, 1991](seattle-1991/chapter.md) | 0 | 13 | 2 | 0 | [list](seattle-1991/CHECKED.md) |
+| 30 | [Wednesday Night at the OK Hotel, 1991](seattle-1991/chapter.md)* | 0 | 13 | 2 | 0 | [list](seattle-1991/CHECKED.md) |
 
 ### Comparison group
 
@@ -89,12 +100,18 @@ counts above. The rule for choosing it is in
   A sentence not on the first list has not been shown to be checked.
 - `working/` holds the papers behind it: the research dossier, the first
   draft, the fact-check, the cold read, every version, and a list of every
-  correction (old text and new). File names inside the working papers are
-  the workshop's own, so "the README" there means [METHOD.md](METHOD.md).
+  correction (old text and new). File names in the chapters and working
+  papers are the workshop's own: "the README" means [METHOD.md](METHOD.md),
+  where the fifteen rows are defined, and "the owner" is the person who
+  directed the work. `METHOD.md` names a job-launcher script that is not
+  published.
 
 The research dossiers of the chapters from 1941 onward are not
 published, because they are mostly quotation from sources still in
-copyright.
+copyright. Minton's 1941 never had one: it was first drafted from memory.
+
+The chapters carry no list of sources. A claim's source is named in the
+text, in `CHECKED.md`, or in the dossier.
 
 ## How this was made
 

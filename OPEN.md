@@ -27,9 +27,10 @@ chapters; this page gathers them.
   readers found this of several chapters (a programme, an exhibition, one
   man's hired staff, the record of a name). `METHOD.md` records each and
   the ruling that the chapters stand as what their record can show.
-- **Seattle 1991.** The stage talk and lyrics rest on a fan's transcription
-  of the night and have not been checked against the released film. The
-  unemployment figures need re-keying from their source.
+- **Seattle 1991.** Details of the night come from one fan-run archive.
+  The released film of the night was not watched. Several statements about
+  living people are tagged and hedged in the chapter but not tied there to
+  a named publication.
 - **Minton's 1941.** Kelley's biography of Monk was not read directly;
   Ellison's two essays were seen only in fragments.
 - **Brussels 1927.** Kramers's Dutch letter was not seen; several later
