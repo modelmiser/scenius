@@ -547,8 +547,7 @@ that an editor printed 84 years on.
 
 This is `working/chapter-v5.md` with its opening notes moved here and "the
 README" written as "the method page" (`METHOD.md`); nothing else differs.
-`CHECKED.md` cites the line numbers of that file. The notes, newest first
-("whose header follows" means the next note below):
+`CHECKED.md` cites the line numbers of that file. The notes, newest first:
 
 *Version 5 (2026-12-23). By the ruling of this date on Density (the method page): a meeting on a fixed
 day that recurs without a fresh summons is a standing occasion and counts. The
@@ -556,8 +555,8 @@ Density cell is regraded from weak to present on Priestley's "every month", a
 text of 1787 already quoted in the history; one hand. Nothing else differs from version 4, whose
 header follows.*
 
-*Version 4 (2026-12-21): Outside resources goes from present to strong, by the ruling on "independent" in the project
-the method page; nothing else differs from version 3.*
+*Version 4 (2026-12-21): Outside resources goes from present to strong, by the ruling on "independent" in the project's
+method page; nothing else differs from version 3.*
 
 *Version 3 (2026-12-19), made from draft 1 by cutting and by putting in
 sources' own words, after one fact-check, one cold read and one read-through.

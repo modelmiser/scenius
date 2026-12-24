@@ -1,0 +1,30 @@
+[
+ {
+  "old": "*Version 3 (2026-12-23), made from version 2 by cuts after one read-through",
+  "new": "*Version 4 (2026-12-24): the Density cell was returned to present, after a cold read and three of four outside reviewers found the regrade did not meet the written test; four cuts and two rewordings besides, listed in `corrections-v4.json`. No reader has read this version. Version 3 (2026-12-23), made from version 2 by cuts and some rewording after one read-through"
+ },
+ {
+  "old": "\n\nSet beside the printed letter, the diary agrees that conversation was part of the day.",
+  "new": ""
+ },
+ {
+  "old": "By the ruling, these came from outside the household.",
+  "new": "By the ruling, what follows came from outside the household."
+ },
+ {
+  "old": "Before the Alcotts left, or within weeks. Hecker's five hindrances are above.",
+  "new": "Hecker's five hindrances are above."
+ },
+ {
+  "old": "Sanborn's of 1893 and 1908,",
+  "new": "Sanborn's of 1908,"
+ },
+ {
+  "old": "| **Density** | *Group:* strong. Span:",
+  "new": "| **Density** | *Group:* present. Span:"
+ },
+ {
+  "old": "a conversation as part of the day, in three hands: the founders' printed letter of August, Louisa's diary of 1 September, and Hecker's diary, which has a conversation after breakfast on two mornings running.",
+  "new": "a conversation as part of the day: the founders' printed letter of August has both, Louisa's diary of 1 September has the morning, and Hecker's diary has a conversation after breakfast on two mornings running. Every hand is inside. Not strong: the fact-check passed the three texts and did not rule on whether they show meeting without arranging to."
+ }
+]

@@ -568,8 +568,7 @@ days.
 
 This is `working/chapter-v3.md` with its opening notes moved here and "the
 README" written as "the method page" (`METHOD.md`); nothing else differs.
-`CHECKED.md` cites the line numbers of that file. The notes, newest first
-("whose header follows" means the next note below):
+`CHECKED.md` cites the line numbers of that file. The notes, newest first:
 
 *Version 3 (2026-12-17). Version 2 was read through once
 (`readthrough-v2.md`); this version mends what that found

@@ -1,6 +1,6 @@
 # Checked claims: Fruitlands 1843 (comparison group)
 
-Built by `tools/build_checked.py` from the fact-check files, against `chapter-v3.md`.
+Built by `tools/build_checked.py` from the fact-check files, against `chapter-v4.md`.
 Do not edit by hand; run the script again after any change to the chapter.
 
 What is on this list: each row a fact-checker judged faithful, where the words the
@@ -136,62 +136,36 @@ Each passage below replaced an earlier one after the last fact-check and still
 stands in the current chapter. No check covers it. Listed from
 `corrections-v2.json`, the replacements as they were applied.
 
-1. new
-2. new
-3. new
-4. new
-5. new
-6. new
-7. new
-8. new
-9. new
-10. new
-11. new
-12. new
-13. new
-14. new
-15. new
-16. new
-17. new
-18. new
-19. new
-20. new
-21. new
-22. new
-23. new
-24. new
-25. new
-26. new
-27. new
-28. new
-29. new
-30. new
-31. new
-32. new
-33. new
-34. new
-35. new
-36. new
-37. new
-38. new
-39. new
-40. new
-41. new
-42. new
-43. new
-44. new
-45. new
-46. new
-47. new
-48. new
-49. new
-50. new
-51. new
-52. new
-53. new
-54. new
+1. through a typescript of about 1907
+2. the one occasion where five men of the household are recorded
+3. Of cattle: "We have been much plagued, and a little cheated, with the cattle, but our stock is now reduced to one yoke of oxen."
+4. [D, before the span: Lane to William Oldham, 31 May 1843; S 14, image]
+5. Of how the farm came, Lane, in the same letter:
+6. there being no road to it." [D, before the span: Lane, 31 May 1843; S 14, image]
+7. [D, before the span: Lane, 31 May; S 14-15, machine]
+8. Sanborn dates it 9 June. [R: the two prints; S 22, B 55]
+9. The letter has: "Far too much labor
+10. It was printed in 1891
+11. Lane wrote: "I have gone about on these several journeys in the simple tunic and linen garments and mean to keep them on as long as I can." [D: Lane, 29 September; S 118, machine]
+12. "He gives us the few crops he has just planted". [D, before the span: Lane, 31 May; S 14, image]
+13. on whom that falls." [D, before the span: Lane, 31 May; S 15, image]
+14. Lane wrote on 28 June: "In a few weeks I expect to be literally pennyless, and even unable for want of stage hire to travel to Boston".
+15. is told in three later statements.
+16. "held in the name of Joseph Palmer." [D, later: S 136, machine]
+17. [D, later: Lane to Palmer; S 141, machine]
+18. of spiritual ties she knows nothing, though to keep all together she does and would go through a good deal of exterior and interior toil." And of money:
+19. The farm was "extremely retired, there being no road to it" (Lane, 31 May 1843, before the span).
+20. The seller lent the buildings for one year only (Lane, 31 May 1843, before the span);
+21. Level: in the group, as Lane tells it. Lane of Bower:
+22. and after the notice he reports "alone and naked in a new world"
+23. the buildings lent "gratis for a year" and the crops he had planted. From Oldham: £10. These three are of 31 May 1843, before the span.
+24. heads Lane's letter of 7 June 1843 in Sears's print (Sanborn's print of it has no heading)
+25. One hand, the founders'.
+26. and has it "usually" at "the meridian meal".
+27. England sent £10 and Palmer gave farmwork. In whose name the land stood is told only later.
+28. Mrs. Alcott is heard through
 
-Listed: 54. Replacements that only removed text: 0. No longer in the chapter as applied: 0.
+Listed: 28. Replacements that only removed text: 6. No longer in the chapter as applied: 20.
 
 ## Not checked: wording put in after the fact-check
 
@@ -199,41 +173,38 @@ Each passage below replaced an earlier one after the last fact-check and still
 stands in the current chapter. No check covers it. Listed from
 `corrections-v3.json`, the replacements as they were applied.
 
-55. new
-56. new
-57. new
-58. new
-59. new
-60. new
-61. new
-62. new
-63. new
-64. new
-65. new
-66. new
-67. new
-68. new
-69. new
-70. new
-71. new
-72. new
-73. new
-74. new
-75. new
-76. new
-77. new
-78. new
-79. new
-80. new
-81. new
-82. new
-83. new
-84. new
-85. new
-86. new
-87. new
-88. new
-89. new
-90. new
+29. documented, a text written at the time says so; where the text is of 1846 the tag says "later".
+30. Inside, the ten of the group's own letter dated 10 June 1843, taken to be: A. Bronson
+31. Three cases are arguable.
+32. Sanborn says it "seems" that "Alcott's friends in New England, particularly Emerson, furnished the money for his voyage to England in May, 1842". Alcott came back with Charles Lane,
+33. Four went ahead of the family:
+34. Lane wrote of Samuel Bower on 16 June:
+35. Most of Lane's letters quoted here went to William Oldham of Alcott House.
+36. An entry of Hecker's diary headed "Saturday, July 21." begins:
+37. Mr. Lane, and myself". Later in the entry:
+38. May's name on the note is told above.
+39. Lane, in a letter Sears prints undated: "Joseph Palmer
+40. Hecker's five hindrances are above.
+41. Lane, in the letter Sears prints undated: "All the persons
+42. \| D: the founders, S 50; Louisa Alcott, C 35-39; each machine, and seen on the image by the fact-check. R: Hecker, S 78, image.
+43. Of who stays: "Our dietetic
+44. S 116, machine. D: Emerson, E 451, image \|
+45. . The words name no loss, so Lane's is the one hand.
+46. and a diet that was "a test quite sufficient for many".
 
-Listed: 90. Replacements that only removed text: 0. No longer in the chapter as applied: 0.
+Listed: 46. Replacements that only removed text: 21. No longer in the chapter as applied: 23.
+
+## Not checked: wording put in after the fact-check
+
+Each passage below replaced an earlier one after the last fact-check and still
+stands in the current chapter. No check covers it. Listed from
+`corrections-v4.json`, the replacements as they were applied.
+
+47. *Version 4 (2026-12-24): the Density cell was returned to present, after a cold read and three of four outside reviewers found the regrade did not meet the written test; four cuts and two rewordings besides, listed in `corrections-v4.json`. No reader has read this version. Version 3 (2026-12-23), made from version 2 by cuts and some rewording after one read-through
+48. By the ruling, what follows came from outside the household.
+49. Hecker's five hindrances are above.
+50. Sanborn's of 1908,
+51. \| **Density** \| *Group:* present. Span:
+52. a conversation as part of the day: the founders' printed letter of August has both, Louisa's diary of 1 September has the morning, and Hecker's diary has a conversation after breakfast on two mornings running. Every hand is inside. Not strong: the fact-check passed the three texts and did not rule on whether they show meeting without arranging to.
+
+Listed: 52. Replacements that only removed text: 22. No longer in the chapter as applied: 23.

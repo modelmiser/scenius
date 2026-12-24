@@ -97,86 +97,61 @@ Each passage below replaced an earlier one after the last fact-check and still
 stands in the current chapter. No check covers it. Listed from
 `corrections-v2.json`, the replacements as they were applied.
 
-1. new
-2. new
-3. new
-4. new
-5. new
-6. new
-7. new
-8. new
-9. new
-10. new
-11. new
-12. new
-13. new
-14. new
-15. new
-16. new
-17. new
-18. new
-19. new
-20. new
-21. new
-22. new
-23. new
-24. new
-25. new
-26. new
-27. new
-28. new
-29. new
-30. new
-31. new
-32. new
-33. new
-34. new
-35. new
-36. new
-37. new
-38. new
-39. new
-40. new
-41. new
-42. new
-43. new
-44. new
-45. new
-46. new
-47. new
-48. new
-49. new
-50. new
-51. new
-52. new
-53. new
-54. new
-55. new
-56. new
-57. new
-58. new
-59. new
-60. new
-61. new
-62. new
-63. new
-64. new
-65. new
-66. new
-67. new
-68. new
-69. new
-70. new
-71. new
-72. new
-73. new
-74. new
-75. new
-76. new
-77. new
-78. new
+1. visited two prisons in the town. Others
+2. "our little society". [D, John Wesley 1730-32, C 1909 and WH; the second prison is named by Clayton 1732, T 1873]
+3. John Wesley was away in London, William Morgan
+4. The scene is drawn from November 1729 to 9 December 1732, the day the newspaper letter against the group was printed. Inside
+5. names as of the company: John
+6. (from 1732). Everyone
+7. No list of members made at the time was found; the lists
+8. "Mr. Hall" is left outside: Clayton's one sentence on him, quoted below, does not call him one of the company.
+9. put in 1732 by Wesley's list of 1765, and
+10. a giver in the account of 1730 as the researcher reads its facsimile, if he is
+11. [D, web page] George
+12. and that "very few Masters, no under Graduates (but the Methodists) attended upon it." [R, W, printed 1740]
+13. The group took it weekly, by Wesley's letter of 1732. [D, Wesley 1732, C 1909] In May 1729
+14. of a neighbour: "He durst
+15. It does not have every Wednesday. [D, web page]
+16. In texts of the time the gaols hold debtors, a man "condemned for killing his wife", and felons tried at the assizes, the judges' sitting.
+17. [R, SH 1765, for the standings]
+18. [R, an outsider, P 1738, after the span] What "Methodists"
+19. His brother Charles had pupils
+20. Court of Exchequer". Robert
+21. the age is the researcher's arithmetic]
+22. The father, Samuel Wesley, answered
+23. The same letter, also as Wesley relays it: "You do not
+24. providential occasion." [D, Samuel Wesley 1730, relayed by Wesley 1732, C 1909]
+25. and "proposed to him our design of serving them as far as we could, and my own intention to preach there once a month, if the Bishop approved of it."
+26. [D for the proposing, R for the answer, Wesley 1732, C 1909]
+27. put questions to
+28. By late July Wesley was in London.
+29. [R, Curnock 1909]
+30. He would not: "as he is able to work for his living, I don't think him a proper object for charity; nor can I at this time afford to do anything for him, because I am apprehensive
+31. John Wesley's letter to the father is dated 18 October:
+32. everything and every fact you relate. It was ill-judged of my poor son to take to fasting, with regard to his health, of which I knew nothing, or I should have advised him against it." [D, Richard
+33. a weekly paper, *Fog's Weekly Journal*,
+34. price sixpence, first printed at the beginning of 1733 by Tyerman's word, and read here
+35. [R, the writer's own statement, P 1738, after the span; R for the comparison, the researcher's, and for 1733, T 1873]
+36. Wesley's letter of 1732 says: "But several we met with who increased our little stock of money for the prisoners and the poor by subscribing something quarterly to it" (the sentence runs on). It names
+37. came from outside. Clayton's
+38. [D, Samuel Wesley 1730, TS 1866; D, Clayton 1732, T 1873] No figure
+39. [D, Clayton 1733, after the span, T 1873]
+40. [R, Curnock 1909]
+41. [D, Wesley's Journal of 1735 as he printed it, after the span, C 1909]
+42. His later memory, in a letter that Whitehead prints without a date:
+43. [R, Charles Wesley, undated in WH]
+44. [D, Wesley 1734, after the span, through Moore 1824, T 1873]
+45. The hour is in no text of the time that was read; Tyerman has it:
+46. For the last two, Kirkham and Boyce are editors' names.
+47. Its title page names those it was printed for.
+48. \| **Tools** \| *Group:* absent. Nothing new or newly affordable was found. Clayton asks for Common Prayer Books for the Castle. \| D, Clayton 1732, T 1873 \|
+49. he recommended Clayton of Brasenose to Wesley of Lincoln, and
+50. \| **Promotion** \| *Group:* absent. No payment for press and no designed look was found. The questions put to "friends, or opponents" were the group's own. After the span a member showed and gave the group's papers to the pamphlet's writer; who paid for its printing is not stated. \| D, Wesley 1732, C 1909. R, P 1738, after the span \|
+51. \| **Own account** \| *Group:* weak. The telling is shown: Wesley told the group's story in a letter of May 1731 to a clergyman and in his letter of 18 October 1732 to a member's father. Smallness is shown: "five persons" late in 1730. The naming is not shown: every name came from outside, and in October 1732 Wesley wrote that the group did not regard them. Its own words were "our little company". \| D, Wesley 1731-32, C 1909 \|
+52. Nothing passes the test. In the summer of 1730 a man lay in gaol condemned for killing his wife. By Wesley's letter of 1732 Morgan called to see him, and it was "from the talk he had with one of the debtors" that Morgan came to think the visiting would do good. The father wrote in 1730 that the man "has been the providential occasion" of much good. Neither says that without him the visiting would not have begun. [D, as their statements, both in Wesley's letter of 1732, C 1909] The meeting with Clayton in the street followed a bookseller's recommendation, which is Connectors.
+53. what it meant is told in later accounts that differ.
 
-Listed: 78. Replacements that only removed text: 0. No longer in the chapter as applied: 0.
+Listed: 53. Replacements that only removed text: 11. No longer in the chapter as applied: 14.
 
 ## Not checked: wording put in after the fact-check
 
@@ -184,40 +159,27 @@ Each passage below replaced an earlier one after the last fact-check and still
 stands in the current chapter. No check covers it. Listed from
 `corrections-v3.json`, the replacements as they were applied.
 
-79. new
-80. new
-81. new
-82. new
-83. new
-84. new
-85. new
-86. new
-87. new
-88. new
-89. new
-90. new
-91. new
-92. new
-93. new
-94. new
-95. new
-96. new
-97. new
-98. new
-99. new
-100. new
-101. new
-102. new
-103. new
-104. new
-105. new
-106. new
-107. new
-108. new
-109. new
-110. new
-111. new
-112. new
-113. new
+54. *Version 3 (2026-12-22), made from draft 1 by cuts, source words and regraded cells after one fact-check, one cold read and one read-through.
+55. from Curnock's pp. 90, 94 and 97 and from Whitehead's p. 247 were read on those pages; Whitefield's clause on who attended and Gambold's "slow in coming" were taken from the fact-check's quotation of their pages.
+56. does not call him one of the company. [Ruling, on Clayton 1732, T 1873]
+57. and that he "was slow in coming into" John Wesley's "measures"; this is a later memory.
+58. if he is the "Mr. Boyce" of 1731. [Ruling]
+59. George Whitefield wrote, in a book printed in 1740, that
+60. wrote about 1736, of John Wesley and his friends: "It was their custom
+61. the company had thinned: "Since our return, our little company that used to meet us on a Sunday evening, is shrunk into almost none at all. Mr. Morgan is sick
+62. one of Wesley's pupils. [R, T 1873]
+63. The letter does not say that anyone but Clayton went to either prison that week.
+64. in charity". [R, T 1873]
+65. The Bishop's permission is Wesley's report
+66. *Person:* present. Pupils
+67. \| **Rules** \| *Scene:* present, effect shown in part. Before the span: the Prayer Book's three communions a year for parishioners and its table of fasts. Effect shown: in 1732 the group "added" the fasts of the Church, in Wesley's words. The gaol's fees and the cost of a subpoena are in Clayton's letter; effect not shown. The University's statute on the term sacrament is known only from Whitefield, printed 1740; effect not shown. \| D, web page. D, Wesley 1732, C 1909. D, Clayton 1732, T 1873. R, W 1740 \|
+68. \| **Density** \| *Scene:* present. Span: one town; the colleges named are Lincoln, Christ Church, Merton and Brasenose. A standing occasion: evenings three or four a week in 1729 and two in 1732, by Wesley's letter; a Sunday evening company in his letter of June 1731; "most evenings" in Gambold's later memory. Unarranged: Clayton went to Lincoln every day and breakfasted with Smith on the morning he wrote, and Wesley first met Clayton "in the street". \| D, Wesley 1731, WH, faint. D, Wesley 1732, C 1909. D, Clayton 1732, T 1873. R, Gambold about 1736, T 1873 \|
+69. \| **Filter** \| *Group:* weak. Level: in the group. What the texts show is who was asked and who advised. By Wesley's letter of 1732 the four "agreed"; he asked his father "whether we had yet gone too far"; he put the design to Clayton, who joined; the fasts were added "by the advice of Mr. Clayton". Clayton writes of principles "wherein you, by the grace of God, have fixed us". Most of this is one hand. \| D, Wesley 1732, C 1909. D, Clayton 1732, T 1873 \|
+70. D, Clayton 1732, T 1873. R, T 1873. R, P 1738
+71. Yet in the week told Harris is appointed to read to the prisoners in place of Jempro, who was discharged; the letter does not say that Harris was a prisoner.
+72. John Wesley was in London, and Smith
+73. came small money, a permission and a favour: quarterly subscriptions with no names or sums, a shilling from a Vice Principal, the Bishop's permission as reported, a Rector's favour.
+74. D, Clayton 1732, T 1873; R for the Bishop's permission]
+75. Slack, Density, Connectors and Place were not tested for strong by the fact-check, and are left at present.
 
-Listed: 113. Replacements that only removed text: 0. No longer in the chapter as applied: 0.
+Listed: 75. Replacements that only removed text: 24. No longer in the chapter as applied: 14.

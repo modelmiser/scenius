@@ -2,7 +2,7 @@
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | royalsociety-1660 (v6) | w | w | P | P | P | P | S | P | P | w | P | P | P | w | w | 1 | 9 | 5 | 0 | 0 |
 | holyclub-1730 (v3) | P | w | P | P | a | P | w | P | P | P | P | S | a | a | w | 1 | 8 | 3 | 3 | 0 |
-| arts-1754 (v4) | P | w | P | a | a | w | P | P | w | P | P | w | w | w | w | 0 | 6 | 7 | 2 | 0 |
+| arts-1754 (v5) | P | w | P | a | a | P | P | P | w | P | P | w | w | w | w | 0 | 7 | 6 | 2 | 0 |
 | lunar-1781 (v5) | w | w | P | P | P | P | P | w | P | P | P | S | P | a | P | 1 | 10 | 3 | 1 | 0 |
 | anti-jacobin-1797 (v3) | P | P | w | P | a | P | P | P | w | P | w | w | w | w | w | 0 | 7 | 7 | 1 | 0 |
 | edinburgh-1802 (v6) | P | P | w | P | a | w | P | P | S | S | P | P | S | a | w | 3 | 7 | 3 | 2 | 0 |
@@ -40,7 +40,7 @@
 | Slack | 0 | 15 | 13 | 2 | 0 |
 | Rules | 1 | 19 | 9 | 1 | 0 |
 | Tools | 0 | 11 | 4 | 15 | 0 |
-| Density | 0 | 18 | 12 | 0 | 0 |
+| Density | 0 | 19 | 11 | 0 | 0 |
 | Filter | 1 | 23 | 6 | 0 | 0 |
 | Connectors | 1 | 24 | 5 | 0 | 0 |
 | Stakes | 3 | 18 | 9 | 0 | 0 |
@@ -57,5 +57,5 @@
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | edinburgh-1755 (nothing came of it) (v3) | w | w | w | P | w | w | w | a | w | P | w | a | a | a | w |
 | edinburgh-1802 (v6) | P | P | w | P | a | w | P | P | S | S | P | P | S | a | w |
-| fruitlands-1843 (nothing came of it) (v3) | P | w | P | P | a | S | P | P | P | S | P | P | P | w | P |
+| fruitlands-1843 (nothing came of it) (v4) | P | w | P | P | a | P | P | P | P | S | P | P | P | w | P |
 | brookfarm-1841 (v3) | P | w | w | P | a | P | w | P | P | P | P | P | P | a | P |

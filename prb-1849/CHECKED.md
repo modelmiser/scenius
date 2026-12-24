@@ -195,6 +195,6 @@ Each passage below replaced an earlier one after the last fact-check and still
 stands in the current chapter. No check covers it. Listed from
 `corrections-v5.json`, the replacements as they were applied.
 
-48. new
+48. Those two evenings were arranged. Monthly meetings in the members' rooms in turn are the memoir's. By December 1850,
 
 Listed: 48. Replacements that only removed text: 14. No longer in the chapter as applied: 11.

@@ -16,6 +16,8 @@ for d in sorted(x for x in os.listdir(ROOT) if os.path.isdir(os.path.join(ROOT,x
         m = re.match(r'(?:\*[^*]{1,60}\*\s*(?:and\s+)?)*(absent|weak|present|strong)\b', c, re.I)
         cells[n] = (m.group(1).lower() if m else None, re.match(r'\*([^*]{1,60}):\*', c).group(1) if re.match(r'\*([^*]{1,60}):\*', c) else None)
     data[d] = {'file': os.path.basename(fs[-1]), 'cells': cells}
+if len(data) < 30:
+    raise SystemExit('compare_sheets: found %d chapters with chapter-vN.md; this script expects the workshop layout and will not write empty tables' % len(data))
 EG = json.load(open(os.path.join(ROOT,'compare','early-grades.json')))['grades'] if os.path.exists(os.path.join(ROOT,'compare','early-grades.json')) else {}
 late = set()
 for d, v in EG.items():

@@ -477,8 +477,7 @@ later.
 
 This is `working/chapter-v8.md` with its opening notes moved here and "the
 README" written as "the method page" (`METHOD.md`); nothing else differs.
-`CHECKED.md` cites the line numbers of that file. The notes, newest first
-("whose header follows" means the next note below):
+`CHECKED.md` cites the line numbers of that file. The notes, newest first:
 
 *Version 8 (2026-12-16). Row 15, Own account, was added to the driver sheet:
 the paragraph on it was moved from "What has no row" into the sheet, unchanged

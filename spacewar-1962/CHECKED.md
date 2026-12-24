@@ -127,64 +127,39 @@ Each passage below replaced an earlier one after the last fact-check and still
 stands in the current chapter. No check covers it. Listed from
 `corrections-v2.json`, the replacements as they were applied.
 
-1. new
-2. new
-3. new
-4. new
-5. new
-6. new
-7. new
-8. new
-9. new
-10. new
-11. new
-12. new
-13. new
-14. new
-15. new
-16. new
-17. new
-18. new
-19. new
-20. new
-21. new
-22. new
-23. new
-24. new
-25. new
-26. new
-27. new
-28. new
-29. new
-30. new
-31. new
-32. new
-33. new
-34. new
-35. new
-36. new
-37. new
-38. new
-39. new
-40. new
-41. new
-42. new
-43. new
-44. new
-45. new
-46. new
-47. new
-48. new
-49. new
-50. new
-51. new
-52. new
-53. new
-54. new
-55. new
-56. new
+1. One limit applies throughout. Much of the record
+2. A brochure of DEC's, undated, says
+3. Jack Dennis ran it.
+4. [R, machine-read] Wiitanen too had left MIT without a degree.
+5. [D] No account of the day was found.
+6. [R]
+7. [D]
+8. [D, typed copy]
+9. **Hours.** Time on the PDP-1 could be had by people with no project of their own. [R] Playing came last, and by Russell the makers asked for that: "In fact, we had to get the lab to introduce a policy—didn't take much effort, actually, but—the policy was that playing Spacewar!, absolutely the lowest-priority thing that the computer could do. Making
+10. . Russell called
+11. [R; Graetz's memoir machine-read]
+12. Asked "So, were you also the keeper of the gate?", he said: "No. I gave the source files
+13. [R]
+14. [R]
+15. [R]
+16. [R]
+17. **DEC sent it out in every PDP-1.** Graetz said so.
+18. - The day of Newman's visit, and who was playing.
+19. \| R: Edwards, 2018 \|
+20. *Room:* weak, on one man's later memory. People with no project were let on when the machine was free. The allowance of time itself is under Outside resources. \| R: Russell \|
+21. ; Edwards's salary.
+22. *Scene:* weak, on later memory. The Army's recall took Wiitanen away before the program was written, and he wrote none of it. \| R: Wiitanen \|
+23. The machine room, where people waited for free time (Russell).
+24. *Group:* weak, on later memory. Russell kept what he thought the good copy and added others' parts to it; Edwards says the same. Asked if he was "the keeper of the gate", Russell said "No." \| R: Russell, Edwards \|
+25. Russell, inside, took the game to Stanford in 1962.
+26. The terms of the gift are not shown.
+27. *Scene:* weak. At the time, one text: Russell told Newman that tapes were available, and readers were to ask him. Later: source files to anyone who asked; a week's thought of selling, which is also Stakes; a return for DEC's gift; "software ought to be open", in Edwards's words.
+28. Two makers wrote the newsletter's notice themselves. \| D for the notice \|
+29. \| **Own account** \| *Group:* weak.
+30. Russell spoke of simulating a physical system and seeing it. [D]
+31. The limit of the chapter is its record. Shelter, Rules, Density and Filter rest on what the makers said later, most of it more than fifty years on. [R]
 
-Listed: 56. Replacements that only removed text: 0. No longer in the chapter as applied: 0.
+Listed: 31. Replacements that only removed text: 13. No longer in the chapter as applied: 12.
 
 ## Not checked: wording put in after the fact-check
 
@@ -192,24 +167,23 @@ Each passage below replaced an earlier one after the last fact-check and still
 stands in the current chapter. No check covers it. Listed from
 `corrections-v3.json`, the replacements as they were applied.
 
-57. new
-58. new
-59. new
-60. new
-61. new
-62. new
-63. new
-64. new
-65. new
-66. new
-67. new
-68. new
-69. new
-70. new
-71. new
-72. new
+32. *Version 3 (2026-12-19), made from draft 1 by cutting, after one fact-check, one cold read and one read-through; sentences the fact-check passed are restored where a cut had damaged the sense.
+33. It fails to show a good deal. It has no day. Besides the writer it names one person as present. It runs to five sentences and a quotation. Newman's
+34. formed. [D; the count is the researcher's, R] ### Who is counted
+35. Two names told in later accounts are left out by the ruling: Don Eastlake, whom Samson in 2017 credits with "the twinkling star", and Steve Piner, who is named later for a tape-editing program called Expensive Typewriter. [R]
+36. No objection written in 1961 or 1962 was found. [R] Albert
+37. [D, his words at the meeting of October 1962 as the society's *Proceedings* print them]
+38. 3/13/62, prs." [D] The letters are taken to be his initials. [R, the researcher's inference] A listing
+39. give 26-260. [D; D, typed copy] Both are in MIT's Building 26. Nothing was found that explains the two numbers. [R, the researcher's note]
+40. summer 1961. Russell called
+41. **Later in 1962.** A listing dated 2 May 1962 has a feature called hyperspace. The date comes through a tape Graetz made in 1985. [D at one remove, web page] Graetz said in 2018 that he wrote it and that it went in last. [R] The paper says: "Each player has exactly three hyperspace jumps." [D] The users'
+42. M.I.T.", though the printed lists put him under M.I.T. only. Dennis
+43. cooperative effort." Saunders, of the phrase "hacker ethic", said it was "a bad term for a basically nonexistent concept." [R]
+44. By the ruling, seven people are inside. Wiitanen
+45. \| D for the paper \|
+46. Jobs for Russell
 
-Listed: 72. Replacements that only removed text: 0. No longer in the chapter as applied: 0.
+Listed: 46. Replacements that only removed text: 14. No longer in the chapter as applied: 12.
 
 ## Not checked: wording put in after the fact-check
 
@@ -217,7 +191,7 @@ Each passage below replaced an earlier one after the last fact-check and still
 stands in the current chapter. No check covers it. Listed from
 `corrections-v4.json`, the replacements as they were applied.
 
-73. new
-74. new
+47. \| **Record** \| *Room* and *scene:* strong.
+48. supported row of the sheet: the machine was
 
-Listed: 74. Replacements that only removed text: 0. No longer in the chapter as applied: 0.
+Listed: 48. Replacements that only removed text: 14. No longer in the chapter as applied: 12.

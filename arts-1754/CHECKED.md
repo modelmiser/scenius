@@ -1,6 +1,6 @@
 # Checked claims: Society of Arts 1754
 
-Built by `tools/build_checked.py` from the fact-check files, against `chapter-v4.md`.
+Built by `tools/build_checked.py` from the fact-check files, against `chapter-v5.md`.
 Do not edit by hand; run the script again after any change to the chapter.
 
 What is on this list: each row a fact-checker judged faithful, where the words the
@@ -15,7 +15,7 @@ script could not match, and everything a checker faulted. Absence from the list 
 
 | Fact-check | Line numbers refer to | Judged faithful | Faulted | Still standing (listed) | Wording since changed | Could not be matched | Doubted later |
 |---|---|---|---|---|---|---|---|
-| `factcheck.md` | `draft-v1.md` | 238 | 44 | 118 | 109 | 11 | 0 |
+| `factcheck.md` | `draft-v1.md` | 238 | 44 | 117 | 110 | 11 | 0 |
 
 | Check | Row | Claim, as the checker put it | Support, as the checker noted it | Matched by |
 |---|---|---|---|---|
@@ -104,7 +104,6 @@ script could not match, and everything a checker faulted. Absence from the list 
 | v1 | A124 | "**"Originally modelled on the Dublin Society for improving Husbandry, Manufacturers and other Useful Arts".** The same page. This rests on Baker's account alone. M gives the prizes at horse-races, and Shipley's two papers name no model." (463–466) | 5-4, 1f-6, 1e-1. N p. 275 and M pp. 2–4, 9–18 on the image. | quoted words |
 | v1 | A127 | "Who chose Rawthmell's, and why. - Whether Baker's account was printed before 1812. - The ages of Folkestone, Romney, Goodchild, Crisp, Lawrence and Messiter." (476–478) | 4.1-2, note under 1f, 8c. | quoted words |
 | v1 | A130 | "*The group* is the eleven, with the Society as their own body, to 31 March 1755. ... No cell is strong: no row has more than one independent text of the time that was read on the page." (491–497) | README, the test for strong; the rows as checked in Pass B. | quoted words |
-| v1 | A139 | "An outside body, the Royal Society, counted four of the eleven among its Fellows by M's marks (Hales, Baker, Brander, Short); Romney is so marked in 1760. Wood says Fellows used Rawthmell's; no text says these men did. Every meeting told was appointed for a day, weekly from 1 March 1755, and does not count." (506) | R6-1, R6-2, R6-4; L60 p. 3 and M pp. 27–34 on the image. | quoted words |
 | v1 | A147 | "a notice of the first prizes ordered for the paper of 17 January 1755, by M. No notice by an outside hand in 1754 was found in the part of the *Gentleman's Magazine* searched. Later: that magazine's report of January 1756; the premium book of 1758." (510) | 4.11-3, 1f-15, 1f-13, 9-11. | quoted words |
 | v1 | A154 | "**Luck, kept outside the sheet.** Nothing was found that passes the README's test: no source shows an event, explained by no row, that changed the outcome." (517–519) | Dossier section 6, seven rows, each "a contingency the sources themselves show; whether it mattered is for the writer". | quoted words |
 | v1 | A159 | "By the ruling the lords' money is the scene's own, and Outside resources comes back weak." (549–550) | Note under 4.R12. | quoted words |
@@ -144,55 +143,52 @@ Each passage below replaced an earlier one after the last fact-check and still
 stands in the current chapter. No check covers it. Listed from
 `corrections-v2.json`, the replacements as they were applied.
 
-1. new
-2. new
-3. new
-4. new
-5. new
-6. new
-7. new
-8. new
-9. new
-10. new
-11. new
-12. new
-13. new
-14. new
-15. new
-16. new
-17. new
-18. new
-19. new
-20. new
-21. new
-22. new
-23. new
-24. new
-25. new
-26. new
-27. new
-28. new
-29. new
-30. new
-31. new
-32. new
-33. new
-34. new
-35. new
-36. new
-37. new
-38. new
-39. new
-40. new
-41. new
-42. new
-43. new
-44. new
-45. new
-46. new
-47. new
+1. # The Society of Arts, London: the meetings at Rawthmell's coffee-house, 22 and 29 March 1754
+2. DNB was read as a typed copy on a web page, relayed.
+3. are the eleven men whom Henry Baker's account names as present at Rawthmell's on 22 March 1754.
+4. gave or lent goes under
+5. Madder is a root used in dyeing.
+6. Baker's account gives another beginning. Shipley, "being persuaded that a Society to give premiums, in the manner of one in Ireland, would be highly beneficial to this Kingdom, came to London several times in the years 1752 and 1753, and talked about it to Mr. Henry Baker, who was of the same opinion, but doubted the possibility of bringing it into effect." [R, N, read on the page]
+7. [D, M 1763, later; R, W 1913, machine-read]
+8. [D, M 1763, later, as the book's account of itself]
+9. [D as Nichols's statement of 1812, later; R, the researcher]
+10. Baker's account: "Mr. Baker all along took the minutes, though Mr. Shipley's name appeared
+11. Mr. Beauchamp, of Truro, 30 l." [D, the Society's own list of 1768, later, printed in D 1768]
+12. drawings were judged by men the *Gentleman's Magazine* names, William Hogarth among them. [D, GM, January 1756, later, relayed]
+13. On the printed List of 5 June 1760 ten of the eleven are found;
+14. [D, L60, later]
+15. and 1,099 l. for "Printing and Stationary". [D, D 1768, later, figures only]
+16. [D that it is said; web page, relayed]
+17. The number 25 is from Wood.
+18. marked "L.L.D. F.R.S." in the List of 1760,
+19. two peers who by Baker and by Wood paid ten guineas each.
+20. \| **Rules** \| *Industry:* absent. No rule
+21. \| **Tools** \| *Group:* absent. No device
+22. resolved to be printed (February 1755, by M).
+23. \| **Place** \| *Scene:* present.
+24. D, minute of 1754, as printed W 1913. D, the Society's list of 1768, later \|
+25. Later: judges named in 1756;
+26. Money: ten guineas "for Lord Shaftesbury", paid down by the two lords in Baker's sentence and sent by the Earl in Wood's.
+27. a thousand copies of the plan resolved to be "printed and dispersed" in February 1755,
+28. and 1,099 l. for "Printing and Stationary" in the account to 1766.
+29. Baker's account has Shipley come to London in 1752 and 1753 and talk of it to Baker. \|
+30. The advertisement of 1754 offers
+31. Nothing was found here that mattered and fits no row. One thing came near. By M's sentence
+32. the publishing is under Promotion; the forming is an outcome, told above.
 
-Listed: 47. Replacements that only removed text: 0. No longer in the chapter as applied: 0.
+Listed: 32. Replacements that only removed text: 7. No longer in the chapter as applied: 8.
+
+## Not checked: wording put in after the fact-check
+
+Each passage below replaced an earlier one after the last fact-check and still
+stands in the current chapter. No check covers it. Listed from
+`corrections-v5.json`, the replacements as they were applied.
+
+33. *Version 5 (2026-12-24). The Density cell was regraded from weak to present: the ruling of 2026-12-23 on Density (the README) counts a meeting on a fixed day that recurs without a fresh summons, and this cell had said the weekly meetings did not count. A cold read found the cell had been passed over when the ruling was applied. No reader has read this version. Version 4 (2026-12-23).
+34. \| **Density** \| *Scene:* present. Span: London
+35. The Society's meetings were weekly from 1 March 1755, by M's telling of 1763; by the ruling of 2026-12-23 a meeting on a fixed day counts. It is one later telling, and the two meetings of March 1754 that the chapter tells were each appointed for their day.
+
+Listed: 35. Replacements that only removed text: 7. No longer in the chapter as applied: 8.
 
 ## Not checked: wording put in after the fact-check
 
@@ -200,45 +196,22 @@ Each passage below replaced an earlier one after the last fact-check and still
 stands in the current chapter. No check covers it. Listed from
 `corrections-v3.json`, the replacements as they were applied.
 
-48. new
-49. new
-50. new
-51. new
-52. new
-53. new
-54. new
-55. new
-56. new
-57. new
-58. new
-59. new
-60. new
-61. new
-62. new
-63. new
-64. new
-65. new
-66. new
-67. new
-68. new
-69. new
-70. new
-71. new
-72. new
-73. new
-74. new
-75. new
-76. new
-77. new
-78. new
-79. new
-80. new
-81. new
-82. new
-83. new
-84. new
+36. *Version 3 (2026-12-22), made from draft 1 by cuts and source words after one fact-check, one cold read and one read-through.
+37. ## 22 March 1754
+38. the six more who made seventeen members
+39. The publishing
+40. On 19 February it was resolved
+41. the terms were not found.
+42. \| R, D 1768, machine-read, later \|
+43. \| D, as transcribed W 1913. R, M 1763. R, D 1768 \|
+44. On trade, the Proposals
+45. and the Society's Secretary in 1913.
+46. Baker's account has ten guineas each paid down "at another Meeting", with ten for Shaftesbury; Wood has the same sums at the second meeting.
+47. were is not said: in Baker's sentence
+48. M names no sums: "As the subscribers to this Society were at this time too few in number to raise the sum proposed to be given by the above advertisement, the lords Folkestone and Romney generously promised
+49. [R, the researcher's search of M, of W and of N]
 
-Listed: 84. Replacements that only removed text: 0. No longer in the chapter as applied: 0.
+Listed: 49. Replacements that only removed text: 29. No longer in the chapter as applied: 9.
 
 ## Not checked: wording put in after the fact-check
 
@@ -246,6 +219,6 @@ Each passage below replaced an earlier one after the last fact-check and still
 stands in the current chapter. No check covers it. Listed from
 `corrections-v4.json`, the replacements as they were applied.
 
-85. new
+50. \| **Tools** \| *Group:* absent. No device new or newly cheap is shown.
 
-Listed: 85. Replacements that only removed text: 0. No longer in the chapter as applied: 0.
+Listed: 50. Replacements that only removed text: 29. No longer in the chapter as applied: 9.

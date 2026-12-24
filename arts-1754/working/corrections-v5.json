@@ -1,0 +1,14 @@
+[
+ {
+  "old": "*Version 4 (2026-12-23).",
+  "new": "*Version 5 (2026-12-24). The Density cell was regraded from weak to present: the ruling of 2026-12-23 on Density (the README) counts a meeting on a fixed day that recurs without a fresh summons, and this cell had said the weekly meetings did not count. A cold read found the cell had been passed over when the ruling was applied. No reader has read this version. Version 4 (2026-12-23)."
+ },
+ {
+  "old": "| **Density** | *Scene:* weak. Span: London",
+  "new": "| **Density** | *Scene:* present. Span: London"
+ },
+ {
+  "old": "Every meeting told was appointed for a day, weekly from 1 March 1755, and does not count.",
+  "new": "The Society's meetings were weekly from 1 March 1755, by M's telling of 1763; by the ruling of 2026-12-23 a meeting on a fixed day counts. It is one later telling, and the two meetings of March 1754 that the chapter tells were each appointed for their day."
+ }
+]

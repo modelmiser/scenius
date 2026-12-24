@@ -166,7 +166,8 @@ The four questions of the third pass, answered by me from each chapter:
 | 1755 | yes, by attribution of 1807 and 1818 only | not known | not known ("Printed for" two booksellers; who paid not found) | no |
 | 1802 | yes | no | yes (later accounts) | yes |
 
-- **The difference between the two sheets is mostly the archive.** Every row
+- **The difference between the two sheets is mostly the archive.** ("Every
+  row" below is wrong; see the sixth pass.) Every row
   where 1802 is higher is a row filled from the letters of Horner, Jeffrey
   and Smith, which were kept and printed because the Review lasted and the
   men became known through it. For 1755 no letter, minute or account of the
@@ -209,6 +210,9 @@ row totals are now Density 18 present, 12 weak; Tools 11 present, 4 weak,
 15 absent. The counts in the passes above are as they stood on their dates.
 
 ## Fifth pass (2026-12-23): a group nothing came of that kept its papers
+
+*Several statements in this pass were corrected on 2026-12-24; see the
+sixth pass. It is left as written.*
 
 `fruitlands-1843`, the household at Harvard, Massachusetts, of June 1843 to
 January 1844, was put through the same pipeline to version 3 and set beside
@@ -264,7 +268,74 @@ group left little (1755) or much (1843). What differed at Fruitlands is in
 the particulars the cells hold (a loan for one year, a note, who did the
 work) and not in the grades.
 
-## What could be done next (none started)
+## Sixth pass (2026-12-24): corrections after review
+
+The book and an essay about it were read cold twice and put to a panel of
+four reviewers, three of them models of other makers. They found no wrong
+count. They found these, each checked by me against the files:
+
+- **Fourth pass, "Every row where 1802 is higher is a row filled from the
+  letters".** False. Outside resources in 1802 rests on accounts of 1846
+  and 1873, and Record partly on an outsider's printed notice. "Most rows"
+  is true. The same pass says "Rules and Record are present in both";
+  Record is strong in 1802. It also says Promotion is absent in both, but
+  for 1755 the newspapers were not opened, so that is not a record of the
+  time. And on one row, Tools, 1755 is the higher (weak against absent).
+- **Fifth pass, "bears out the fourth pass ... the thin sheet of 1755 was
+  the thin archive".** More than the pair shows. It shows that a failed
+  group with printed papers can fill a sheet. That is consistent with the
+  fourth pass and does not prove it.
+- **Fruitlands Density.** I raised it to strong at version 3. One cold
+  reader and three of the four panel seats found the written test not met:
+  one hand is tagged reconstructed, the fact-check passed the texts and
+  did not rule on what they show, and the cell did not say every hand is
+  inside. Returned to present at version 4. Fruitlands is now 1 strong, 11
+  present, 2 weak, 1 absent: higher than Brook Farm on four rows (Slack,
+  Filter, Record, Promotion), equal on eleven, lower on none.
+- **The other grades were disputed by the chapter's own cold reader,** and
+  the fifth pass named only Density. The reader thought Slack (weak) and
+  Record (present) too high, and Rules, Filter, Connectors and Terms
+  arguable downward; the read-through also said Filter may be weak. With
+  the two firm ones taken down, Fruitlands is higher on two rows (Filter,
+  Promotion) and lower on none. With every arguable one taken down, it is
+  higher on one (Promotion) and lower on two (Connectors, Terms). The
+  sheets are about level; "the fuller sheet" was too much.
+- **Stakes.** The fifth pass says Stakes "meets it narrowly". The cell as
+  it stands says one hand, because the second hand's sentence was cut from
+  the sheet at version 3 and not put into the history. Stakes is present
+  on one hand.
+- **Unlike spans.** Brook Farm's sheet covers April to the end of 1841.
+  Fruitlands's covers its whole life. Not said before.
+- **"What differed at Fruitlands".** One-sided. The two questions on terms
+  and the printer were put to the Fruitlands researcher only. Brook Farm's
+  chapter shows the community on the farm from April and buying only in
+  October, on mortgage. The particulars are not shown to be differences.
+  The household also ended in January 1844, before the buildings' term ran
+  out.
+- **"Crops and hunger as the cause only in later tellings".** The chapter
+  does not carry this; its sentence was faulted by the fact-check and cut.
+  A line of the time on crops stands in the chapter. Withdrawn from the
+  conclusion.
+- **The four questions for Fruitlands** were answered by me, not by a
+  separate reader as in the third pass, and "someone else's press: yes"
+  where who paid was not found is "not known" by the third pass's wording.
+- **Blinding.** No file records what each researcher was told. The rule
+  says the researcher is not told the group's role. Both knew the group
+  had ended. The second researcher read a method page that mentions
+  comparison groups in general.
+- **`arts-1754` Density** had been passed over when the ruling of
+  2026-12-23 was applied: its cell said weekly meetings on a fixed day did
+  not count. Regraded to present at version 5. The thirty are now 250
+  present, 140 weak, 42 absent, 18 strong; Density is present in 19 and
+  weak in 11.
+- **Rulings I made that were marked for the owner and not recorded:**
+  Filter kept at present; the music teacher kept inside; "One event
+  passes" kept in the Luck note. Now listed in `public/OPEN.md`.
+- **`tools/build_checked.py`** misread the newer corrections files, so
+  twelve chapters' "Not checked" lists printed the word "new" for every
+  entry. Fixed and rebuilt.
+
+## What was done next, by date
 
 - Done 2026-12-22: the five early chapters graded for comparison, and the
   six varying rows read (second pass, above).

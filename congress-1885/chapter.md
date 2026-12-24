@@ -510,8 +510,7 @@ passages of the time reach us inside the organisers' own book.
 
 This is `working/chapter-v5.md` with its opening notes moved here and "the
 README" written as "the method page" (`METHOD.md`); nothing else differs.
-`CHECKED.md` cites the line numbers of that file. The notes, newest first
-("whose header follows" means the next note below):
+`CHECKED.md` cites the line numbers of that file. The notes, newest first:
 
 *Version 5 (2026-12-21): the occasion is named as the three days the chapter
 tells, by the ruling on occasions in the project's method page. Version 4 changed one

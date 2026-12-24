@@ -41,7 +41,10 @@ playing, a song, a machine, a theory.
   standing occasion" and counts. A meeting called for a purpose, by summons
   or by invitation, is arranged and does not count. Applied to the two cells
   that had called a fixed monthly meeting arranged (`lunar-1781`, to
-  present; `prb-1849`, reason corrected, grade kept).
+  present; `prb-1849`, reason corrected, grade kept), and on 2026-12-24 to a
+  third that had been passed over (`arts-1754`, weekly meetings, to
+  present). Both rulings of this date were made by the model under the
+  owner's leave to decide.
 - Ruled 2026-12-23, on Tools. The grade goes by the row's words "new or
   newly affordable". An older means of copying that the group used to
   multiply its work is entered in the cell and does not earn a grade. So
@@ -638,4 +641,4 @@ of the time that was opened names a writer, so the inside is "the authors",
 unnamed, with six men by attribution of 1807 and 1818 only. Version 3: no row
 strong; Rules and Record present; nine weak; Connectors, Outside resources,
 Terms, Promotion absent.
- A second, `fruitlands-1843` (Fruitlands, 1843-44), was set beside `brookfarm-1841` on 2026-12-23; see `compare/FINDINGS.md`, fifth pass.
+ A second, `fruitlands-1843` (Fruitlands, 1843-44), was set beside `brookfarm-1841` on 2026-12-23; see `compare/FINDINGS.md`, fifth and sixth passes. Its occasion shows five men at talk and not the household; its Density was raised to strong at version 3 and returned to present at version 4 after review.

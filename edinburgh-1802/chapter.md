@@ -555,8 +555,7 @@ not match.
 
 This is `working/chapter-v6.md` with its opening notes moved here and "the
 README" written as "the method page" (`METHOD.md`); nothing else differs.
-`CHECKED.md` cites the line numbers of that file. The notes, newest first
-("whose header follows" means the next note below):
+`CHECKED.md` cites the line numbers of that file. The notes, newest first:
 
 *Version 6 (2026-12-17). The owner refounded this chapter on the first number;
 versions 1 to 3 were built on the consultations of the late winter and are

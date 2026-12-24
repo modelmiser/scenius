@@ -134,117 +134,68 @@ Each passage below replaced an earlier one after the last fact-check and still
 stands in the current chapter. No check covers it. Listed from
 `corrections-v2.json`, the replacements as they were applied.
 
-1. new
-2. new
-3. new
-4. new
-5. new
-6. new
-7. new
-8. new
-9. new
-10. new
-11. new
-12. new
-13. new
-14. new
-15. new
-16. new
-17. new
-18. new
-19. new
-20. new
-21. new
-22. new
-23. new
-24. new
-25. new
-26. new
-27. new
-28. new
-29. new
-30. new
-31. new
-32. new
-33. new
-34. new
-35. new
-36. new
-37. new
-38. new
-39. new
-40. new
-41. new
-42. new
-43. new
-44. new
-45. new
-46. new
-47. new
-48. new
-49. new
-50. new
-51. new
-52. new
-53. new
-54. new
-55. new
-56. new
-57. new
-58. new
-59. new
-60. new
-61. new
-62. new
-63. new
-64. new
-65. new
-66. new
-67. new
-68. new
-69. new
-70. new
-71. new
-72. new
-73. new
-74. new
-75. new
-76. new
-77. new
-78. new
-79. new
-80. new
-81. new
-82. new
-83. new
-84. new
-85. new
-86. new
-87. new
-88. new
-89. new
-90. new
-91. new
-92. new
-93. new
-94. new
-95. new
-96. new
-97. new
-98. new
-99. new
-100. new
-101. new
-102. new
-103. new
-104. new
-105. new
-106. new
-107. new
-108. new
-109. new
+1. the fullest account of rooms that the researcher
+2. That record has faults. No text
+3. [R, his preface dated 18 October 1905, after the span; researcher's translation from the German] Bahr is named on the journal's masthead as its literary adviser, and both men wrote in the journal. [D]
+4. from which, by Bahr, the "young" withdrew in protest. It is told
+5. dated January 1898. [D] By the researcher's count, which the fact-checker's count agrees with, it has 49 names,
+6. [R, two counts of the page] At Vienna
+7. A second list
+8. of its head: "and in the end they have now again elected Herr Felix, this varnisher of financial femininities, as head!" [D, article headed December 1896, the month before the span, as he reprinted it in 1900; tr.]
+9. In December 1896 Bahr proposed
+10. [D, Bahr, December 1896, the month before the span]
+11. Hevesi, a critic of 53, printed the news. [R for his age, the fact-checker's arithmetic]
+12. without corporate and material considerations, as it were
+13. [D, the group's words as Hevesi quotes them, 27 March 1897; tr., with "corporate" as the fact-checker corrected it]
+14. He named Klimt among those already joined; he said
+15. group's journal: "On 3 April
+16. to seek art." [R, piece marked "Ver Sacrum", April 1899, after the span, as he reprinted it in 1906; tr.]
+17. Hevesi has nineteen leaving, against 300. [D, Hevesi, 30 May 1897] The
+18. by the researcher's count, Klimt, Olbrich, Moser and Moll among them. The letter
+19. not retroactive: "The members
+20. another similar corporation." The next sentence leaves private exhibitions free. [D; tr.]
+21. The number prints the list of members, part of the statutes and rules of procedure. The seat
+22. corresponding members, and "MEMBERS ARE APPOINTED." By the rules of procedure the jury
+23. Works the working committee had asked for, and corresponding members' works, were to go in without the jury.
+24. The Vereinigung states that it intends to use the net profit of its exhibitions, less a third for a reserve, to buy works shown in them for a public gallery in Vienna.
+25. Its unsigned editorial passes the break by:
+26. Three printed things carry the chapter: the January 1898 number of *Ver Sacrum*, Bahr's book *Secession* of 1900, and Hevesi's book *Acht Jahre Sezession*, published in Vienna in 1906 with a preface dated 18 October 1905. He says most of it
+27. [R, preface of 1905, after the span; tr.] The exhibition's own catalogue
+28. It says: "Tomorrow the Secession opens its first exhibition in the Gartenbaugesellschaft. The suspense is great, among friend and foe." [D, article dated 25 March 1898 as he reprinted it in 1906; tr.]
+29. he wrote: "On 25 March the Vereinigung bildender Künstler Österreichs opened its first exhibition in the building of the Gartenbaugesellschaft." [D, Hevesi, "Ver Sacrum", May 1898; tr.] Both days are Hevesi's.
+30. On the same page: "There has
+31. Earlier in the piece: "A miracle!
+32. **The cost of the show.** The only figures
+33. net profit." [R, Hevesi, "Ver Sacrum", April 1899, one account after the span; tr.]
+34. From before the span there is Hevesi's memory of the tavern table. [R]
+35. give donors a standing: "The Vereinigung consists of founder-donors and members." [D; tr.]
+36. paid back to the backers. [R, Hevesi, "Ver Sacrum", April 1899, after the span]
+37. Seventy have grown". [D,
+38. He reckoned
+39. only seven." [D, article dated 22 June 1905 as he reprinted it in 1906; tr.]
+40. [R, a search summary of a present-day page, which was not opened]
+41. and, among the texts opened, name 3 April first in 1899.
+42. and how often and where the members met.
+43. *Scene:* present. Effect shown in one case, on Hevesi alone. The censorship: the poster was altered, with his own doubt of 1906. The city's
+44. \| D, Hevesi 25 March 1898 and 27 March 1897; R, his footnote of 1906 \|
+45. *Group:* absent. Nothing in the history shows that any equipment was new or newly cheap, or that it changed what could be made. \| not found \|
+46. *Scene:* weak. Span: Vienna; by the count 24 of the 49 ordinary members on the list were at other towns. Until May 1897 the nineteen belonged to one society, the Genossenschaft, by Hevesi. The one meeting known, of 2 December 1897, was arranged. The tavern table and the inn are a memory of 1905 about years before the span. Nothing from the span on meeting without arranging to was found. \| D, Hevesi 30 May 1897; D, the list, R for the count; R, Hevesi 1905 \|
+47. *Person:* present. No member's own words were found. In a friend's words: the public censure of the nineteen; a sale
+48. the group's own journal; Hevesi's articles
+49. The letter of resignation is known here from a caption.
+50. \| D, Hevesi 27 March 1897 and 25 March 1898; R, Hevesi April 1899, after the span, for the sums; D, the journal \|
+51. In the group's printed statutes: exhibitions free of the character of a market; a stated intention to use net profit, less a third, to buy works for a public gallery; members
+52. in its own journal in January 1898, where "Secession" heads Bahr's signed piece; both were before the public. Telling: the group's appeal of March 1897, as a friend quotes it, tells of a band of younger artists founding the Vereinigung; the unsigned editorial of January 1898 speaks of "a decisive step" and declines to tell it, in public.
+53. R for the count \|
+54. By the weeks of the first exhibition the group had, from outside by the ruling, a building plot
+55. the only sums are one friend's. [D, Hevesi, 11 November 1898; R, "Ver Sacrum", April 1899, after the span] What the journal's makers put in, by that friend, was unpaid work and their own gifts.
+56. [D, Hevesi, 15 February 1898]
+57. market, stated an intention to use profit to buy works for a public gallery, and from
+58. and, among the texts opened, 3 April is first met in 1899.
+59. both critics say it had not meant to, and the break in Hevesi's telling followed a censure.
+60. **Unpaid work.** By Hevesi
 
-Listed: 109. Replacements that only removed text: 0. No longer in the chapter as applied: 0.
+Listed: 60. Replacements that only removed text: 43. No longer in the chapter as applied: 6.
 
 ## Not checked: wording put in after the fact-check
 
@@ -252,35 +203,27 @@ Each passage below replaced an earlier one after the last fact-check and still
 stands in the current chapter. No check covers it. Listed from
 `corrections-v3.json`, the replacements as they were applied.
 
-110. new
-111. new
-112. new
-113. new
-114. new
-115. new
-116. new
-117. new
-118. new
-119. new
-120. new
-121. new
-122. new
-123. new
-124. new
-125. new
-126. new
-127. new
-128. new
-129. new
-130. new
-131. new
-132. new
-133. new
-134. new
-135. new
-136. new
+61. *Version 3 (2026-12-19), made from version 2 by cuts and by restoring sentences the fact-check passed, after one read-through.
+62. Moll, Alt and others
+63. lay ready. [D, Hevesi, 27 March 1897; tr.] Moser, Olbrich, Hoffmann and Roller are not named in the article, whose list ends with "and others". [D]
+64. Who obtained the loans was not found.
+65. for the pictures lent the carrier was not found.
+66. Vienna, with ordinary members
+67. D, Hevesi 25 March 1898 \|
+68. By Hevesi the journal's makers worked on it for nothing, and the artists who took part in the house worked for nothing. [D, Hevesi, 15 February and 11 November 1898] No payment
+69. it has come to only seven." [D, article dated 22 June 1905 as he reprinted it in 1906; tr.] Who kept the building, and what became of the body after 1905, was not gathered.
+70. and the Academy. [D, Hevesi, article dated 30 May 1897 as he reprinted
+71. There was a public censure, which he
+72. that of 2 December 1897. [D] From before the span
+73. [D, Hevesi, 27 March 1897; R, "Ver Sacrum", April 1899, after the span] They name
+74. the meeting of the Genossenschaft in May 1897, from which
+75. another society's rooms; cartoons by a French painter and pictures
+76. the readers of the *Fremden-Blatt*
+77. - The founding: its day, its place, who was there, and who the nineteen were. - The day of the general meeting in May 1897, the wording of the censure, and the vote. The Künstlerhaus's files were not opened.
+78. \| **Own account** \| *Group:* weak.
+79. conditions and tenure unknown. Rooms: the Gartenbaugesellschaft's building for the first exhibition; terms not found. Money:
 
-Listed: 136. Replacements that only removed text: 0. No longer in the chapter as applied: 0.
+Listed: 79. Replacements that only removed text: 50. No longer in the chapter as applied: 7.
 
 ## Not checked: wording put in after the fact-check
 
@@ -288,7 +231,7 @@ Each passage below replaced an earlier one after the last fact-check and still
 stands in the current chapter. No check covers it. Listed from
 `corrections-v4.json`, the replacements as they were applied.
 
-137. new
-138. new
+80. \| **Incumbent** \| *Scene:* strong.
+81. Incumbent alone is strong, on two critics' hands. Every text that was opened is the group's own or a friend's,
 
-Listed: 138. Replacements that only removed text: 0. No longer in the chapter as applied: 0.
+Listed: 81. Replacements that only removed text: 50. No longer in the chapter as applied: 7.

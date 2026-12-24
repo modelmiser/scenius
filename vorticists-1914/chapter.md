@@ -580,8 +580,7 @@ the house a director and an address. The word is in "Blast", dated 20 June.
 
 This is `working/chapter-v3.md` with its opening notes moved here and "the
 README" written as "the method page" (`METHOD.md`); nothing else differs.
-`CHECKED.md` cites the line numbers of that file. The notes, newest first
-("whose header follows" means the next note below):
+`CHECKED.md` cites the line numbers of that file. The notes, newest first:
 
 *Version 3 (2026-12-17). Draft 1 after its one fact-check (`factcheck.md`) and
 one cold read (`review.md`), corrected by cutting: where the fact-check

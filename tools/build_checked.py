@@ -107,7 +107,8 @@ for folder, (title, checks) in CH.items():
               'Each passage below replaced an earlier one after the last fact-check and still',
               'stands in the current chapter. No check covers it. Listed from',
               f'`{os.path.basename(cj)}`, the replacements as they were applied.', '']
-        for _, newt in json.load(open(cj)):
+        for ent in json.load(open(cj)):
+            newt = ent['new'] if isinstance(ent, dict) else ent[1]
             if not norm(newt): n_del += 1
             elif norm(newt) in curtext: n_un += 1; o.append(f'{n_un}. ' + re.sub(r'\s+', ' ', newt).strip().replace('|', '\\|'))
             else: n_un_gone += 1

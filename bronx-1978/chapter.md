@@ -555,8 +555,7 @@ two ways in his own later accounts.
 
 This is `working/chapter-v6.md` with its opening notes moved here and "the
 README" written as "the method page" (`METHOD.md`); nothing else differs.
-`CHECKED.md` cites the line numbers of that file. The notes, newest first
-("whose header follows" means the next note below):
+`CHECKED.md` cites the line numbers of that file. The notes, newest first:
 
 *Version 6 (2026-12-17). On the owner's decision that the method page's wording for
 the Slack row holds in every chapter, what members' families gave or lent was

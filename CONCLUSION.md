@@ -8,7 +8,7 @@ and the grades are in [compare/grades.md](compare/grades.md).
 
 ## Most rows hardly vary
 
-Of 450 cells, 249 are graded present, 141 weak, 42 absent and 18 strong.
+Of 450 cells, 250 are graded present, 140 weak, 42 absent and 18 strong.
 Place is present in 29 chapters of 30. Connectors is present or strong in
 25, Filter in 24. Shelter is weak in 23 and never strong. Eight rows are
 never absent. A row that nearly every scene has, at least weakly, cannot
@@ -22,9 +22,11 @@ of those five were graded before the test for strong was written. The test
 asks for two independent texts of the time read on the page. For scenes
 before 1900 those pages are scanned and free to read; for many later ones
 they are in copyright or behind a paywall. That does not explain
-everything: the chapters of 1914, 1916 and 1924 have no strong cell. But
-the grade at least partly measures access to the record, and the test was
-not applied evenly across the chapters ([OPEN.md](OPEN.md)).
+everything: the chapters of 1914, 1916 and 1924 have no strong cell. The grade may partly measure access to the record. It may as well measure
+when a chapter was written: the test was in the writers' briefs only from
+the ninth chapter written, the chapters were not written in order of date,
+and the test was not applied evenly afterward ([OPEN.md](OPEN.md)). The
+counts cannot tell these apart.
 
 ## Why the other rows vary
 
@@ -78,8 +80,8 @@ reader's, and the readers marked about fifteen of the 120 as close calls.
 ## A group nothing came of
 
 All thirty were chosen because something came of them. A condition found
-in thirty famous groups may be as common in groups that left nothing, so
-two such groups were put through the same steps. The first was the *Edinburgh Review* of
+in thirty famous groups may be as common in groups that left nothing, so two such groups were put through the same steps, the second with two
+questions added. The first was the *Edinburgh Review* of
 1755, which stopped after two numbers, set beside the *Edinburgh Review* of
 1802, which ran until 1929.
 
@@ -88,13 +90,16 @@ two such groups were put through the same steps. The first was the *Edinburgh Re
 | 1755 | 0 | 2 | 9 | 4 |
 | 1802 | 3 | 7 | 3 | 2 |
 
-The difference is mostly the archive. Every row where 1802 is higher is
-filled from the letters of three of its founders, kept and printed because
-the Review lasted and made them known. For 1755 no letter, minute or
+The difference is mostly the record each left. Most rows where 1802 is
+higher are filled from the letters of three of its founders, which were
+printed after the Review had lasted and the men were known. Not all: its
+Outside resources rests on accounts of 1846 and 1873, and its Record partly
+on an outsider's printed notice. On one row, Tools, 1755 is the higher, on
+its preface's word that the Scottish press was lately improved. For 1755 no letter, minute or
 account of the makers was found, and no text of the time that was opened
 names one of them. Where both have a record of the time, the two sheets
-mostly agree: Rules is present in both, Promotion absent in both, Slack
-and Own account weak in both. No text of the time says why the first Review stopped.
+mostly agree: Rules is present in both, and Slack and Own account are weak
+in both. No text of the time says why the first Review stopped.
 
 One difference is on the page in both. The Review of 1755 bound itself to
 notice every book published in Scotland, and a letter in its own second
@@ -104,53 +109,81 @@ a plan the makers set themselves.
 ## A second group nothing came of, with its papers
 
 The first pair left a doubt: was the thin sheet of 1755 the group or its
-archive? A second pair was chosen to test it, and named before the
-research. Fruitlands was a household of about a dozen on a Massachusetts
-farm that lasted seven months in 1843. Its members' letters and diaries
-are in print. It was set beside Brook Farm, a community of the same years
-and the same circle that lasted six.
+record? A second pair was chosen to test it, and named before the research.
+Fruitlands was a household of about a dozen on a Massachusetts farm, from
+June 1843 to January 1844. Its members' letters and diaries are in print.
+It was set beside Brook Farm, a community of the same years and the same
+circle that went on for some years after.
 
 | | Strong | Present | Weak | Absent |
 |---|---|---|---|---|
-| Fruitlands 1843 | 2 | 10 | 2 | 1 |
+| Fruitlands 1843 | 1 | 11 | 2 | 1 |
 | Brook Farm 1841 | 0 | 10 | 3 | 2 |
 
-The failed group's sheet is the fuller one. It is higher on five rows,
-equal on ten and lower on none. With papers in hand, a group nothing came
-of grades like the groups something came of, so the thin sheet of 1755 was
-the thin archive.
+As graded, the failed group's sheet is higher on four rows (Slack, Filter,
+Record and Promotion), equal on eleven and lower on none. The chapter's own cold reader disputed that. It thought two grades too
+high (Slack, which it would write weak, and Record, present) and four
+arguable downward (Rules, Filter, Connectors and Terms). With the two firm
+ones taken down, Fruitlands is higher on two rows and lower on none. With
+every arguable one taken down as well, it is higher on one row and lower
+on two. So the two sheets are about level, and which is the fuller turns
+on calls a reader could make either way.
 
-Two cautions go with the table. One of the two strong grades was raised at
-the last reading, on a reader's finding that the test was met; with it
-held, the counts are 1, 11, 2 and 1, and the point stands. And nearly every
-text of the time is one founder's, printed with cuts sixty years later.
+That shows one thing: a failed group whose papers were printed can fill a
+sheet about as well as its lasting twin. It is consistent with the thin sheet of 1755 being a thin record. It
+does not prove it. The two failed groups are of different kinds, a magazine
+and a household under one roof, and nobody has seen what 1755 would grade
+with its makers' papers in hand.
 
-What did differ at Fruitlands is in the particulars. The land was bought
-with one founder's savings. The buildings were lent for one year. Part of
-the price was a note that another man signed and then declined to pay when
-it fell due in the first autumn. The sheet enters these under Rules and
-Outside resources as "present", the same word Brook Farm has. Texts written
-before the end speak of persons, the family and the debt; failed crops and
-hunger as the cause were found only in later tellings. The chapter adopts
-no cause.
+The pair has limits that the table does not show.
+
+- **The grader knew the outcome.** The same hand ruled who was inside and
+  set the grades. The ruling counts inside three people beyond the ten of
+  the group's own letter, one of them a visitor of fifteen days, and the
+  Slack grade and the occasion itself rest partly on that visitor.
+- **The two sheets cover unlike spans.** Brook Farm's covers April to the
+  end of 1841, the first months of a community that went on for years.
+  Fruitlands's covers its whole life, the ending included.
+- **The pair is matched on field, years and circle only,** not on size or
+  on how long each lasted.
+- **Nearly every text of the time is one founder's.** His letters to
+  England come through a typescript of about 1907, printed with cuts.
+- **One grade was raised and put back.** Density was raised to strong at
+  the last reading and returned to present after review on 2026-12-24.
+
+The Fruitlands chapter records particulars that a grade does not show. By
+one founder's letters, the land was bought with his savings, the buildings
+were lent for a year, and part of the price was a note that another man
+also signed and declined to pay when the first instalment fell due in
+November 1843. These were found because the researcher was asked on what
+terms the place was held. Brook Farm's researcher was not asked, and its
+chapter has counterparts all the same: the community was on its farm from
+April 1841 and bought it only in October, on mortgage. So these are not
+shown to be differences between the two. The household also broke up
+before the year's loan of the buildings had run. The chapter adopts no
+cause.
 
 ## What follows
 
 - **The sheet records; it does not explain.** It is a fair way to set out
   what is known of one scene. Its grades cannot be added up across scenes,
-  because they move with the archive, the field and the wording.
-- **The grades do not separate a group that lasted from one that did
-  not,** whether the failed group left little (1755) or much (1843). Two
-  pairs cannot carry a rule, but they point the same way.
-- **What separates them, if anything does, is in the particulars a cell
-  holds:** the terms of a loan, a debt and its date, who did the work. A
-  comparison of those would need them asked of every chapter.
+  because they move with the record, the field and the wording.
+- **In two pairs, the failed group did not grade lower for a reason that
+  could be told apart from its record.** In the first pair the failed
+  sheet is thinner, and most of that is what each group left behind. In the second the two are about level. Two pairs, unmatched in size and span and
+  graded by one hand that knew the outcomes, cannot carry a rule.
+- **Particulars may tell more than grades.** The terms of a loan, a debt
+  and its date, who did the work: a cell holds these and a grade does not.
+  Whether they separate anything is untested; they were asked of one
+  chapter.
 - **Two questions were never asked.** On what terms was the room held, and
   who paid the printer? In eleven and twelve chapters the answer is not
   known, because the research did not look.
 - **What is left is modest.** Most of these people did not need the new
-  work to pay them. That is one thing, weakly shown, and not tested against
-  failure.
+  work to pay them. The two failed groups do not settle whether that is
+  special to groups something came of: the men of 1755 had other livings by
+  later attribution, and at Fruitlands, as at Brook Farm, the answer was
+  no.
 
 The thirty histories stand apart from this result. Each tells one occasion
 from its record, marks what is documented and what is not, and says what

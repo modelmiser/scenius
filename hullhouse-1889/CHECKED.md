@@ -109,71 +109,38 @@ Each passage below replaced an earlier one after the last fact-check and still
 stands in the current chapter. No check covers it. Listed from
 `corrections-v2.json`, the replacements as they were applied.
 
-1. new
-2. new
-3. new
-4. new
-5. new
-6. new
-7. new
-8. new
-9. new
-10. new
-11. new
-12. new
-13. new
-14. new
-15. new
-16. new
-17. new
-18. new
-19. new
-20. new
-21. new
-22. new
-23. new
-24. new
-25. new
-26. new
-27. new
-28. new
-29. new
-30. new
-31. new
-32. new
-33. new
-34. new
-35. new
-36. new
-37. new
-38. new
-39. new
-40. new
-41. new
-42. new
-43. new
-44. new
-45. new
-46. new
-47. new
-48. new
-49. new
-50. new
-51. new
-52. new
-53. new
-54. new
-55. new
-56. new
-57. new
-58. new
-59. new
-60. new
-61. new
-62. new
-63. new
+1. Starr 30. [R, web pages]
+2. This occasion was chosen because the chapter's question is how the group formed and what it was given, and only the founding carries that in full. The runner-up
+3. The first night is known only from the memoir, written twenty-one years later. Every neighbour's remark is reported by a resident or a writer on the house.
+4. The list has eighteen names, five of them marked as no longer in residence, by a count made for this chapter. [R]
+5. W. T. Stead, who spoke at the house, wrote
+6. [D, an outsider's; printed after the scene's span]
+7. This is Addams's memory
+8. Of the early days the memoir has a reading club led by Starr, a first guest who stayed a month, an old lady who came for ten days and called herself the "first resident", and a young woman
+9. in the spring of 1890 by an English working-man. It has met weekly since, save during the months of summer. At eight o'clock every Wednesday evening the secretary calls to order from forty to one hundred people."
+10. The Chicago Woman's Club's
+11. By the pamphlet: "The expenses of the residents are defrayed by themselves on the plan of a co-operative club under the direction of a house committee. A limited number of fellowships has been established, one of them by the Chicago branch of the Inter-Collegiate Alumni Association."
+12. organization "extremely informal"
+13. [R]
+14. [R, memoir] Addams named her in *The Forum* of November 1892: "In the instance of Hull House, rent is also largely eliminated through the courtesy of Miss Culver, the owner."
+15. The memoir says:
+16. [R, memoir, machine-read]
+17. rent free until 1920." [D, the house's; after the scene's span]
+18. in 1898: "During
+19. more ample quarters." [D, the house's, machine-read; after the scene's span]
+20. What led charity and mission work in Chicago was not gathered. \|
+21. \| **Shelter** \| *Group:* weak.
+22. Effect on the house not shown: "factory legislation unenforced" in the ward (1892). \|
+23. are not counted. \| D, the house's (1894). D, Addams's (1892) \|
+24. The pamphlet calls the organization "extremely informal". \| D, the house's, part machine-read (1894) \|
+25. Leila G. Bedell, to a Boston paper (1889)
+26. Stead's book, 1894, after the span, most of which
+27. \| D, Addams's \|
+28. The texts: Addams's and the pamphlet, one hand; Miller's, whose article does not say what her tie to the house was. \|
+29. mind and soul" (told 1894). \|
+30. The memoir's finding
 
-Listed: 63. Replacements that only removed text: 0. No longer in the chapter as applied: 0.
+Listed: 30. Replacements that only removed text: 25. No longer in the chapter as applied: 8.
 
 ## Not checked: wording put in after the fact-check
 
@@ -181,31 +148,24 @@ Each passage below replaced an earlier one after the last fact-check and still
 stands in the current chapter. No check covers it. Listed from
 `corrections-v3.json`, the replacements as they were applied.
 
-64. new
-65. new
-66. new
-67. new
-68. new
-69. new
-70. new
-71. new
-72. new
-73. new
-74. new
-75. new
-76. new
-77. new
-78. new
-79. new
-80. new
-81. new
-82. new
-83. new
-84. new
-85. new
-86. new
-87. new
-88. new
-89. new
+31. *Version 3 (2026-12-20), made from version 2 by cuts, source words and a few joining words, after one read-through.
+32. Leila G. Bedell headed it
+33. rent "largely eliminated through the courtesy of Miss Culver, the owner" (Addams, 1892);
+34. D, Addams's, part machine-read (1892) \|
+35. D, the house's (1894). D, an outsider's, machine-read, for Stead.
+36. a ward book.
+37. Social Science Club:
+38. The term of years is stated once in a text of the time, and after the scene's span:
+39. Two texts, one of them after the span, on two different stakes;
+40. except as others reported it
+41. how a resident was admitted is Filter.
+42. *Scene:* absent. No equipment shown to be new or to have changed the work was found.
+43. named as Mrs. Kelley by Stead in 1894, after the span,
+44. Money from unnamed "generous friends" (1894). A fellowship "by the Chicago branch of the Inter-Collegiate Alumni Association" (1894).
+45. They objected to the word philanthropic for the house as a whole; the teaching was unpaid.
+46. **Luck, kept outside the sheet.** No event was found that no row explains and that is shown to have changed the outcome. The memoir's finding
+47. Of men: "During
+48. Of the coffee house:
+49. D, Addams's, machine-read (1892). D, an outsider's (1894) \|
 
-Listed: 89. Replacements that only removed text: 0. No longer in the chapter as applied: 0.
+Listed: 49. Replacements that only removed text: 32. No longer in the chapter as applied: 8.

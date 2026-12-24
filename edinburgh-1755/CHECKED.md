@@ -83,83 +83,56 @@ Each passage below replaced an earlier one after the last fact-check and still
 stands in the current chapter. No check covers it. Listed from
 `corrections-v2.json`, the replacements as they were applied.
 
-1. new
-2. new
-3. new
-4. new
-5. new
-6. new
-7. new
-8. new
-9. new
-10. new
-11. new
-12. new
-13. new
-14. new
-15. new
-16. new
-17. new
-18. new
-19. new
-20. new
-21. new
-22. new
-23. new
-24. new
-25. new
-26. new
-27. new
-28. new
-29. new
-30. new
-31. new
-32. new
-33. new
-34. new
-35. new
-36. new
-37. new
-38. new
-39. new
-40. new
-41. new
-42. new
-43. new
-44. new
-45. new
-46. new
-47. new
-48. new
-49. new
-50. new
-51. new
-52. new
-53. new
-54. new
-55. new
-56. new
-57. new
-58. new
-59. new
-60. new
-61. new
-62. new
-63. new
-64. new
-65. new
-66. new
-67. new
-68. new
-69. new
-70. new
-71. new
-72. new
-73. new
-74. new
-75. new
+1. the appearance of Number I, 26 August 1755
+2. SM is the Scots Magazine of 1755-56; where it is not marked "page" it was read only through a fetch tool as clauses of about 120 characters, not seen on a page and not quoted to the end of the sentence, and is marked "(clause, by fetch)"; so are MK
+3. RAE is Rae, 1895, machine-read unless marked "page".
+4. The record of the time that was opened is the two unsigned numbers and some pages of the Scots Magazine.
+5. A second number covers "From JULY 1755 to JANUARY 1756." [D, ER1, ER2, page]
+6. no text of the time that was opened names a writer.
+7. Matter from after May 1756 is named as later wherever a cell uses it. Matter
+8. Outside: G. Hamilton and J. Balfour, the booksellers
+9. It names none of them. [D, ER1, page] The Scots Magazine, reprinting the preface, added a note of its own: "A Monthly Review, a work of the same nature with this, is published at London, which began with that for May 1749." [D, SM Aug 1755, p. 377, page]
+10. For Number II the price that was found is in the Scots Magazine's list.
+11. [R, a list of 1759, after the span, in STW, a print of 1802, page; one name machine-read]
+12. The parties in it are described in the reprint's preface of 1818:
+13. Alexander Fraser Tytler, Lord Woodhouselee, wrote
+14. .
+15. Who the six were, by attribution throughout, with ages in 1755 by the researcher's arithmetic:
+16. [R, DNB, (clause, by fetch)]
+17. - Adam Smith: "Adam Smith, Professor of Ethics at Glasgow." on the list of 1759. [R, the list of 1759, after the span, STW, page]
+18. "James Russell (afterwards Professor of Natural Philosophy)." [R, the list of 1759, after the span, as printed in STW, page]
+19. Eighteen pages of the two numbers were read on images of a Cambridge copy and the rest in the reprint of 1818. Five pages of the Scots Magazine were read on images; the rest of it, and Mackenzie, Burton and the DNB, only as clauses returned by a fetch tool.
+20. No letter of 1755-56 by one of the six or by Hume that names the Review was found in what was opened.
+21. ## The occasion: Number I, 26 August 1755
+22. The Scots Magazine for August 1755 gives the day, 26 August, and lists the number among new books at Edinburgh: "To be published every six months. No. 1. From January 1. to July 1. 1755. 1 s. Hamilton & Balfour." [D, SM Aug 1755, pp. 375 and 416, page] Tytler in 1807 and Rae in 1895 say July. [R]
+23. One notice is of a pamphlet against Hume and an author it calls "Sopho". The Review
+24. Another is of "The History of the Rebellion
+25. [D, ER1 as reprinted 1818]
+26. "They kept the secret of their Review from Mr. Hume, the most intimate friend of some of them. They forbore to notice his History of the Stuarts, of which the first volume appeared at Edinburgh two months before the publication of the Review; though it is little to say that it was the most remarkable work which ever issued from the Scottish press." [R, R18 1818, page]
+27. In September 1755 the Scots Magazine reprinted more from the Review: its article on a book by Hutcheson, and a contents line names another on a collection of poems. [D, SM Sept 1755, (clause, by fetch)]
+28. Its last leaf carries proposals for another work, "Printed for John Knapton in Ludgate-Street", which name
+29. It censures more sermons, among them two by "Thomas Boston Minister at Oxnam". [D, ER2, machine-read] It also looks ahead.
+30. lists a pamphlet, "A View of the Edinburgh Review", and after it
+31. By the ruling the booksellers are outside. Number I
+32. [R]
+33. Number II and the Scots Magazine for March, half of April, and May 1756 were searched; the numbers from June 1756 were not.
+34. does not mention it, by a search of its machine-read text. [R]
+35. Why it stopped is told by later writers, and this chapter adopts none.
+36. - The day Number II came out.
+37. \| The appearance of Number I, 26 August 1755, and the scene to May 1756 \|
+38. \| **Slack** \| *Scene:* weak. By attribution of 1807 and 1818 only: three ministers, an advocate and a professor, each with a calling apart from the Review. \| R. D, ER1, page, only for Robertson's post \|
+39. \| **Filter** \| *Group:* weak. Number II says letters were received and room found for one. Number I praises a sermon by a man later named among its writers. Who chose the books and wrote the judgments no text of the time says; the reprint of 1818 says only that a task "was allotted". \| D, ER1 as reprinted 1818 and ER2, page. R, R18 1818 \|
+40. \| **Stakes** \| *Scene:* weak. The preface names an aim, honour to the country, and no gain or loss of the authors' own. What they stood to lose is said only by tellers of 1807 and 1818. \| D, ER1, page. R, TYT 1807 and R18 1818 \|
+41. \| **Place** \| *Scene:* weak. Published at Edinburgh. Where the parts were written is by attribution of 1807 and 1818 only: Edinburgh, Gladsmuir, Glasgow. \| D, ER1, page. R for the three places \|
+42. \| **Outside resources** \| *Scene:* absent. The number was "Printed for" two booksellers, outside by the ruling. Who paid for paper and print was not found, and no money, room or goods from any outside party is shown. \| D, ER1, page \|
+43. Nothing was found. The Review's plan to notice every book published in Scotland is a rule the makers set themselves; by the README's entry of 2026-12-17 on the Review of 1802 that is noted and is not a misfit.
+44. in each half-year, take some notice of books from elsewhere, judge freely
+45. They censured sermons by a seceder and by other ministers, praised
+46. To the second. By May 1756 other hands had printed, as far as was read: the day of Number I with its preface, a notice reprinted with the magazine's defence, a signed answer from the publishers of the book censured, two listings among new books, more articles reprinted, and the listing of a pamphlet against it with a penny abridgment. All are in the Scots Magazine. None names a writer of the Review in what was read. [D, SM Aug and Sept 1755, page; SM 1756, (clauses, by fetch)]
+47. To the third. In what was opened, none of it rests on a text of the time; the pamphlet of 1756 and the newspapers were not opened. That Smith,
+48. Thirteen rows of the sheet are weak or absent and none is strong: the rows that ask who the people were, how they met and what they risked can be filled only by attribution. The two rows graded present, Rules and Record, rest on the printed numbers and on the Scots Magazine.
 
-Listed: 75. Replacements that only removed text: 0. No longer in the chapter as applied: 0.
+Listed: 48. Replacements that only removed text: 9. No longer in the chapter as applied: 18.
 
 ## Not checked: wording put in after the fact-check
 
@@ -167,29 +140,20 @@ Each passage below replaced an earlier one after the last fact-check and still
 stands in the current chapter. No check covers it. Listed from
 `corrections-v3.json`, the replacements as they were applied.
 
-76. new
-77. new
-78. new
-79. new
-80. new
-81. new
-82. new
-83. new
-84. new
-85. new
-86. new
-87. new
-88. new
-89. new
-90. new
-91. new
-92. new
-93. new
-94. new
-95. new
-96. new
-97. new
-98. new
-99. new
+49. *Version 3 (2026-12-22), made from version 2 by cuts after one read-through; version 2 was made from draft 1 by cuts and source words after one fact-check and one cold read.
+50. from Rae p. 125 and from the reprint's p. xiv were read on images of those pages first, and the read-through then read all of them on the page, with Rae's p. 128;
+51. There is no account
+52. No text written within the span that was opened names any person as of the company; the pamphlet of 1756 against the Review was not opened.
+53. the Scots Magazine and the signers of the answer it printed;
+54. among them "Mr. WIL. ROBERTSON's Sermon".
+55. The extract speaks to one "author" and names no one of the Review.
+56. The reprint's preface, 1818, points at one man:
+57. Rae, 1895, says that Jardine's notice
+58. "of having David Hume, an atheist, among their number." His next sentence: "This last thrust was a mere controversial guess, and, strangely enough, it guessed wrong." He gives no title or date for the pamphlet, and three pages on calls Tytler's "undoubtedly the reason". [R, RAE, page; the first sentence is cut in the middle]
+59. \| **Incumbent** \| *Scene:* weak. The preface sets the work beside the reviews of Europe and against none. What the Review's own pages find wanting is a kind of preaching (the notice of Erskine's sermons, 1755) and a compiled book called a history (1755). A London "Monthly Review" is named by the Scots Magazine, not by the Review. One hand, the Review's own, for what it found wanting. \| D, ER1, page, for Erskine and the preface. D, ER1 as reprinted 1818, for the history. D, SM Aug 1755, page \|
+60. \| **Shelter** \| *Scene:* weak. Number I prints no writer's name. That this was a secret kept is told only in 1818 and 1822. \| D, ER1, page. R, R18 1818 and MK 1822, for the secret \|
+61. for a pamphlet; in May 1756
+62. of late. Who printed
+63. \| **Terms** \| *Scene:* absent. Nothing in the makers' words on who might copy, sell or profit was found. \| No text \|
 
-Listed: 99. Replacements that only removed text: 0. No longer in the chapter as applied: 0.
+Listed: 63. Replacements that only removed text: 18. No longer in the chapter as applied: 18.

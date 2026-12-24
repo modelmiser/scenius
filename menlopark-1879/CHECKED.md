@@ -130,76 +130,50 @@ Each passage below replaced an earlier one after the last fact-check and still
 stands in the current chapter. No check covers it. Listed from
 `corrections-v2.json`, the replacements as they were applied.
 
-1. new
-2. new
-3. new
-4. new
-5. new
-6. new
-7. new
-8. new
-9. new
-10. new
-11. new
-12. new
-13. new
-14. new
-15. new
-16. new
-17. new
-18. new
-19. new
-20. new
-21. new
-22. new
-23. new
-24. new
-25. new
-26. new
-27. new
-28. new
-29. new
-30. new
-31. new
-32. new
-33. new
-34. new
-35. new
-36. new
-37. new
-38. new
-39. new
-40. new
-41. new
-42. new
-43. new
-44. new
-45. new
-46. new
-47. new
-48. new
-49. new
-50. new
-51. new
-52. new
-53. new
-54. new
-55. new
-56. new
-57. new
-58. new
-59. new
-60. new
-61. new
-62. new
-63. new
-64. new
-65. new
-66. new
-67. new
-68. new
+1. "Forty hours", the figure of the usual telling, was found in no text earlier than a book of 1910; the notebook has thirteen and a half hours. Upton's letter to his father of 16 November
+2. What does the notebook show of who did the work, and how?
+3. domestic use." [D, LAB, after the span] This was called
+4. Carbon he calls "infusible". [D, LAB, after the span]
+5. success of the method." [D, LAB, after the span]
+6. Upton reports one, Preece:
+7. It had him claim he "can produce a thousand—aye, ten thousand—from one machine." The paper added: "Edison will soon give a public exhibition of his new invention." [D as the *Sun*'s report, typed copy, OUTSIDE, before the span, not re-read; the speech is R]
+8. he wrote. [D, typed copy, BACKER, before the span, not re-read] Edison wrote on 3 October:
+9. [D, typed copy, LAB, before the span, not re-read] On 15 November 1878, in New York,
+10. On 25 January 1879 Lowrey wrote to Edison about the bankers of Drexel, Morgan and Company. They had heard "you had been obliged to give up platinum". Lowrey wrote that he expected them "not to be very easily frightened away from a thing they once made up their mind to", and urged Edison to "give confidence for confidence". [D, typed copy, BACKER, fragments, not re-read]
+11. Another piece was blown into a bulb,
+12. prints press passages.
+13. [D, machine-read, OUTSIDE, undated, in a book the laboratory helped]
+14. remembered:
+15. and one man "Hired as unpaid laborer"
+16. which does not name him: Edison "fortunately secured the services of an expert glass worker, who was formerly engaged in the laboratory of the famous Geissler, of Bohn." The same page says: "Mr. Edison has improved the Sprengel pump so that high vacua may be produced in 25 minutes instead of the 45 hours consumed in the operation by some of our physicists."
+17. Outside the laboratory, in its number dated 18 October 1879, the *Scientific American* looked back on the wait:
+18. make the research." [D, LAB, after the span]
+19. "Received from Co 126,566.54". [D, typed copy, LAB, after the span, not re-read]
+20. and extracts it. [D, OUTSIDE, after the span, not re-read]
+21. Menlo Park laboratory." [D, OUTSIDE, after the span] Upton's article
+22. Before it stands a letter:
+23. THOMAS A. EDISON." [D, LAB, after the span]
+24. The Edison Machine Works was organised at the end of February 1881; its plant, at 104 Goerck Street, New York, was leased in early March.
+25. The record of the two days is in Batchelor's voice, with Upton testing on the 21st.
+26. in his new invention." [D, OUTSIDE, after the span, not re-read]
+27. - What the laboratory's men lived on apart from this work. It was not found in the texts opened.
+28. *Industry:* present. Gas lighting. Two texts
+29. *Room and scene:* weak. The failures of the two days (spirals that broke, the lot boiled in tar) went into a notebook. For the scene: Lowrey's letter of 25 Jan. 1879 tells Edison what the bankers had heard and that he expects them not to be easily frightened. The text is one man's, in fragments; no partner's letter was opened.
+30. *Scene:* absent. Not found in the texts opened: what the men lived on
+31. that he was "fortunately secured" and that the pump made a vacuum "in 25 minutes instead of the 45 hours consumed in the operation by some of our physicists" is the
+32. For the work: candles, ohms and hours set down in the notebook. For men, no text of the time was opened; the
+33. and one hired unpaid.
+34. Made at the time: Batchelor's notebook;
+35. The *Herald* of December 1879 was not opened.
+36. the Pennsylvania Railroad and the telegraph (Edison's wire to Green).
+37. LAB through EDITORS \| \| **Outside resources**
+38. on terms that his lighting inventions go to the company.
+39. A showing was prepared: proposed
+40. Smallness: the number of men on the modern list for 22 Oct. 1879 is not settled. The forty hours are the telling of 1910.
+41. and in the entry of 21 October one man made a carbon and another tested one.
+42. a paper whose details came "direct from Mr. Edison and his assistants", and a member's article that Edison certified. [D, OUTSIDE on LAB facts; D, LAB; both after the span] The forty hours of the usual telling are the biography's, of 1910. [R, DM]
 
-Listed: 68. Replacements that only removed text: 0. No longer in the chapter as applied: 0.
+Listed: 42. Replacements that only removed text: 12. No longer in the chapter as applied: 14.
 
 ## Not checked: wording put in after the fact-check
 
@@ -207,41 +181,26 @@ Each passage below replaced an earlier one after the last fact-check and still
 stands in the current chapter. No check covers it. Listed from
 `corrections-v3.json`, the replacements as they were applied.
 
-69. new
-70. new
-71. new
-72. new
-73. new
-74. new
-75. new
-76. new
-77. new
-78. new
-79. new
-80. new
-81. new
-82. new
-83. new
-84. new
-85. new
-86. new
-87. new
-88. new
-89. new
-90. new
-91. new
-92. new
-93. new
-94. new
-95. new
-96. new
-97. new
-98. new
-99. new
-100. new
-101. new
-102. new
-103. new
-104. new
+43. *Version 3 (2026-12-20), made from draft 1 by cuts and source words after one fact-check, one cold read and one read-through. The draft was written from `menlopark-1879/dossier.md`; three wordings added since are from the fact-check.
+44. **The lamp burned forty hours.**
+45. patrons." [R, DM] Jehl
+46. themselves." [R, DM, not re-read]
+47. smoker." [R, DM]
+48. born." [R, DM, not re-read]
+49. R, DM \| \| **Filter**
+50. Each names gas; the row is held at present
+51. R, EDITORS \|
+52. R, EDITORS. R, DM
+53. [D, LAB]
+54. a textile machinist
+55. a Swiss-trained machinist
+56. Upton came
+57. \| **Promotion** \| *Scene:* weak.
+58. The next entry shows a list numbered 1 to 11,
+59. *Scene:* weak. Span: Menlo Park. Shown inside the span: a night's work told
+60. The *New York Herald* printed an article on the lamp, which was not opened.
+61. The notebook has "straight carbons made from cotton thread". Of its numbered list the editors say: "The shape of the thread filaments listed here and in Doc. 1838 is unknown". [R, EDITORS]
+62. Edison was to be paid $30,000 in cash by a company,
+63. Francis Jehl came on 3 March 1879:
 
-Listed: 104. Replacements that only removed text: 0. No longer in the chapter as applied: 0.
+Listed: 63. Replacements that only removed text: 26. No longer in the chapter as applied: 15.

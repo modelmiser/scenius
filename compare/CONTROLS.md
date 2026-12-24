@@ -30,6 +30,11 @@ choice cannot be bent toward a result.
   "not found" than the thirty. A thin sheet is partly the outcome showing
   through the archive.
 - I know the outcome when I rule on who is inside and on grades.
+- Added 2026-12-24, after review: pairs are matched on field, years and
+  circle, not on size, duration or the span the sheet covers. No file
+  records what a researcher was told, so the blinding in rule 4 is an
+  intent and not a record. A researcher handed a group that stopped knows
+  it stopped.
 - A handful of pairs cannot show a cause. They can show whether a row that
   is present in a success is also present in its failed twin, which would
   rule that row out as a difference.
@@ -39,13 +44,12 @@ choice cannot be bent toward a result.
 | # | Comparison group | Matched chapter | State |
 |---|---|---|---|
 | 1 | The Edinburgh Review of 1755–56 (two numbers) | edinburgh-1802 | done to version 3, 2026-12-22; see FINDINGS, fourth pass |
-| 2 | Fruitlands, 1843–44 (about seven months) | brookfarm-1841 | done to version 3, 2026-12-23; see FINDINGS, fifth pass |
+| 2 | Fruitlands, 1843–44 (about seven months) | brookfarm-1841 | done to version 4, 2026-12-24; see FINDINGS, fifth and sixth passes |
 
 **After pair 1:** the failed group's sheet mostly measured its thin record. A further pair should be one where the failed group kept its own papers. No MISFITS column was added for comparison groups.
 
-Candidates not yet started (each needs a source probe first): Fruitlands,
-1843 (with brookfarm-1841); Cowley's proposed Philosophical College, 1661
-(with royalsociety-1660).
+Candidate not started (it needs a source probe first): Cowley's proposed
+Philosophical College, 1661 (with royalsociety-1660).
 
 **Pair 2, named 2026-12-23 before research:** Fruitlands, Harvard,
 Massachusetts, 1843–44 (a community of about seven months), with

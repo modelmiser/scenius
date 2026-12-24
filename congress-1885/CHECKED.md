@@ -108,46 +108,28 @@ Each passage below replaced an earlier one after the last fact-check and still
 stands in the current chapter. No check covers it. Listed from
 `corrections-v2.json`, the replacements as they were applied.
 
-1. new
-2. new
-3. new
-4. new
-5. new
-6. new
-7. new
-8. new
-9. new
-10. new
-11. new
-12. new
-13. new
-14. new
-15. new
-16. new
-17. new
-18. new
-19. new
-20. new
-21. new
-22. new
-23. new
-24. new
-25. new
-26. new
-27. new
-28. new
-29. new
-30. new
-31. new
-32. new
-33. new
-34. new
-35. new
-36. new
-37. new
-38. new
+1. The circular that called them had said "Delegates".
+2. said in debate that "the Secretary of State becomes the true Great Mogul
+3. A critic asked whom they spoke for.
+4. we are not told." [D, N, of 1886, after the span, as reprinted]
+5. He was 55 or 56.
+6. and thirteen more,
+7. Sanskrit College [...] > It was proposed by Mr. A. O. Hume
+8. He was 40 or 41, and in 1864 had won a scholarship for the study of law in England.
+9. He said: "Only let us
+10. Men who are not on the list are reported speaking on it.
+11. N. G. Chandavarkar, 28 or 29,
+12. Another man off the list, D. S. White,
+13. Badruddin Tyabji and another Tyabji "would have attended
+14. was sitting." [D, G, of 1886, after the span]
+15. *The group* is those names.
+16. in the President's reported words.
+17. \| **Tools** \| *Scene:* absent. Nothing new
+18. Who bore the cost is not stated in the text of 1885; the organisers' catechism of 1887-88 says "the people of the place" and others "subscribed what was needful".
+19. [D, N, of 1886, as reprinted] The Filter and Terms rows
+20. The newspaper passages of the time reach us inside the organisers' own book.
 
-Listed: 38. Replacements that only removed text: 0. No longer in the chapter as applied: 0.
+Listed: 20. Replacements that only removed text: 11. No longer in the chapter as applied: 7.
 
 ## Not checked: wording put in after the fact-check
 
@@ -155,11 +137,11 @@ Each passage below replaced an earlier one after the last fact-check and still
 stands in the current chapter. No check covers it. Listed from
 `corrections-v5.json`, the replacements as they were applied.
 
-39. new
-40. new
-41. new
+21. # The Indian National Congress, Bombay: the first sitting, 28 to 30 December 1885
+22. The occasion is the three days' sitting, opened on Monday 28 December 1885, at noon, in the hall
+23. *Version 5 (2026-12-21): the occasion is named as the three days the chapter tells, by the ruling on occasions in the project README. Version 4 changed one grade, Record from present to strong, by the ruling on "independent".*
 
-Listed: 41. Replacements that only removed text: 0. No longer in the chapter as applied: 0.
+Listed: 23. Replacements that only removed text: 11. No longer in the chapter as applied: 7.
 
 ## Not checked: wording put in after the fact-check
 
@@ -167,29 +149,15 @@ Each passage below replaced an earlier one after the last fact-check and still
 stands in the current chapter. No check covers it. Listed from
 `corrections-v3.json`, the replacements as they were applied.
 
-42. new
-43. new
-44. new
-45. new
-46. new
-47. new
-48. new
-49. new
-50. new
-51. new
-52. new
-53. new
-54. new
-55. new
-56. new
-57. new
-58. new
-59. new
-60. new
-61. new
-62. new
+24. *Version 3 (2026-12-21), made from draft 1 by cuts and source words after one fact-check, one cold read and one read-through. The draft was written from `congress-1885/dossier.md`; four wordings added since were read on the page images.
+25. [D-report, G]
+26. [D, G] The catechism printed with the report of the 1887 session says:
+27. Nothing was found here that mattered and fits no row. That the meeting fixed the day and the city of its next sitting is an outcome, told above.
+28. [D, G; D-report, G] The same page reports "Messrs Sundara Raman and Ananda Charlu having spoken in support of the Resolution"; the fact-check, reading the list, found no Sundara Raman on it. [D-report, G; R for the list]
+29. asked that added military spending be met "secondly by the extension of the license tax to those classes of the community, official and non official at present exempted from it". Dayaram Jethmal moved to amend it.
+30. \| **Connectors** \| *Scene:* weak.
 
-Listed: 62. Replacements that only removed text: 0. No longer in the chapter as applied: 0.
+Listed: 30. Replacements that only removed text: 25. No longer in the chapter as applied: 7.
 
 ## Not checked: wording put in after the fact-check
 
@@ -197,8 +165,7 @@ Each passage below replaced an earlier one after the last fact-check and still
 stands in the current chapter. No check covers it. Listed from
 `corrections-v4.json`, the replacements as they were applied.
 
-63. new
-64. new
-65. new
+31. \| **Record** \| *Room:* strong.
+32. Record alone is strong. The newspaper
 
-Listed: 65. Replacements that only removed text: 0. No longer in the chapter as applied: 0.
+Listed: 32. Replacements that only removed text: 26. No longer in the chapter as applied: 7.

@@ -578,8 +578,7 @@ September 1836 is what one man wrote the next day, less what the editors cut.
 
 This is `working/chapter-v4.md` with its opening notes moved here and "the
 README" written as "the method page" (`METHOD.md`); nothing else differs.
-`CHECKED.md` cites the line numbers of that file. The notes, newest first
-("whose header follows" means the next note below):
+`CHECKED.md` cites the line numbers of that file. The notes, newest first:
 
 *Version 4 (2026-12-17). On the owner's decisions: the third question (what
 the meetings and the magazine ran on) was dropped, with the passages on the

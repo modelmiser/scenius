@@ -62,9 +62,9 @@ marks.
 ## How far to trust it
 
 The chapters were researched, written and checked by an AI model, Claude,
-under one person's direction. Each was drafted only from a dossier of
-quotations, fact-checked once against the sources, read once cold, and then
-corrected by cutting. Further rounds of checking and rewriting were tried on
+under one person's direction. All but the first were drafted only from a dossier of quotations. Each was
+fact-checked against the sources and read cold, then corrected, mostly by
+cutting; most were read through once more and corrected again. Further rounds of checking and rewriting were tried on
 the first four chapters. Each round found about one in four of the changed
 claims at fault, because each fix was new writing, so the rounds were
 stopped.

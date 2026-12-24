@@ -184,7 +184,7 @@
    }
   },
   "arts-1754": {
-   "file": "chapter-v4.md",
+   "file": "chapter-v5.md",
    "cells": {
     "Incumbent": [
      "present",
@@ -207,7 +207,7 @@
      "Group"
     ],
     "Density": [
-     "weak",
+     "present",
      "Scene"
     ],
     "Filter": [
@@ -834,7 +834,7 @@
    }
   },
   "fruitlands-1843": {
-   "file": "chapter-v3.md",
+   "file": "chapter-v4.md",
    "cells": {
     "Incumbent": [
      "present",
@@ -857,7 +857,7 @@
      "Scene"
     ],
     "Density": [
-     "strong",
+     "present",
      "Group"
     ],
     "Filter": [

@@ -69,86 +69,58 @@ Each passage below replaced an earlier one after the last fact-check and still
 stands in the current chapter. No check covers it. Listed from
 `corrections-v2.json`, the replacements as they were applied.
 
-1. new
-2. new
-3. new
-4. new
-5. new
-6. new
-7. new
-8. new
-9. new
-10. new
-11. new
-12. new
-13. new
-14. new
-15. new
-16. new
-17. new
-18. new
-19. new
-20. new
-21. new
-22. new
-23. new
-24. new
-25. new
-26. new
-27. new
-28. new
-29. new
-30. new
-31. new
-32. new
-33. new
-34. new
-35. new
-36. new
-37. new
-38. new
-39. new
-40. new
-41. new
-42. new
-43. new
-44. new
-45. new
-46. new
-47. new
-48. new
-49. new
-50. new
-51. new
-52. new
-53. new
-54. new
-55. new
-56. new
-57. new
-58. new
-59. new
-60. new
-61. new
-62. new
-63. new
-64. new
-65. new
-66. new
-67. new
-68. new
-69. new
-70. new
-71. new
-72. new
-73. new
-74. new
-75. new
-76. new
-77. new
-78. new
+1. [D as a text of 1787 for what it says of its own time, R for what it remembers; Priestley's memoir, printed in 1806, whose first part ends with the printed date "[Birmingham, 1787."]
+2. By the ruling eight men are inside. Beside each name are words of the span about him.
+3. and a Dissenting minister. Smiles: "Five years later, in 1780, he was appointed minister of the Presbyterian Congregation assembling in the New Meeting-house, Birmingham". [D for the letter; R]
+4. They are "Blair" and "Mr. Collins", whom the letter calls "an American 'rebel'". By the ruling both are outside. Who they were was not found.
+5. [R, the researcher's reckoning] For the
+6. Mary Anne Galton, whose memoir says "My father belonged to a little society of gifted men", was born
+7. [D, letters as printed, each told below] Smiles's footnote of 1865 explains one of them: "Dr. Black denominated carbonic acid gas "fixed air" because of his having first discovered it in chalk, marble, &c., wherein it was fixed until the furnace or other means extracted it from its fixture." [R, Smiles] Of phlogiston Boulton wrote
+8. Soho was Boulton's manufactory.
+9. Smiles, 1865, machine-read]
+10. He wrote later, in America: "About two years before I left Birmingham the question about the test act was much agitated both in and out of parliament." The clergy, he wrote, "seemed to make it their business, by writing in the public papers, by preaching, and other methods, to inflame the minds of the people against me."
+11. [R, the continuation of his memoir, written in 1795 and printed in 1806]
+12. [R, a memoir written decades on] Small died in 1775. [R, Muirhead]
+13. [D for the printing]
+14. [R, the researcher's observation] A search
+15. Watt wrote to Kirwan, "the Irish chemist" in Bolton's words, who had sent him "Mr. Scheele's process of making the Prussian acid":
+16. [D as a text of 1787, printed in 1806; machine-read]
+17. Of the money he wrote: "You will see by the enclosed list that one cannot decently exceed ten guineas unless it be under the cover of a friend's name, which method I shall take if I think it necessary to write more than ten; but that is the subscription I shall begin with, and for three years certain."
+18. On 21 March 1782: "I have received your obliging letter containing your generous contribution, and that of Dr. Darwin, to the expences of my experiments." And in its postscript: "P. S. I thank you for the retorts, which I hear are arrived."
+19. On 5 November 1791 Priestley wrote to Withering from London:
+20. Then the deaths. Smiles wrote in 1865: "Of the famous Lunar Society, Boulton and Watt now remained almost the only surviving members. Day was killed by a fall from his horse in 1789." He goes on through Wedgwood, Withering and Darwin to Priestley in 1803, and ends: "The Lunar Society was thus all but extinguished by death; the vacant seats remained unfilled; and the meetings were no longer held." [R, Smiles]
+21. [R, the researcher's search]
+22. . [R, the editors]
+23. Only
+24. **What ended the Society.** Withering's son
+25. invade the fairer province of science." Smiles: "The Lunar Society continued to exist for some years longer. But one by one the members dropped off." [R] The record has a meeting called for 12 September 1791, Withering's "our Lunar meetings" in 1798 and Priestley's "all the other members" in 1801.
+26. **What a Dissenter could do.** A present-day scholar's web page says that Dissenters were
+27. *Scene:* weak. Disliking: Priestley, 5 November 1791, sets "any club of Philosophers" in London below the Lunar meetings for frankness; the sentence is used in Shelter too. What led the market was not gathered. \| D, Bolton, small image \|
+28. in one text of the span: Priestley, 5 November 1791, on
+29. Priestley, 1787: by agreement
+30. D, Bolton, small image, for Darwin. D as a text of 1787, Priestley's memoir, machine-read \|
+31. *Industry:* present, effect not shown. The law
+32. \| Web extract, and R, for the law \|
+33. Mr. Parker's glass and burning lens
+34. lays a process sent by Kirwan before
+35. These show a question put and an opinion asked.
+36. Who was good: Smeaton and Moyes were at Watt's in 1782 and Wilkinson was expected at Priestley's in 1787;
+37. *Scene:* weak. Kirwan (outside), to the company: he sent a process and Watt laid it before the Society, November 1783. One text. \| D, Bolton, small image \|
+38. Experiments: Boulton's room of 1781.
+39. two of them to men outside by the ruling; also
+40. written in 1787, with the name and its reason
+41. Darwin moved
+42. The company kept a custom of when to meet:
+43. Priestley's sentence gives the name's reason: "because the time of our meeting was near the full moon". [D as a text of 1787]
+44. and "an American 'rebel'" at table.
+45. in several houses. [D]
+46. through letters that Bolton quotes. [second-hand]
+47. or for
+48. has a date that cannot stand as printed, and
+49. The occasion is two sentences that an editor printed 84 years on.
+50. [D, letters as printed, each told below]
 
-Listed: 78. Replacements that only removed text: 0. No longer in the chapter as applied: 0.
+Listed: 50. Replacements that only removed text: 15. No longer in the chapter as applied: 13.
 
 ## Not checked: wording put in after the fact-check
 
@@ -156,10 +128,10 @@ Each passage below replaced an earlier one after the last fact-check and still
 stands in the current chapter. No check covers it. Listed from
 `corrections-v5.json`, the replacements as they were applied.
 
-79. new
-80. new
+51. \| **Density** \| *Scene:* present, one hand. A standing occasion: "dined together every month", near the full moon, by Priestley's sentence of 1787. Places named:
+52. \| D, Priestley 1787, for the monthly dinner. D, Muirhead 1859, for Watt.
 
-Listed: 80. Replacements that only removed text: 0. No longer in the chapter as applied: 0.
+Listed: 52. Replacements that only removed text: 15. No longer in the chapter as applied: 13.
 
 ## Not checked: wording put in after the fact-check
 
@@ -167,46 +139,45 @@ Each passage below replaced an earlier one after the last fact-check and still
 stands in the current chapter. No check covers it. Listed from
 `corrections-v3.json`, the replacements as they were applied.
 
-81. new
-82. new
-83. new
-84. new
-85. new
-86. new
-87. new
-88. new
-89. new
-90. new
-91. new
-92. new
-93. new
-94. new
-95. new
-96. new
-97. new
-98. new
-99. new
-100. new
-101. new
-102. new
-103. new
-104. new
-105. new
-106. new
-107. new
-108. new
-109. new
-110. new
-111. new
-112. new
-113. new
-114. new
-115. new
-116. new
-117. new
-118. new
+53. *Version 3 (2026-12-19), made from draft 1 by cutting and by putting in sources' own words, after one fact-check, one cold read and one read-through.
+54. So is every weekday below. [R]
+55. What follows
+56. . A man
+57. - **Matthew Boulton**. His own letter of 3 July 1781:
+58. - **Joseph Priestley**. The same letter names him as there.
+59. - **William Withering**. The same letter names him as there.
+60. - **"Galton"**. The same letter names a Galton as there.
+61. - **James Keir**. The Society dined at his house on 2 July 1781.
+62. - **James Watt**. His own letters speak of the dinners.
+63. - **Erasmus Darwin**. Watt wrote to him on 3 January 1781: "you promised to dine with sundry men of learning at my house on Monday next".
+64. - **"Mr. Johnson of Kenelworth"**, in Priestley's sentence alone. [D as a text of 1787]
+65. and "Dr. Stoke".
+66. William Murdock and "Dr. Stoke".
+67. "near the full moon" in Priestley's words. [D as a text of 1787]
+68. By the researcher's reckoning 3 March 1776 was a Sunday. The third of March fell on a Saturday in 1770, 1781 and 1787. [R, the researcher's arithmetic]
+69. machine-read text of the books read, for rules, laws, minutes, a president, a secretary or a subscription, found none.
+70. small image, with no source given; "the Irish chemist" is Bolton's, R]
+71. most is known of Priestley's. [R] He had arranged
+72. Two letters to Wedgwood bear this out.
+73. in the machine-read books was looked at
+74. Priestley's "all the other members" in 1801. [D if as Bolton quotes them; second-hand]
+75. is the bodies outside.
+76. Barr, Lichfield and then Derby for Darwin, Kenilworth for Johnson, by Priestley's sentence.
+77. how a man was let in as one of the company is shown by no text of the time read. \| D, Smiles, for 1782. D, Bolton, small image, for 1787, and with Muirhead 1859 for January 1781.
+78. Priestley, 22 July 1791: whether he could "collect another apparatus" was "quite uncertain", and
+79. Priestley's memoir sentence
+80. \| D, Smiles. D, Bolton, small image. D, as quoted by Muirhead 1859, for 1793 \|
+81. and a house from Wilkinson.
+82. D as a text of 1787, memoir. R, the researcher's count \|
+83. Whether the riots of 1791 are luck in this project's sense is left open. No event is entered here as luck.
+84. not what happened. [R]
+85. The company kept
+86. the Terms row only what was held about taking and profiting. [R, the researcher's reckoning for the Mondays; the summons as printed by Smiles, 1865]
+87. The Filter and Own account rows hold what letters of 1781 to 1791 show of
+88. [D for the letters]
+89. that whether he could "collect another apparatus" was "quite uncertain".
 
-Listed: 118. Replacements that only removed text: 0. No longer in the chapter as applied: 0.
+Listed: 89. Replacements that only removed text: 16. No longer in the chapter as applied: 13.
 
 ## Not checked: wording put in after the fact-check
 
@@ -214,6 +185,6 @@ Each passage below replaced an earlier one after the last fact-check and still
 stands in the current chapter. No check covers it. Listed from
 `corrections-v4.json`, the replacements as they were applied.
 
-119. new
+90. \| **Outside resources** \| *Person:* strong, for Priestley,
 
-Listed: 119. Replacements that only removed text: 0. No longer in the chapter as applied: 0.
+Listed: 90. Replacements that only removed text: 16. No longer in the chapter as applied: 13.

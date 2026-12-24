@@ -562,11 +562,10 @@ rest on what the makers said later, most of it more than fifty years on. [R]
 
 This is `working/chapter-v4.md` with its opening notes moved here and "the
 README" written as "the method page" (`METHOD.md`); nothing else differs.
-`CHECKED.md` cites the line numbers of that file. The notes, newest first
-("whose header follows" means the next note below):
+`CHECKED.md` cites the line numbers of that file. The notes, newest first:
 
-*Version 4 (2026-12-21): Record goes from present to strong, by the ruling on "independent" in the project
-the method page; nothing else differs from version 3.*
+*Version 4 (2026-12-21): Record goes from present to strong, by the ruling on "independent" in the project's
+method page; nothing else differs from version 3.*
 
 *Version 3 (2026-12-19), made from draft 1 by cutting, after one fact-check,
 one cold read and one read-through; sentences the fact-check passed are

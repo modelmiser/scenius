@@ -140,72 +140,41 @@ Each passage below replaced an earlier one after the last fact-check and still
 stands in the current chapter. No check covers it. Listed from
 `corrections-v2.json`, the replacements as they were applied.
 
-1. new
-2. new
-3. new
-4. new
-5. new
-6. new
-7. new
-8. new
-9. new
-10. new
-11. new
-12. new
-13. new
-14. new
-15. new
-16. new
-17. new
-18. new
-19. new
-20. new
-21. new
-22. new
-23. new
-24. new
-25. new
-26. new
-27. new
-28. new
-29. new
-30. new
-31. new
-32. new
-33. new
-34. new
-35. new
-36. new
-37. new
-38. new
-39. new
-40. new
-41. new
-42. new
-43. new
-44. new
-45. new
-46. new
-47. new
-48. new
-49. new
-50. new
-51. new
-52. new
-53. new
-54. new
-55. new
-56. new
-57. new
-58. new
-59. new
-60. new
-61. new
-62. new
-63. new
-64. new
+1. The statement of the club's objects in its third circular begins:
+2. a letter from John Tyndall asking to be excused,
+3. Albert Smith, 41, an author who
+4. [D, M before the club, a letter of the time as Hort printed it in 1878; the "(sic)" is Hort's]
+5. on 16 February and 19 June. [D, M before the club, as printed 1878]
+6. Albert Smith wrote on 25 November: "I will join the Alpine Club with pleasure."
+7. will not suffer by this arrangement. I shall take an interest in your proceedings and if permitted shall be glad to join you from time to time." [D, N, 1957]
+8. C. E. Mathews and St John Mathews each wrote that he could not come.
+9. a mathematician. Of Eustace Anderson, 38, the Register has "Solicitor (1840), London."; of Edmund Thomas Coleman, about 33, "An artist."; of Robert Walters, 25, "Barrister (Inner Temple), 1857". [R, M-later, machine-read; the last three read on the page]
+10. The minute does not say which rules were altered. The 1957 editors, who place a third circular "presumably during January 1858",
+11. Letters followed the meeting.
+12. [D, M before the club, 1896]
+13. The club's book
+14. [R, M-later]
+15. \| **Incumbent** \| *Scene:* weak.
+16. D, N selected by M, printed 1860, for the rules \|
+17. callings of men in the room,
+18. D, M before the club, 1896. D, N selected by M, printed 1860 \|
+19. \| **Tools** \| *Scene:* weak. The journey: London
+20. D, M before the club, machine-read, for Wills \|
+21. Span: Cambridge and the Alps.
+22. R for the names of the five \|
+23. \| **Filter** \| *Group:* present.
+24. Texts of the time: the first circular's
+25. one black ball in five); Albert Smith,
+26. Shepherd, in the editors' summary and one quoted sentence, who had not the height. All five are read
+27. D, M, 1957, for the first four and Shepherd's quoted sentence. R, M-later,
+28. \| D, M, 1896 and 1957 \|
+29. Channels: the post, for letters and printed circulars.
+30. \| R, the researcher's finding \| \| **Own account**
+31. "the formation and progress of the Club", to the ten others present.
+32. first set by a printed rule,
+33. Kennedy's own letters are not printed in anything read.
 
-Listed: 64. Replacements that only removed text: 0. No longer in the chapter as applied: 0.
+Listed: 33. Replacements that only removed text: 21. No longer in the chapter as applied: 10.
 
 ## Not checked: wording put in after the fact-check
 
@@ -213,37 +182,29 @@ Each passage below replaced an earlier one after the last fact-check and still
 stands in the current chapter. No check covers it. Listed from
 `corrections-v3.json`, the replacements as they were applied.
 
-65. new
-66. new
-67. new
-68. new
-69. new
-70. new
-71. new
-72. new
-73. new
-74. new
-75. new
-76. new
-77. new
-78. new
-79. new
-80. new
-81. new
-82. new
-83. new
-84. new
-85. new
-86. new
-87. new
-88. new
-89. new
-90. new
-91. new
-92. new
-93. new
-94. new
-95. new
-96. new
+34. *Version 3 (2026-12-20), made from version 2 by cuts, source words and a few tags, after one read-through.
+35. By the Register there were barristers,
+36. \| D, M and N, 1957. D, M before the club, as printed 1878 \|
+37. \| R, M-later, part machine-read \|
+38. callings of men in the room, from the Register of 1923;
+39. \| **Slack** \| *Scene:* present.
+40. R, M-later, part machine-read, for the Register. D, M, printed 1859 \|
+41. wrote against "rooms".
+42. No row is strong.
+43. \| **Terms** \| *Group:* weak.
+44. \| D, M, 1957 and 1896. D, M before the club, as printed 1878 \|
+45. The third says:
+46. \| **Rules** \| *Scene:* present, effect not shown.
+47. This is Wikipedia, read only in short relayed extracts.
+48. > "But surely all the world will qualify by going up the Cima di Jazzi wh., > as we know, is perfectly practicable for ladies in an easy morning, and in > the meanwhile, the Géant or Col d'Erin or an unsuccessful attempt on a new > mountain wd. not qualify at all. Wouldn't something like this answer the > purpose better—that on anyone
+49. Albert Smith, 41, an author who had been up Mont Blanc in 1851, whom Longman in 1878 called "chiefly known by his amusing and interesting exhibition of the ascent of Mont Blanc at the Egyptian Hall", wrote
+50. [D, M, 1957; R, M-later, machine-read, for his age, calling and climb; R, M-later, for Longman's words]
+51. The climbing was done in the Alps. Channels: the post, for letters and printed circulars.
+52. the circulars and the letters call it VII. [R]
+53. \| D, M, 1957. D, M before the club, as printed 1878. R, N, 1957, for the summary.
+54. \| D, M before the club, as printed 1878. D, M, 1957. R for the count.
+55. Kennedy's own letters are not printed in anything read. [R]
+56. pleaded by letter the day before. [D, M, 1957 and 1896; R for the summaries]
+57. Tyndall writes of "your circular" (December 1857).
 
-Listed: 96. Replacements that only removed text: 0. No longer in the chapter as applied: 0.
+Listed: 57. Replacements that only removed text: 29. No longer in the chapter as applied: 10.
