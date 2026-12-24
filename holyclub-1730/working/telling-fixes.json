@@ -1,0 +1,17 @@
+[
+ {
+  "old": "because he expected to need near twenty shillings to bring Salmon's witnesses to Warwick",
+  "new": "because he expected to have to contribute to the relief of Salmon, who would want near twenty shillings to bring witnesses to Warwick",
+  "why": "Chapter lines 276-280: Salmon \"will want near twenty shillings\"; Clayton says only that he must contribute to his relief."
+ },
+ {
+  "old": "is recorded by its day in any text of the time.",
+  "new": "is recorded by its day in any text of the time that was read.",
+  "why": "Chapter lines 47-48 limit this to texts \"that was read\", and lines 437-439 list diaries not opened."
+ },
+ {
+  "old": "The hour of three is in no text of the time.",
+  "new": "The hour of three is in no text of the time that was read.",
+  "why": "Chapter lines 424-425 say \"in no text of the time that was read\"."
+ }
+]

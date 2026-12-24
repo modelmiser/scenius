@@ -1,0 +1,17 @@
+[
+ {
+  "old": "and that \"The gas was lighted at dusk\", which was new for a Paris exhibition.",
+  "new": "and that \"The gas was lighted at dusk\", which he called an innovation in Parisian exhibitions.",
+  "why": "Chapter lines 269-272: the innovation is Burty's statement, not an established fact."
+ },
+ {
+  "old": "By then a comic sketch had appeared in the paper",
+  "new": "A comic sketch appeared in the paper",
+  "why": "Chapter lines 232-236 and 315: the 25 April date is Duret's [R], so the piece cannot be placed flatly before 26 April."
+ },
+ {
+  "old": "Who said it first cannot be recovered.",
+  "new": "Who said it first is not recoverable from what was opened.",
+  "why": "Chapter lines 533-534 bound this to what was opened."
+ }
+]

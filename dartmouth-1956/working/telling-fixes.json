@@ -1,0 +1,12 @@
+[
+ {
+  "old": "The only verdict from 1956 is in",
+  "new": "The only verdict from 1956 that was found is in",
+  "why": "Line 461: Solomonoff's summary is \"the only verdict of 1956 in the dossier\" (line 498: in what \"the researcher opened\"), not the only one there was."
+ },
+ {
+  "old": "sent out a typed list of 47 names.",
+  "new": "sent out a typed list of names, 47 by the researcher's count.",
+  "why": "Lines 383-385: \"47 names\" is tagged \"R for the counts, which are the researcher's\"."
+ }
+]

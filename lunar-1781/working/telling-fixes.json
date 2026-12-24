@@ -1,0 +1,12 @@
+[
+ {
+  "old": "*Keir's house, in or near Birmingham, 2 July 1781*",
+  "new": "*Keir's house, 2 July 1781*",
+  "why": "Chapter line 478 and the Place row say where Keir's house stood was not found."
+ },
+ {
+  "old": "In that year the third of March was a Sunday. ",
+  "new": "",
+  "why": "Chapter lines 199-201 give the weekday only as the researcher's reckoning, tagged [R]."
+ }
+]

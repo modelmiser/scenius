@@ -1,0 +1,17 @@
+[
+ {
+  "old": "and no letter of the time mentions it.",
+  "new": "and no text of the time that was read mentions it.",
+  "why": "Chapter lines 150-151 say only that no text of the time that the researcher read mentions the dinner."
+ },
+ {
+  "old": "Kennedy's own letters are not in print, but he kept the replies.",
+  "new": "Kennedy's own letters are not printed in anything read, but he kept the replies.",
+  "why": "Chapter lines 153-154 and 505-506 [R]: not printed in anything read, not 'not in print'."
+ },
+ {
+  "old": "No text of the time calls it a dinner.",
+  "new": "No text of the time that was read calls it a dinner.",
+  "why": "Chapter line 36 bounds this to texts of the time that were read."
+ }
+]

@@ -1,0 +1,4 @@
+[
+  {"old": "A projector lent by a NASA centre threw the picture on the screen.", "new": "A projector threw the picture on the screen. Texts of the time say it was lent by a NASA centre.", "why": "Chapter lines 168-177 attribute the loan to texts of the time against Engelbart's later memory of a rental, and line 538 lists lent-or-rented as not settled."},
+  {"old": "appears in nothing written at the time.", "new": "appears in nothing of the time that was read.", "why": "Chapter lines 507-508 say only that the name is in nothing of the time that was read."}
+]

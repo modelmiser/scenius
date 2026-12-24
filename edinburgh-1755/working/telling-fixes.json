@@ -1,0 +1,17 @@
+[
+ {
+  "old": "No text of those months names one of them.",
+  "new": "No text of those months that was opened names one of them.",
+  "why": "Chapter lines 48-49 and 68-70 limit this to texts \"that was opened\" and say the pamphlet of 1756 was not opened."
+ },
+ {
+  "old": "No text of the time says there was a secret.",
+  "new": "No text of the time that was opened says there was a secret.",
+  "why": "Chapter lines 327-328 say \"No text of the time that was opened\"."
+ },
+ {
+  "old": "That is first said in the book of 1807",
+  "new": "Among the texts opened that is first said in the book of 1807",
+  "why": "Chapter lines 445-446: \"Among the texts opened this is first said in 1807\"; the pamphlet of 1756 was not opened."
+ }
+]

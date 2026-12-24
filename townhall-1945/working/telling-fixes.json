@@ -1,0 +1,12 @@
+[
+ {
+  "old": "# Seven discs cut backstage",
+  "new": "# Discs cut in the hall",
+  "why": "Lines 153-160: \"seven 12-inch acetate discs\" and \"engineered backstage\" are one 2005 article's words, read only as pasted on a web forum [D, second-hand]; what the chapter states itself is that someone cut the concert onto acetate discs in the hall."
+ },
+ {
+  "old": "A newspaper article of 2005 described the find",
+  "new": "A newspaper article of 2005, read only as pasted on a web forum, described the find",
+  "why": "Lines 154-159: the researcher read the article \"only as pasted by a member of a web forum\"; the quoted words are \"as quoted there\" [D, second-hand]."
+ }
+]

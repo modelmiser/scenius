@@ -1,0 +1,17 @@
+[
+ {
+  "old": "The secretary wrote on his letter:",
+  "new": "The administrative secretary wrote on his letter:",
+  "why": "Lines 169-170: it was \"the administrative secretary\" who wrote on van Aubel's letter; the conference secretary (Verschaffelt, line 181) is a different office, and the telling later uses \"the secretary's notes\" for the notes of Bohr's reply, so the bare word makes the two one person."
+ },
+ {
+  "old": "The general discussion came at the end of the week.",
+  "new": "The general discussion was the last part of the conference.",
+  "why": "Lines 213-220 and 434: Friday afternoon and Saturday morning is the editors' \"tentative reconstruction\" [R]; a Kramers letter says Thursday, and the days are listed as not settled. Line 101 gives only \"the last part of a conference\"."
+ },
+ {
+  "old": "is Bohr's own, written in 1949.",
+  "new": "is Bohr's own, published in 1949.",
+  "why": "Lines 378 and 401-402: the chapter says Bohr \"published his account\" in 1949; it does not say when it was written."
+ }
+]

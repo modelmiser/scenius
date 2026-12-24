@@ -4,10 +4,13 @@ Thirty short histories of groups of people who made a new kind of work near
 each other: a way of playing, a magazine, a machine, a theory. Brian Eno's
 word for such a group's shared talent is "scenius".
 
-Each chapter is built on one occasion that a record of the time documents,
-usually one day or one night: a night at a club, the first number of a
-magazine, a meeting in a coffee-house. It tells that occasion and what the
-record shows of the group around it.
+Each is built on one occasion that a record of the time documents, usually
+one day or one night: a night at a club, the first number of a magazine, a
+meeting in a coffee-house.
+
+Each comes in two forms. The **telling** is about 500 words and is the
+place to start. The **chapter** behind it is the evidence: the same
+occasion claim by claim, with a tag on each claim saying what supports it.
 
 Not every occasion turned out to show a group at work. Some show an
 exhibition, a programme, one man's hired staff, or a day that cannot be
@@ -15,45 +18,46 @@ fixed. Where that is so, the chapter says it.
 
 ## The chapters
 
-Start with any of them. They run by date and do not depend on one another.
+Each link opens a telling. They run by date and do not depend on one
+another.
 
-1. [Gresham College, London, November 28, 1660](royalsociety-1660/chapter.md)
-2. [The Oxford "Holy Club": one member's week at the prisons, 25 July to 1 August 1732](holyclub-1730/chapter.md)
-3. [The Society of Arts, London: the meetings at Rawthmell's coffee-house, 22 and 29 March 1754](arts-1754/chapter.md)
-4. [The Lunar Society at Keir's house, July 1781](lunar-1781/chapter.md)
-5. [Spring Gardens, London, November 1797](anti-jacobin-1797/chapter.md)
-6. [The first number of the Edinburgh Review, Edinburgh, autumn 1802](edinburgh-1802/chapter.md)
-7. [Casa Lanfranchi, Pisa, July 1822](liberal-1822/chapter.md)
-8. [George Ripley's house, Boston, September 19, 1836](transcendental-1836/chapter.md)
-9. [Brook Farm, West Roxbury, April 1841](brookfarm-1841/chapter.md)
-10. [72 Newman Street, December 19, 1849](prb-1849/chapter.md)
-11. [The Alpine Club, London: the meeting at Ashley's Hotel, 22 December 1857](alpineclub-1857/chapter.md)
-12. [35 boulevard des Capucines, Paris, April 15, 1874](impressionists-1874/chapter.md)
-13. [Edison's laboratory, Menlo Park, New Jersey: the night of 21-22 October 1879](menlopark-1879/chapter.md)
-14. [The Indian National Congress, Bombay: the first sitting, 28 to 30 December 1885](congress-1885/chapter.md)
-15. [Hull-House, Chicago: the founding, May to September 1889](hullhouse-1889/chapter.md)
-16. [The Secession's first exhibition, Vienna, March 1898](secession-1898/chapter.md)
-17. [38 Great Ormond Street, March 28, 1914](vorticists-1914/chapter.md)
-18. [The wharf at Provincetown, July 28, 1916](provincetown-1916/chapter.md)
-19. [The Civic Club, New York, March 21, 1924](harlem-1924/chapter.md)
-20. [The General Discussion, Brussels, October 1927](quantum-1927/chapter.md)
-21. [Bar du Château, Paris, March 11, 1929](chateau-1929/chapter.md)
-22. [Monday Night at Minton's, 1941](minton-1941/chapter.md)
-23. [Town Hall, New York, June 22, 1945](townhall-1945/chapter.md)
-24. [Hanover, New Hampshire, July 23, 1956](dartmouth-1956/chapter.md)
-25. [The PDP-1 at MIT, April 1962](spacewar-1962/chapter.md)
-26. [San Francisco, December 9, 1968](engelbart-1968/chapter.md)
-27. [Wednesday Night in Gordon French's Garage, 1975](homebrew-1975/chapter.md)
-28. [Taft High School field, the Bronx, June 1978](bronx-1978/chapter.md)
-29. [7th St. Entry, Minneapolis, September 5, 1981](entry-1981/chapter.md)
-30. [Wednesday Night at the OK Hotel, 1991](seattle-1991/chapter.md)
+1. [A shilling a week](royalsociety-1660/README.md). Gresham College, London, November 28, 1660
+2. [One man's rounds](holyclub-1730/README.md). The Oxford "Holy Club": one member's week at the prisons, 25 July to 1 August 1732
+3. [Thirty pounds for cobalt](arts-1754/README.md). The Society of Arts, London: the meetings at Rawthmell's coffee-house, 22 and 29 March 1754
+4. [Two sentences about a dinner](lunar-1781/README.md). The Lunar Society at Keir's house, July 1781
+5. [A poem made in half an hour](anti-jacobin-1797/README.md). Spring Gardens, London, November 1797
+6. [Dr Parr's wig](edinburgh-1802/README.md). The first number of the Edinburgh Review, Edinburgh, autumn 1802
+7. [Lord B. takes some books](liberal-1822/README.md). Casa Lanfranchi, Pisa, July 1822
+8. [The spout and the flowing water](transcendental-1836/README.md). George Ripley's house, Boston, September 19, 1836
+9. [A polar Paradise](brookfarm-1841/README.md). Brook Farm, West Roxbury, April 1841
+10. [Six votes to four](prb-1849/README.md). 72 Newman Street, December 19, 1849
+11. [The rule about 13,000 feet](alpineclub-1857/README.md). The Alpine Club, London: the meeting at Ashley's Hotel, 22 December 1857
+12. [The word on the door](impressionists-1874/README.md). 35 boulevard des Capucines, Paris, April 15, 1874
+13. [The lamp called No. 9](menlopark-1879/README.md). Edison's laboratory, Menlo Park, New Jersey: the night of 21-22 October 1879
+14. [A hall lent at Bombay](congress-1885/README.md). The Indian National Congress, Bombay: the first sitting, 28 to 30 December 1885
+15. [The house next door to the corner of Polk](hullhouse-1889/README.md). Hull-House, Chicago: the founding, May to September 1889
+16. [The flowers timed for opening day](secession-1898/README.md). The Secession's first exhibition, Vienna, March 1898
+17. [Cubist curtains](vorticists-1914/README.md). 38 Great Ormond Street, March 28, 1914
+18. [A trunk full of plays](provincetown-1916/README.md). The wharf at Provincetown, July 28, 1916
+19. [A dinner for about one hundred and ten](harlem-1924/README.md). The Civic Club, New York, March 21, 1924
+20. [The reply that was left out of the book](quantum-1927/README.md). The General Discussion, Brussels, October 1927
+21. [The summons was strictly personal](chateau-1929/README.md). Bar du Château, Paris, March 11, 1929
+22. [A student with a disc cutter](minton-1941/README.md). Monday Night at Minton's, 1941
+23. [Discs cut in the hall](townhall-1945/README.md). Town Hall, New York, June 22, 1945
+24. [Five names on a Monday](dartmouth-1956/README.md). Hanover, New Hampshire, July 23, 1956
+25. [The battle continued](spacewar-1962/README.md). The PDP-1 at MIT, April 1962
+26. [Thirty miles from the computer](engelbart-1968/README.md). San Francisco, December 9, 1968
+27. [A dollar each, and a machine that blinked](homebrew-1975/README.md). Wednesday Night in Gordon French's Garage, 1975
+28. [A warm Friday at Taft High](bronx-1978/README.md). Taft High School field, the Bronx, June 1978
+29. [The live album that was not issued](entry-1981/README.md). 7th St. Entry, Minneapolis, September 5, 1981
+30. [The seventeenth song](seattle-1991/README.md). Wednesday Night at the OK Hotel, 1991
 
 Two further chapters tell groups nothing came of:
 
-- [The first "Edinburgh Review": the appearance of Number I, 26 August 1755](edinburgh-1755/chapter.md), set beside [The first number of the Edinburgh Review, Edinburgh, autumn 1802](edinburgh-1802/chapter.md).
-- [Fruitlands, Harvard, Massachusetts: a visitor's first days, 11 to 13 July 1843](fruitlands-1843/chapter.md), set beside [Brook Farm, West Roxbury, April 1841](brookfarm-1841/chapter.md).
+- [The review nobody signed](edinburgh-1755/README.md). The first "Edinburgh Review": the appearance of Number I, 26 August 1755. Set beside [Dr Parr's wig](edinburgh-1802/README.md).
+- [Five answers after breakfast](fruitlands-1843/README.md). Fruitlands, Harvard, Massachusetts: a visitor's first days, 11 to 13 July 1843. Set beside [A polar Paradise](brookfarm-1841/README.md).
 
-## Reading a chapter
+## Reading a full chapter
 
 - **Tags.** **[D]** means documented: a text of the time says so. **[R]**
   means reconstructed: later memory, one later account, or inference. A tag
@@ -61,7 +65,7 @@ Two further chapters tell groups nothing came of:
 - **Inside and outside.** Each chapter draws a line between the group and
   outsiders and says where the line comes from. The line is the book's
   ruling and not any source's.
-- **The driver sheet.** Each chapter ends with a sheet of fifteen graded
+- **The driver sheet.** Each full chapter ends with a sheet of fifteen graded
   rows. It was made so that the chapters could be compared. The comparison
   showed little (see the appendix), and the sheet can be skipped.
 - **Beside each chapter:** `SOURCES.md` lists what it was written from and
@@ -71,8 +75,10 @@ Two further chapters tell groups nothing came of:
 
 ## How far to trust it
 
-The chapters were researched, written and checked by Claude, Anthropic's AI
-model, under one person's direction. No historian has reviewed them. A
+The chapters and tellings were researched, written and checked by Claude,
+Anthropic's AI model, under one person's direction. No historian has
+reviewed them. Each telling was written from its chapter alone and checked
+once against it. A
 fact-check by the same kind of model that wrote the text is not an
 independent review. Many sources were read as scans or machine text, and
 sources behind a paywall were left unread. Each chapter's `CHECKED.md`, and

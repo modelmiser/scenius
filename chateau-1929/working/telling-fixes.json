@@ -1,0 +1,22 @@
+[
+ {
+  "old": "On 6 March 1929 a notice went out to fifty-two writers and painters in Paris.",
+  "new": "A notice dated 6 March 1929 summoned writers and painters in Paris, fifty-two by a count of its printed list.",
+  "why": "Lines 140 and 147: the notice \"is dated 6 March\" (the chapter does not say when it went out), and 52 is \"a count of the printed list\", not the source's figure."
+ },
+ {
+  "old": "By that account thirty-two people were present, and Breton set Trotsky aside.",
+  "new": "That account lists thirty-two people as present, and by it Breton set Trotsky aside.",
+  "why": "Lines 196-206: 32 is the authors' list (31 names and the chairman); the same account, in a footnote, has Masson come who is not on the list, so the account does not say 32 were present."
+ },
+ {
+  "old": "The account has Vailland answer that he thought himself",
+  "new": "Before the reading, the account has Vailland declare that he thought himself",
+  "why": "Lines 247-259: in the account Vailland's workman-who-makes-shells remark comes after Aragon's two examples and BEFORE the two articles are read aloud (\"Two articles were then read aloud\"); the telling places it after the reading, as an answer to it."
+ },
+ {
+  "old": "for a new review.",
+  "new": "for a review.",
+  "why": "Lines 299-301: Daumal has a plan \"for a review of 'polemic and satire'\"; the chapter does not call it new."
+ }
+]

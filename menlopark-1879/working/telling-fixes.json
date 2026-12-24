@@ -1,0 +1,52 @@
+[
+ {
+  "old": "He did not have it. What he had, by November, was a contract.",
+  "new": "What he had, by November, was a contract.",
+  "why": "Lines 135-141: the chapter gives the Sun report without judging it; \"He did not have it\" is not stated anywhere in the chapter."
+ },
+ {
+  "old": "A new company paid him $30,000 in cash and most of its stock",
+  "new": "A company agreed to pay him $30,000 in cash and to issue him most of its stock",
+  "why": "Lines 154-158: the chapter never calls the company new and says it agreed to issue stock and to pay, not that it paid."
+ },
+ {
+  "old": "he had told the lawyer who arranged it,",
+  "new": "he had written to a lawyer who had offered to deal with men of money for him,",
+  "why": "Lines 143-152: Lowrey offered to deal with men of money and Edison wrote to him; the chapter does not say Lowrey arranged the contract."
+ },
+ {
+  "old": "Gas shares had tumbled at the first announcement. A year later, the *Scientific American* wrote that Edison's delay had",
+  "new": "In October 1879 the *Scientific American* wrote that gas stocks had tumbled, and that Edison's delay had",
+  "why": "Lines 286-297: the tumble is the Scientific American's own retrospect of 18 Oct. 1879, with no \"first announcement\" given as its cause or date."
+ },
+ {
+  "old": "Charles Batchelor, Edison's principal experimental assistant.",
+  "new": "Charles Batchelor, whom the modern editors call Edison's principal experimental assistant.",
+  "why": "Lines 165-173: the description is the modern editors' words, tagged R, and is stated flatly in the telling."
+ },
+ {
+  "old": "a numbered list of whatever else was to hand:",
+  "new": "a numbered list of other things:",
+  "why": "Lines 225-231: the chapter gives the list but not that its materials were whatever was to hand."
+ },
+ {
+  "old": "That is the whole record of the famous night.",
+  "new": "That is Batchelor's record of the night.",
+  "why": "Lines 248-254 and 211-214: Upton's notebook entry and Edison's drawing are also part of the record of the two days."
+ },
+ {
+  "old": "The lamp burned about fourteen and a half hours, not the forty",
+  "new": "By the notebook's hours the lamp was alight about fourteen and a half hours, not the forty",
+  "why": "Lines 243-244: the fourteen and a half hours is tagged R, a count from the notebook page, not a flat fact."
+ },
+ {
+  "old": "In England, J. W. Swan wrote",
+  "new": "J. W. Swan wrote",
+  "why": "Lines 448-454: the chapter does not place Swan in England."
+ },
+ {
+  "old": "So the record of that night is a numbered list of eleven things tried, one of which stayed lit, written up by an assistant at nine the next morning.",
+  "new": "So Batchelor's record of that night is a numbered list of eleven things tried, one of which stayed lit, in an entry headed nine the next morning.",
+  "why": "Lines 187 and 238: the entry is headed 9 A.M. but records events to 3 pm and after, so the chapter does not say it was written up at nine."
+ }
+]

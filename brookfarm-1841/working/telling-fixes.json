@@ -1,0 +1,22 @@
+[
+ {
+  "old": "So in April a few people began",
+  "new": "So in the spring of 1841 a few people began",
+  "why": "Chapter lines 24-26 say 'in the spring of 1841' and lines 35-36 say the founders' first day is not in the record; April is not given as the beginning."
+ },
+ {
+  "old": "There were eight cows, and one more,",
+  "new": "There was a herd of eight, and one more,",
+  "why": "Chapter lines 232-233 give a herd and 'eight of our own', not eight cows."
+ },
+ {
+  "old": "and he was elected to its committee of finance and put down for two shares.",
+  "new": "and he was elected to its committee of finance. The subscription table, which gives no day, has him down for two shares.",
+  "why": "Chapter lines 346-352: the table with Hawthorne's two shares 'gives no day', so it cannot be placed in that week."
+ },
+ {
+  "old": "no source says who the man was",
+  "new": "no source opened says who the man was",
+  "why": "Chapter lines 270-271 say 'No source opened says who he was'."
+ }
+]
