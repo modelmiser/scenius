@@ -3,7 +3,7 @@
 *Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
 the marks used for sources and the history of this text are under "About
 this text" at the foot. Sources are listed in `SOURCES.md` and the row
-definitions are in `METHOD.md`.*
+definitions are in `appendix/METHOD.md`.*
 
 ## What this is about
 
@@ -495,7 +495,7 @@ at any rate at *present* ;" [D]
 
 ## Driver sheet
 
-Rows are defined in the project `METHOD.md`. The work is the journal and what
+Rows are defined in the project `appendix/METHOD.md`. The work is the journal and what
 was printed in it. *The group* is the four persons inside by the ruling:
 Byron, Shelley, Leigh Hunt and John Hunt. *The scene* is the group with its
 journal, from August 1821 to the end of 1823.
@@ -567,7 +567,7 @@ days.
 ## About this text
 
 This is `working/chapter-v3.md` with its opening notes moved here and "the
-README" written as "the method page" (`METHOD.md`); nothing else differs.
+README" written as "the method page" (`appendix/METHOD.md`); nothing else differs.
 `CHECKED.md` cites the line numbers of that file. The notes, newest first:
 
 *Version 3 (2026-12-17). Version 2 was read through once

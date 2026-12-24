@@ -3,7 +3,7 @@
 *Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
 the marks used for sources and the history of this text are under "About
 this text" at the foot. Sources are listed in `SOURCES.md` and the row
-definitions are in `METHOD.md`.*
+definitions are in `appendix/METHOD.md`.*
 
 ## What this is about
 
@@ -181,7 +181,7 @@ settle it.
 
 ## Driver sheet
 
-Rows are defined in the project `METHOD.md`. Each cell names its scale.
+Rows are defined in the project `appendix/METHOD.md`. Each cell names its scale.
 
 | Driver | Minton's, 1941 | Evidence |
 |---|---|---|
@@ -234,7 +234,7 @@ does not. [R, our inference.]
 ## About this text
 
 This is `working/chapter-v10.md` with its opening notes moved here and "the
-README" written as "the method page" (`METHOD.md`); nothing else differs.
+README" written as "the method page" (`appendix/METHOD.md`); nothing else differs.
 `CHECKED.md` cites the line numbers of that file. The notes, newest first:
 
 *Version 10 (2026-12-16). Row 15, Own account, was added to the driver sheet:
@@ -260,7 +260,7 @@ sentence: Outside resources, formerly under "What has no row", is now row 12
 of the driver sheet (added to the project's list on 2026-12-14). Version 3 was
 corrected against `factcheck-v2.md` (72 claims checked in version 2). Since
 then the driver sheet was re-filled against the row definitions in the project
-`METHOD.md` (version 4), and the Place row, a sentence naming the kind of
+`appendix/METHOD.md` (version 4), and the Place row, a sentence naming the kind of
 night and a "What has no row" section were added (version 5). The wording new
 since version 2 has not had its own check. Evidence tags: **[D]** documented,
 a source says so. **[R]** reconstructed, resting on later memoir, one account,

@@ -3,7 +3,7 @@
 *Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
 the marks used for sources and the history of this text are under "About
 this text" at the foot. Sources are listed in `SOURCES.md` and the row
-definitions are in `METHOD.md`.*
+definitions are in `appendix/METHOD.md`.*
 
 ## What this is about
 
@@ -464,7 +464,7 @@ art". [R, web page, relayed; tr.]
 
 ## Driver sheet
 
-Rows are defined in the project `METHOD.md`. The work is the group's pictures,
+Rows are defined in the project `appendix/METHOD.md`. The work is the group's pictures,
 sculpture, rooms and journal. *The room* is the Gartenbaugesellschaft's
 building during the first exhibition. *The group* is the Vereinigung. *The
 scene* is as ruled near the head of the chapter, January 1897 to the end of
@@ -538,7 +538,7 @@ opened.
 ## About this text
 
 This is `working/chapter-v4.md` with its opening notes moved here and "the
-README" written as "the method page" (`METHOD.md`); nothing else differs.
+README" written as "the method page" (`appendix/METHOD.md`); nothing else differs.
 `CHECKED.md` cites the line numbers of that file. The notes, newest first:
 
 *Version 4 (2026-12-21): Incumbent goes from present to strong, by the ruling on "independent" in the project's

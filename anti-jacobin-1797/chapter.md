@@ -3,7 +3,7 @@
 *Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
 the marks used for sources and the history of this text are under "About
 this text" at the foot. Sources are listed in `SOURCES.md` and the row
-definitions are in `METHOD.md`.*
+definitions are in `appendix/METHOD.md`.*
 
 Two limits apply throughout. The paper was read only in a collected edition of
 1799, called on its title page "Fourth Edition, Revised and Corrected", and
@@ -492,7 +492,7 @@ any print. [R, relayed] Of the time there is Frere's "our".
 
 ## Driver sheet
 
-Rows are defined in the project `METHOD.md`. The work is the paper: its prose
+Rows are defined in the project `appendix/METHOD.md`. The work is the paper: its prose
 against other newspapers and its verse. *The room* is Spring Gardens as
 Frere's letter gives it on 14 November 1797. *The group* is Frere and Canning,
 by the ruling, and is two persons. *The scene* is those two and the paper,
@@ -564,7 +564,7 @@ and printed, with cuts, in 1909.
 ## About this text
 
 This is `working/chapter-v3.md` with its opening notes moved here and "the
-README" written as "the method page" (`METHOD.md`); nothing else differs.
+README" written as "the method page" (`appendix/METHOD.md`); nothing else differs.
 `CHECKED.md` cites the line numbers of that file. The notes, newest first:
 
 *Version 3 (2026-12-17). Version 2 was read through once

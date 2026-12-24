@@ -3,7 +3,7 @@
 *Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
 the marks used for sources and the history of this text are under "About
 this text" at the foot. Sources are listed in `SOURCES.md` and the row
-definitions are in `METHOD.md`.*
+definitions are in `appendix/METHOD.md`.*
 
 ## What this is about
 
@@ -523,7 +523,7 @@ the first "Blast". [D; D, relayed, for 1915]
 
 ## Driver sheet
 
-Rows are defined in the project `METHOD.md`. The work is Vorticist pictures,
+Rows are defined in the project `appendix/METHOD.md`. The work is Vorticist pictures,
 sculpture, decorated objects and writing. *The room* is the studio at 38 Great
 Ormond Street on 28 March 1914. *The group* and *the scene* are the thirteen
 people inside by the ruling, with the house and "Blast". Rows on how the group
@@ -579,7 +579,7 @@ the house a director and an address. The word is in "Blast", dated 20 June.
 ## About this text
 
 This is `working/chapter-v3.md` with its opening notes moved here and "the
-README" written as "the method page" (`METHOD.md`); nothing else differs.
+README" written as "the method page" (`appendix/METHOD.md`); nothing else differs.
 `CHECKED.md` cites the line numbers of that file. The notes, newest first:
 
 *Version 3 (2026-12-17). Draft 1 after its one fact-check (`factcheck.md`) and

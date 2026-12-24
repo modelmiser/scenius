@@ -3,7 +3,7 @@
 *Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
 the marks used for sources and the history of this text are under "About
 this text" at the foot. Sources are listed in `SOURCES.md` and the row
-definitions are in `METHOD.md`.*
+definitions are in `appendix/METHOD.md`.*
 
 Three limits apply throughout. No account of the opening day itself was
 opened, so the rooms are known only for the run of the show. No Paris daily
@@ -542,7 +542,7 @@ in anything earlier than the web pages. [R]
 
 ## Driver sheet
 
-Rows are defined in the project `METHOD.md`. The work is the pictures and
+Rows are defined in the project `appendix/METHOD.md`. The work is the pictures and
 prints shown. *The room* is the rooms at 35 boulevard des Capucines over the
 31 days. *The person* is one member. *The group* is the company of 1874. *The
 scene* is, by the ruling at the head of the chapter, the catalogue's
@@ -625,7 +625,7 @@ pictures. Nobody whose words were opened wrote down the opening day.
 ## About this text
 
 This is `working/chapter-v6.md` with its opening notes moved here and "the
-README" written as "the method page" (`METHOD.md`); nothing else differs.
+README" written as "the method page" (`appendix/METHOD.md`); nothing else differs.
 `CHECKED.md` cites the line numbers of that file. The notes, newest first:
 
 *Version 6 (2026-12-16). Row 15, Own account, was added to the driver sheet:

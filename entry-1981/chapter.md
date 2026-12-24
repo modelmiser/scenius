@@ -3,7 +3,7 @@
 *Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
 the marks used for sources and the history of this text are under "About
 this text" at the foot. Sources are listed in `SOURCES.md` and the row
-definitions are in `METHOD.md`.*
+definitions are in `appendix/METHOD.md`.*
 
 Five limits apply throughout. Nobody on this project has listened to or
 watched any recording, so the music is described in the words of reviewers and
@@ -492,7 +492,7 @@ the other. It does not support an immediate signing or a rejection in 1979.
 
 ## Driver sheet
 
-Rows are defined in the project `METHOD.md`. The work is two bands' songs,
+Rows are defined in the project `appendix/METHOD.md`. The work is two bands' songs,
 played and recorded. *The room* is the 7th St. Entry on September 5, 1981.
 *The group* is one band and the people who worked for it. *The scene* is as
 defined at the head of the chapter: the Minneapolis and St. Paul bands, rooms,
@@ -565,7 +565,7 @@ report of it written afterwards was found.
 ## About this text
 
 This is `working/chapter-v5.md` with its opening notes moved here and "the
-README" written as "the method page" (`METHOD.md`); nothing else differs.
+README" written as "the method page" (`appendix/METHOD.md`); nothing else differs.
 `CHECKED.md` cites the line numbers of that file. The notes, newest first
 ("whose header follows" means the next note below):
 

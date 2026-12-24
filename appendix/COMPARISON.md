@@ -1,8 +1,8 @@
-# Conclusion: what thirty sheets show
+# What thirty sheets show
 
 The sheet was built to find what scenes have in common. Laid side by side,
 the thirty sheets mostly show something else: what kind of record each
-scene left. This chapter sets out why. The working record of the
+scene left. This page sets out why. The working record of the
 comparison, pass by pass, is in [compare/FINDINGS.md](compare/FINDINGS.md),
 and the grades are in [compare/grades.md](compare/grades.md).
 

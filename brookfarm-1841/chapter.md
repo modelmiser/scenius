@@ -3,7 +3,7 @@
 *Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
 the marks used for sources and the history of this text are under "About
 this text" at the foot. Sources are listed in `SOURCES.md` and the row
-definitions are in `METHOD.md`.*
+definitions are in `appendix/METHOD.md`.*
 
 ## What this is about
 
@@ -483,7 +483,7 @@ was the unfinished Phalanstery, by Frothingham and Swift. The auction was on
 
 ## Driver sheet
 
-Rows are defined in the project `METHOD.md`. The work is the way of living and
+Rows are defined in the project `appendix/METHOD.md`. The work is the way of living and
 working the group set up, with its school. *The room* is the farmhouse and
 barn on 12 to 16 April 1841. *The group* and *the scene* are as ruled at the
 head of the chapter, from April 1841 to the end of 1841. The occasion is a
@@ -558,7 +558,7 @@ disagree.
 ## About this text
 
 This is `working/chapter-v3.md` with its opening notes moved here and "the
-README" written as "the method page" (`METHOD.md`); nothing else differs.
+README" written as "the method page" (`appendix/METHOD.md`); nothing else differs.
 `CHECKED.md` cites the line numbers of that file. The notes, newest first:
 
 *Version 3 (2026-12-18). Version 2 was read through once (`readthrough-v2.md`,

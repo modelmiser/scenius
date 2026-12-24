@@ -3,7 +3,7 @@
 *Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
 the marks used for sources and the history of this text are under "About
 this text" at the foot. Sources are listed in `SOURCES.md` and the row
-definitions are in `METHOD.md`.*
+definitions are in `appendix/METHOD.md`.*
 
 Three limits apply throughout. Almost everything tagged [D] comes from four
 articles: two dated 1 July 1978, by two reporters who made one trip together,
@@ -480,7 +480,7 @@ jockeys their records, and a trade paper wrote about them. [D]
 
 ## Driver sheet
 
-Rows are defined in the project `METHOD.md`. The work is the playing of breaks
+Rows are defined in the project `appendix/METHOD.md`. The work is the playing of breaks
 for dancers, and the talk and dancing that went with it. *The room* is the
 Taft High School field on a Friday evening in June 1978. *The group* is Herc
 and his helpers. *The scene* is as ruled at the head of the chapter. *The
@@ -554,7 +554,7 @@ two ways in his own later accounts.
 ## About this text
 
 This is `working/chapter-v6.md` with its opening notes moved here and "the
-README" written as "the method page" (`METHOD.md`); nothing else differs.
+README" written as "the method page" (`appendix/METHOD.md`); nothing else differs.
 `CHECKED.md` cites the line numbers of that file. The notes, newest first:
 
 *Version 6 (2026-12-17). On the owner's decision that the method page's wording for

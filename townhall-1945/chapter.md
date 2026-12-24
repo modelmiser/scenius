@@ -3,7 +3,7 @@
 *Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
 the marks used for sources and the history of this text are under "About
 this text" at the foot. Sources are listed in `SOURCES.md` and the row
-definitions are in `METHOD.md`.*
+definitions are in `appendix/METHOD.md`.*
 
 Eight limits apply throughout. First, nobody on this project listened to the
 recording of the concert. What is on the discs comes from one published
@@ -478,7 +478,7 @@ promoters' May concert came first. [D]
 
 ## Driver sheet
 
-Rows are defined in the project `METHOD.md`. The work is a way of playing
+Rows are defined in the project `appendix/METHOD.md`. The work is a way of playing
 jazz. *The room* is Town Hall on June 22, 1945. *The band* is the Gillespie
 quintet. *The scene* is the New York players and the 52nd Street clubs, 1943
 to 1945. *The industry* is the record companies, the union and the press.
@@ -569,7 +569,7 @@ in a room, if its documents could be read.
 ## About this text
 
 This is `working/chapter-v5.md` with its opening notes moved here and "the
-README" written as "the method page" (`METHOD.md`); nothing else differs.
+README" written as "the method page" (`appendix/METHOD.md`); nothing else differs.
 `CHECKED.md` cites the line numbers of that file. The notes, newest first:
 
 *Version 5 (2026-12-16). Row 15, Own account, was added to the driver sheet:

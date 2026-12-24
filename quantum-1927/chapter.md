@@ -3,7 +3,7 @@
 *Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
 the marks used for sources and the history of this text are under "About
 this text" at the foot. Sources are listed in `SOURCES.md` and the row
-definitions are in `METHOD.md`.*
+definitions are in `appendix/METHOD.md`.*
 
 Four limits apply throughout. First, nearly everything from the meeting
 reaches this chapter through one book: Guido Bacciagaluppi and Antony
@@ -424,7 +424,7 @@ earlier author agrees. [D that they say so.] He did not answer Kramers.
 
 ## Driver sheet
 
-Rows are defined in the project `METHOD.md`. "The work" is a theory of how
+Rows are defined in the project `appendix/METHOD.md`. "The work" is a theory of how
 atoms and light behave. *The room* is the conference and its general
 discussion. *The scene* is the people making the theory from mid-1925 to late
 1927.
@@ -501,7 +501,7 @@ makers whose posts were found held university posts.
 ## About this text
 
 This is `working/chapter-v8.md` with its opening notes moved here and "the
-README" written as "the method page" (`METHOD.md`); nothing else differs.
+README" written as "the method page" (`appendix/METHOD.md`); nothing else differs.
 `CHECKED.md` cites the line numbers of that file. The notes, newest first:
 
 *Version 8 (2026-12-16). Row 15, Own account, was added to the driver sheet:

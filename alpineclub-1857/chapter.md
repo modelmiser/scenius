@@ -3,7 +3,7 @@
 *Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
 the marks used for sources and the history of this text are under "About
 this text" at the foot. Sources are listed in `SOURCES.md` and the row
-definitions are in `METHOD.md`.*
+definitions are in `appendix/METHOD.md`.*
 
 ## What this is about
 
@@ -457,7 +457,7 @@ Murray's handbook for Switzerland of 1854 in support. [R, M-later]
 
 ## Driver sheet
 
-Rows are defined in the project `METHOD.md`. The work is the climbing of high
+Rows are defined in the project `appendix/METHOD.md`. The work is the climbing of high
 mountains and the club formed for it. *The room* is the meeting at Ashley's
 Hotel on 22 December 1857. *The group* is the club as its three circulars list
 it. *The scene* is as ruled at the head of the chapter. Because the occasion
@@ -520,7 +520,7 @@ the span. [R, M-later] No row is strong.
 ## About this text
 
 This is `working/chapter-v3.md` with its opening notes moved here and "the
-README" written as "the method page" (`METHOD.md`); nothing else differs.
+README" written as "the method page" (`appendix/METHOD.md`); nothing else differs.
 `CHECKED.md` cites the line numbers of that file. The notes, newest first:
 
 *Version 3 (2026-12-20), made from version 2 by cuts, source words and a few

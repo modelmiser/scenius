@@ -3,7 +3,7 @@
 *Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
 the marks used for sources and the history of this text are under "About
 this text" at the foot. Sources are listed in `SOURCES.md` and the row
-definitions are in `METHOD.md`.*
+definitions are in `appendix/METHOD.md`.*
 
 Two limits apply throughout. Most of the record is the laboratory's own or was
 supplied by it: its notebooks, a member's letters home, a member's magazine
@@ -460,7 +460,7 @@ the time in his new invention." [D, OUTSIDE, after the span, not re-read]
 
 ## Driver sheet
 
-Rows are defined in the project `METHOD.md`. The work is the carbon lamp and
+Rows are defined in the project `appendix/METHOD.md`. The work is the carbon lamp and
 what was needed to run it. *The room* is the laboratory on the night of 21-22
 October 1879. *The group* is the laboratory's men. *The scene* is as ruled at
 the head of the chapter, from 15 November 1878 to 31 December 1879. *The
@@ -527,7 +527,7 @@ No row is strong.
 ## About this text
 
 This is `working/chapter-v3.md` with its opening notes moved here and "the
-README" written as "the method page" (`METHOD.md`); nothing else differs.
+README" written as "the method page" (`appendix/METHOD.md`); nothing else differs.
 `CHECKED.md` cites the line numbers of that file. The notes, newest first:
 
 *Version 3 (2026-12-20), made from draft 1 by cuts and source words after one

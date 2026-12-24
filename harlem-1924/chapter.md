@@ -3,7 +3,7 @@
 *Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
 the marks used for sources and the history of this text are under "About
 this text" at the foot. Sources are listed in `SOURCES.md` and the row
-definitions are in `METHOD.md`.*
+definitions are in `appendix/METHOD.md`.*
 
 ## What this is about
 
@@ -537,7 +537,7 @@ no support for his being there.
 
 ## Driver sheet
 
-Rows are defined in the project `METHOD.md`. The work is the verse and prose
+Rows are defined in the project `appendix/METHOD.md`. The work is the verse and prose
 of the younger writers. *The room* is the Civic Club on 21 March 1924. *The
 group* is the Writers' Guild as the report names it. *The scene* is as ruled
 at the head of the chapter, drawn from the reports of 1924 and 1925. *The
@@ -606,7 +606,7 @@ to day or what they held about their own work.
 ## About this text
 
 This is `working/chapter-v5.md` with its opening notes moved here and "the
-README" written as "the method page" (`METHOD.md`); nothing else differs.
+README" written as "the method page" (`appendix/METHOD.md`); nothing else differs.
 `CHECKED.md` cites the line numbers of that file. The notes, newest first
 ("whose header follows" means the next note below):
 

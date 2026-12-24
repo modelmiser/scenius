@@ -3,7 +3,7 @@
 *Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
 the marks used for sources and the history of this text are under "About
 this text" at the foot. Sources are listed in `SOURCES.md` and the row
-definitions are in `METHOD.md`.*
+definitions are in `appendix/METHOD.md`.*
 
 ## What this is about
 
@@ -515,7 +515,7 @@ that earlier plays had been turned down or put off.
 
 ## Driver sheet
 
-Rows are defined in the project `METHOD.md`. The work is the one-act plays and
+Rows are defined in the project `appendix/METHOD.md`. The work is the one-act plays and
 their staging. *The room* is the fish-house on the wharf on 28 July 1916. *The
 group* is the players of the two summers, called the Provincetown Players from
 September 1916 on a text of the time. *The scene* is as ruled at the head of
@@ -593,7 +593,7 @@ of it written at the time were not opened.
 ## About this text
 
 This is `working/chapter-v3.md` with its opening notes moved here and "the
-README" written as "the method page" (`METHOD.md`); nothing else differs.
+README" written as "the method page" (`appendix/METHOD.md`); nothing else differs.
 `CHECKED.md` cites the line numbers of that file. The notes, newest first
 ("whose header follows" means the next note below):
 

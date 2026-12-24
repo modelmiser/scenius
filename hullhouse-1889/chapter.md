@@ -3,7 +3,7 @@
 *Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
 the marks used for sources and the history of this text are under "About
 this text" at the foot. Sources are listed in `SOURCES.md` and the row
-definitions are in `METHOD.md`.*
+definitions are in `appendix/METHOD.md`.*
 
 Two limits apply throughout. Most of what is in print about the first years is
 Jane Addams's own: two lectures of the summer of 1892, printed that autumn in
@@ -439,7 +439,7 @@ University Settlement nor a College Settlement". [D, as tagged above]
 
 ## Driver sheet
 
-Rows are defined in the project `METHOD.md`. The work is the settlement:
+Rows are defined in the project `appendix/METHOD.md`. The work is the settlement:
 living in the house, and its clubs, classes and services. *Group* is the
 residents named on the list of February 1894. *Scene* is as ruled at the head
 of the chapter, May 1889 to 1 February 1894. *Person* is one resident. Because
@@ -505,7 +505,7 @@ two different things.
 ## About this text
 
 This is `working/chapter-v3.md` with its opening notes moved here and "the
-README" written as "the method page" (`METHOD.md`); nothing else differs.
+README" written as "the method page" (`appendix/METHOD.md`); nothing else differs.
 `CHECKED.md` cites the line numbers of that file. The notes, newest first:
 
 *Version 3 (2026-12-20), made from version 2 by cuts, source words and a few

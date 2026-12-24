@@ -3,7 +3,7 @@
 *Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
 the marks used for sources and the history of this text are under "About
 this text" at the foot. Sources are listed in `SOURCES.md` and the row
-definitions are in `METHOD.md`.*
+definitions are in `appendix/METHOD.md`.*
 
 ## What this is about
 
@@ -240,7 +240,7 @@ give two percent, or $72,000.]
 
 ## Driver sheet
 
-Rows are defined in the project `METHOD.md`. Each cell names its scale.
+Rows are defined in the project `appendix/METHOD.md`. Each cell names its scale.
 
 | Driver | Seattle, 1991 | Evidence |
 |---|---|---|
@@ -303,7 +303,7 @@ somewhere else: by two label owners, by large labels' scouts, by broadcasters.
 ## About this text
 
 This is `working/chapter-v9.md` with its opening notes moved here and "the
-README" written as "the method page" (`METHOD.md`); nothing else differs.
+README" written as "the method page" (`appendix/METHOD.md`); nothing else differs.
 `CHECKED.md` cites the line numbers of that file. The notes, newest first:
 
 *Version 9 (2026-12-16). Row 15, Own account, was added to the driver sheet:

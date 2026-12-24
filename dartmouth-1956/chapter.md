@@ -3,7 +3,7 @@
 *Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
 the marks used for sources and the history of this text are under "About
 this text" at the foot. Sources are listed in `SOURCES.md` and the row
-definitions are in `METHOD.md`.*
+definitions are in `appendix/METHOD.md`.*
 
 Three limits apply throughout. Almost everything said in the rooms reaches us
 through one man, Ray Solomonoff, who wrote by hand for himself and had his own
@@ -528,7 +528,7 @@ fortnight in which neither man is listed.
 
 ## Driver sheet
 
-Rows are defined in the project `METHOD.md`. The work is papers, talks and
+Rows are defined in the project `appendix/METHOD.md`. The work is papers, talks and
 plans for programs on what the proposal called the artificial intelligence
 problem. *The room* is the session of Monday 23 July 1956 at Hanover. *The
 group* is those shown at Hanover in the weeks of the meeting. *The scene* is
@@ -610,7 +610,7 @@ The four who proposed the meeting left no notes of it that were found.
 ## About this text
 
 This is `working/chapter-v4.md` with its opening notes moved here and "the
-README" written as "the method page" (`METHOD.md`); nothing else differs.
+README" written as "the method page" (`appendix/METHOD.md`); nothing else differs.
 `CHECKED.md` cites the line numbers of that file. The notes, newest first
 ("whose header follows" means the next note below):
 

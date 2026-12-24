@@ -3,7 +3,7 @@
 *Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
 the marks used for sources and the history of this text are under "About
 this text" at the foot. Sources are listed in `SOURCES.md` and the row
-definitions are in `METHOD.md`.*
+definitions are in `appendix/METHOD.md`.*
 
 ## What this is about
 
@@ -596,7 +596,7 @@ In March 1850, over a piece by a contributor, John Orchard, that used the word
 
 ## Driver sheet
 
-Rows are defined in the project `METHOD.md`. The work is the group's pictures,
+Rows are defined in the project `appendix/METHOD.md`. The work is the group's pictures,
 sculpture and magazine. *The room* is the studio at 72 Newman Street on 19
 December 1849. *The group* is the seven. *The scene* is as ruled at the head
 of the chapter, London from May 1849 to the spring of 1850. *The industry* is
@@ -664,7 +664,7 @@ what would be printed. [D; R]
 ## About this text
 
 This is `working/chapter-v5.md` with its opening notes moved here and "the
-README" written as "the method page" (`METHOD.md`); nothing else differs.
+README" written as "the method page" (`appendix/METHOD.md`); nothing else differs.
 `CHECKED.md` cites the line numbers of that file. The notes, newest first
 ("whose header follows" means the next note below):
 

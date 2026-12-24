@@ -3,7 +3,7 @@
 *Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
 the marks used for sources and the history of this text are under "About
 this text" at the foot. Sources are listed in `SOURCES.md` and the row
-definitions are in `METHOD.md`.*
+definitions are in `appendix/METHOD.md`.*
 
 One limit applies throughout. Much of the record comes from one man, J. M.
 Graetz, who helped to make the program. He was joint author of the earliest
@@ -502,7 +502,7 @@ basically nonexistent concept." [R]
 
 ## Driver sheet
 
-Rows are defined in the project `METHOD.md`. The work is the program SPACEWAR!
+Rows are defined in the project `appendix/METHOD.md`. The work is the program SPACEWAR!
 and its controls. *The room* is the PDP-1's room in April 1962. *The group*
 and *the scene* are the seven persons inside by the ruling, from autumn 1961
 to the end of 1962. Each cell carries one grade: absent, weak, present,
@@ -561,7 +561,7 @@ rest on what the makers said later, most of it more than fifty years on. [R]
 ## About this text
 
 This is `working/chapter-v4.md` with its opening notes moved here and "the
-README" written as "the method page" (`METHOD.md`); nothing else differs.
+README" written as "the method page" (`appendix/METHOD.md`); nothing else differs.
 `CHECKED.md` cites the line numbers of that file. The notes, newest first:
 
 *Version 4 (2026-12-21): Record goes from present to strong, by the ruling on "independent" in the project's

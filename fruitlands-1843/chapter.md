@@ -3,7 +3,7 @@
 *Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
 the marks used for sources and the history of this text are under "About
 this text" at the foot. Sources are listed in `SOURCES.md` and the row
-definitions are in `METHOD.md`.*
+definitions are in `appendix/METHOD.md`.*
 
 Two limits apply throughout. Nearly every text of the time is Charles Lane's. His letters to England reach us through a typescript of about 1907, printed in pieces and with cuts by Sanborn in 1908 and Sears in 1915. [R: F 4, 9] The other founder's record is gone. Sears wrote of his daughter Anna's diary that "Numberless pages have been torn out carefully", and that Alcott's handwriting in it shows "that it was he who destroyed the story of the later days of Fruitlands". She adds: "His own journal written there has also been destroyed." [R: Sears, 1915; S 104, machine]
 
@@ -168,7 +168,7 @@ Louisa Alcott's fiction of 1873 about the farm is not used in this chapter as a 
 
 ## Driver sheet
 
-Rows are defined in the project `METHOD.md`. The work is the household itself: its way of living and its account of it. *The room* is the conversation of 13 July 1843. *The group* is the household as ruled at the head of the chapter. *The scene* is the household on its farm from June 1843 to January 1844. *The person* is one member. Each cell carries one grade: absent, weak, present, strong. Lane's letters count as one hand, however many.
+Rows are defined in the project `appendix/METHOD.md`. The work is the household itself: its way of living and its account of it. *The room* is the conversation of 13 July 1843. *The group* is the household as ruled at the head of the chapter. *The scene* is the household on its farm from June 1843 to January 1844. *The person* is one member. Each cell carries one grade: absent, weak, present, strong. Lane's letters count as one hand, however many.
 
 | Driver | Fruitlands, 11 to 13 July 1843, and the span of June 1843 to January 1844 | Evidence |
 |---|---|---|
@@ -207,7 +207,7 @@ The Record row carries the limit of the chapter. It is strong in private hands, 
 ## About this text
 
 This is `working/chapter-v4.md` with its opening notes moved here and "the
-README" written as "the method page" (`METHOD.md`); nothing else differs.
+README" written as "the method page" (`appendix/METHOD.md`); nothing else differs.
 `CHECKED.md` cites the line numbers of that file. The notes, newest first:
 
 *Version 4 (2026-12-24): the Density cell was returned to present, after a cold read and three of a panel of four reviewers found the regrade did not meet the written test; three cuts and one rewording besides, listed in `corrections-v4.json`. No reader has read this version. Version 3 (2026-12-23), made from version 2 by cuts and some rewording after one read-through (`readthrough-v2.md`); the Density cell was regraded to strong on that reader's finding, and `corrections-v3.json` lists every change. Version 2 was draft 1 after its one fact-check (`factcheck.md`) and one cold read (`review.md`), corrected by cutting: where the fact-check faulted a claim, the claim or the faulted words were taken out, or the source's own words were put in, each first found in the scan's machine-read text of the page the fact-check names. `corrections-v2.json` lists every change. Written from `fruitlands-1843/working/dossier.md` and nothing else. Evidence tags: **[D]** documented, a text written at the time says so; where the text is of 1846 the tag says "later". **[R]** reconstructed: later memory, an editor's narrative, reported speech, inference, or a count. A tag covers the sentences back to the tag before it. It names the hand and date, then where the text was read: S is Clara Endicott Sears, *Bronson Alcott's Fruitlands* (1915); B is F. B. Sanborn, *Bronson Alcott at Alcott House, England, and Fruitlands, New England* (1908); Dial is *The Dial*, vol. IV (1843-44); E is Emerson's *Journals*, vol. VI (1911); C is Ednah D. Cheney, *Louisa May Alcott: Her Life, Letters, and Journals* (1889); F is a finding aid of 2019 for the Charles Lane papers; L is Walter Elliott, *The Life of Father Hecker* (1891), and W is Wikipedia, both read only by relay. The number is the printed page. "Image" means the page was seen. "Machine" means a scan's machine-read text, not checked against the page.*

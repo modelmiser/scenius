@@ -3,7 +3,7 @@
 *Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
 the marks used for sources and the history of this text are under "About
 this text" at the foot. Sources are listed in `SOURCES.md` and the row
-definitions are in `METHOD.md`.*
+definitions are in `appendix/METHOD.md`.*
 
 ## What this is about
 
@@ -550,7 +550,7 @@ Evelyn. [R, Weld, machine-read]
 
 ## Driver sheet
 
-Rows are defined in the project `METHOD.md`. The work is experiments, tried in
+Rows are defined in the project `appendix/METHOD.md`. The work is experiments, tried in
 company, written down and printed. *The room* is the meeting at Gresham
 College on 28 November 1660. *The group* is the company that kept the Journal
 Book from that day, the Royal Society from 1662. *The scene* is as ruled at
@@ -630,7 +630,7 @@ not agree.
 ## About this text
 
 This is `working/chapter-v6.md` with its opening notes moved here and "the
-README" written as "the method page" (`METHOD.md`); nothing else differs.
+README" written as "the method page" (`appendix/METHOD.md`); nothing else differs.
 `CHECKED.md` cites the line numbers of that file. The notes, newest first:
 
 *Version 6 (2026-12-16). Row 15, Own account, was added to the driver sheet:

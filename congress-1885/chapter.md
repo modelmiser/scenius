@@ -3,7 +3,7 @@
 *Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
 the marks used for sources and the history of this text are under "About
 this text" at the foot. Sources are listed in `SOURCES.md` and the row
-definitions are in `METHOD.md`.*
+definitions are in `appendix/METHOD.md`.*
 
 ## What this is about
 
@@ -447,7 +447,7 @@ Congress". The Proceedings do not call him founder or secretary. [R, L; D, G]
 
 ## Driver sheet
 
-Rows are defined in the project `METHOD.md`. The work is the meeting and what
+Rows are defined in the project `appendix/METHOD.md`. The work is the meeting and what
 it resolved. *The room* is the hall on 28 to 30 December 1885. *The scene* is
 as ruled above: the names on the list, March to December 1885. *The person* is
 a Representative. *The group* is those names. Each cell says what year its
@@ -509,7 +509,7 @@ passages of the time reach us inside the organisers' own book.
 ## About this text
 
 This is `working/chapter-v5.md` with its opening notes moved here and "the
-README" written as "the method page" (`METHOD.md`); nothing else differs.
+README" written as "the method page" (`appendix/METHOD.md`); nothing else differs.
 `CHECKED.md` cites the line numbers of that file. The notes, newest first:
 
 *Version 5 (2026-12-21): the occasion is named as the three days the chapter

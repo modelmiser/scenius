@@ -3,7 +3,7 @@
 *Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
 the marks used for sources and the history of this text are under "About
 this text" at the foot. Sources are listed in `SOURCES.md` and the row
-definitions are in `METHOD.md`.*
+definitions are in `appendix/METHOD.md`.*
 
 Two limits apply throughout. Nearly everything known of what happened in the
 room comes from one printed account, written by one side and read mostly as
@@ -479,7 +479,7 @@ groups, and the persons judged before the rest were absent men.
 
 ## Driver sheet
 
-Rows are defined in the project `METHOD.md`. The work is Surrealist writing,
+Rows are defined in the project `appendix/METHOD.md`. The work is Surrealist writing,
 pictures and games. *The room* is the Bar du Château on 11 March 1929. *The
 group* is the Surrealist group around Breton and Aragon. *The scene* is as
 ruled at the head of the chapter: the people written to in February and March
@@ -563,7 +563,7 @@ in 1930 that none of his group accepted it.
 ## About this text
 
 This is `working/chapter-v5.md` with its opening notes moved here and "the
-README" written as "the method page" (`METHOD.md`); nothing else differs.
+README" written as "the method page" (`appendix/METHOD.md`); nothing else differs.
 `CHECKED.md` cites the line numbers of that file. The notes, newest first
 ("whose header follows" means the next note below):
 

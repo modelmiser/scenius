@@ -3,7 +3,7 @@
 *Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
 the marks used for sources and the history of this text are under "About
 this text" at the foot. Sources are listed in `SOURCES.md` and the row
-definitions are in `METHOD.md`.*
+definitions are in `appendix/METHOD.md`.*
 
 One limit applies throughout. Nearly all the record is the group's own, and
 most texts of the time were read in a Methodist editor's print of 1793,
@@ -427,7 +427,7 @@ tasting no food whatever, till three o'clock in the afternoon." [R, T 1873]
 
 ## Driver sheet
 
-Rows are defined in the project `METHOD.md`. The work is a way of living by
+Rows are defined in the project `appendix/METHOD.md`. The work is a way of living by
 rule and what the group did with it: the meetings, the weekly sacrament, the
 fasts, the visiting and teaching. *The group* is the persons inside by the
 ruling. *The scene* is that group at Oxford within the span, November 1729 to
@@ -501,7 +501,7 @@ strong by the fact-check, and are left at present.
 ## About this text
 
 This is `working/chapter-v3.md` with its opening notes moved here and "the
-README" written as "the method page" (`METHOD.md`); nothing else differs.
+README" written as "the method page" (`appendix/METHOD.md`); nothing else differs.
 `CHECKED.md` cites the line numbers of that file. The notes, newest first:
 
 *Version 3 (2026-12-22), made from draft 1 by cuts, source words and regraded

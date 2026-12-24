@@ -3,7 +3,7 @@
 *Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
 the marks used for sources and the history of this text are under "About
 this text" at the foot. Sources are listed in `SOURCES.md` and the row
-definitions are in `METHOD.md`.*
+definitions are in `appendix/METHOD.md`.*
 
 ## What this is about
 
@@ -522,7 +522,7 @@ come". [R, Hedge in Cooke]
 
 ## Driver sheet
 
-Rows are defined in the project `METHOD.md`. The work is the talk, sermons and
+Rows are defined in the project `appendix/METHOD.md`. The work is the talk, sermons and
 essays of these people, and the magazine. *The room* is George Ripley's house
 on 19 September 1836. *The group* is the people inside by the ruling at the
 head of the chapter. *The scene* is the group with its meetings and *The
@@ -577,7 +577,7 @@ September 1836 is what one man wrote the next day, less what the editors cut.
 ## About this text
 
 This is `working/chapter-v4.md` with its opening notes moved here and "the
-README" written as "the method page" (`METHOD.md`); nothing else differs.
+README" written as "the method page" (`appendix/METHOD.md`); nothing else differs.
 `CHECKED.md` cites the line numbers of that file. The notes, newest first:
 
 *Version 4 (2026-12-17). On the owner's decisions: the third question (what

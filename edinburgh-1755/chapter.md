@@ -3,7 +3,7 @@
 *Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
 the marks used for sources and the history of this text are under "About
 this text" at the foot. Sources are listed in `SOURCES.md` and the row
-definitions are in `METHOD.md`.*
+definitions are in `appendix/METHOD.md`.*
 
 The record of the time that was opened is the two unsigned numbers and some
 pages of the Scots Magazine.
@@ -433,7 +433,7 @@ this is first said in 1807. Number II promises a next number.
 
 ## Driver sheet
 
-Rows are defined in the project `METHOD.md`. The work is the Review, its two
+Rows are defined in the project `appendix/METHOD.md`. The work is the Review, its two
 numbers. *The scene* is as ruled at the head of the chapter: "the authors",
 unnamed, from 1 January 1755 to 31 May 1756, with six men inside by later
 attribution only. *The group* is the same company seen as the makers of one
@@ -501,7 +501,7 @@ the printed numbers and on the Scots Magazine.
 ## About this text
 
 This is `working/chapter-v3.md` with its opening notes moved here and "the
-README" written as "the method page" (`METHOD.md`); nothing else differs.
+README" written as "the method page" (`appendix/METHOD.md`); nothing else differs.
 `CHECKED.md` cites the line numbers of that file. The notes, newest first:
 
 *Version 3 (2026-12-22), made from version 2 by cuts after one read-through;

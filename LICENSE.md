@@ -14,7 +14,7 @@ are not covered by this licence.
 
 ## Scripts
 
-The files in `tools/` are licensed under the MIT licence:
+The files in `appendix/tools/` are licensed under the MIT licence:
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

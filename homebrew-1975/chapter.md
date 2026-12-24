@@ -3,7 +3,7 @@
 *Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
 the marks used for sources and the history of this text are under "About
 this text" at the foot. Sources are listed in `SOURCES.md` and the row
-definitions are in `METHOD.md`.*
+definitions are in `appendix/METHOD.md`.*
 
 Three limits apply throughout. First, the four books that carry the usual
 story of this night (Levy's *Hackers*, Freiberger and Swaine's *Fire in the
@@ -405,7 +405,7 @@ show a design begun that week.
 
 ## Driver sheet
 
-Rows are defined in the project `METHOD.md`. "The work" here is making a
+Rows are defined in the project `appendix/METHOD.md`. "The work" here is making a
 computer that one person could own and use. Because the night was a founding,
 most rows are filled from the months after it. Each cell says which.
 
@@ -476,7 +476,7 @@ later.
 ## About this text
 
 This is `working/chapter-v8.md` with its opening notes moved here and "the
-README" written as "the method page" (`METHOD.md`); nothing else differs.
+README" written as "the method page" (`appendix/METHOD.md`); nothing else differs.
 `CHECKED.md` cites the line numbers of that file. The notes, newest first:
 
 *Version 8 (2026-12-16). Row 15, Own account, was added to the driver sheet:

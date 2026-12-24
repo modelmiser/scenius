@@ -3,7 +3,7 @@
 *Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
 the marks used for sources and the history of this text are under "About
 this text" at the foot. Sources are listed in `SOURCES.md` and the row
-definitions are in `METHOD.md`.*
+definitions are in `appendix/METHOD.md`.*
 
 Three limits apply throughout. The stage is known from the laboratory's own
 film and a draft transcript of its sound. The hall is known from two
@@ -524,7 +524,7 @@ session ended.
 
 ## Driver sheet
 
-Rows are defined in the project `METHOD.md`. The work is the laboratory's
+Rows are defined in the project `appendix/METHOD.md`. The work is the laboratory's
 system and the way of working that went with it. *The room* is the session of
 9 December 1968. *The group* and *the scene* are the same here: the
 laboratory's staff, as ruled at the head of the chapter. *The person* is
@@ -597,7 +597,7 @@ outsider's account of the hall was read.
 ## About this text
 
 This is `working/chapter-v5.md` with its opening notes moved here and "the
-README" written as "the method page" (`METHOD.md`); nothing else differs.
+README" written as "the method page" (`appendix/METHOD.md`); nothing else differs.
 `CHECKED.md` cites the line numbers of that file. The notes, newest first:
 
 *Version 5 (2026-12-16). Row 15, Own account, was added to the driver sheet:

@@ -3,7 +3,7 @@
 *Evidence tags: **[D]** documented, **[R]** reconstructed. The full key,
 the marks used for sources and the history of this text are under "About
 this text" at the foot. Sources are listed in `SOURCES.md` and the row
-definitions are in `METHOD.md`.*
+definitions are in `appendix/METHOD.md`.*
 
 ## What this is about
 
@@ -489,7 +489,7 @@ said, Wikipedia read as a web page; D for Horner; R for the later accounts]
 
 ## Driver sheet
 
-Rows are defined in the project `METHOD.md`. The work is the Review. *The
+Rows are defined in the project `appendix/METHOD.md`. The work is the Review. *The
 group* is the ten named in Horner's sentences of 30 September 1802. *The
 scene* is everyone inside by the ruling, with the Review itself, from January
 1802 to the end of 1803. *The industry* is the other reviews and the
@@ -554,7 +554,7 @@ not match.
 ## About this text
 
 This is `working/chapter-v6.md` with its opening notes moved here and "the
-README" written as "the method page" (`METHOD.md`); nothing else differs.
+README" written as "the method page" (`appendix/METHOD.md`); nothing else differs.
 `CHECKED.md` cites the line numbers of that file. The notes, newest first:
 
 *Version 6 (2026-12-17). The owner refounded this chapter on the first number;
