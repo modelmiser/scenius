@@ -124,9 +124,11 @@ copyright. Minton's 1941 never had one: it was first drafted from memory.
 ## How this was made
 
 The chapters were researched, written and checked by Claude, Anthropic's
-AI model, working under the direction of the repository's owner, who chose
-the form and ruled on the questions the work raised. No historian has
-reviewed them.
+AI model. The repository's owner set the form and its rules and decided the
+early questions; later rulings were delegated to the model, which made them
+by the written rules and recorded each one. No historian has reviewed the
+chapters. The project's records name two model versions, Claude Fable 5.2
+and, for some checks, Claude Opus 5.5; [METHOD.md](METHOD.md) says where.
 
 Each chapter went through the same steps: a dossier of quotations from
 sources, a draft written only from the dossier, one fact-check against the
