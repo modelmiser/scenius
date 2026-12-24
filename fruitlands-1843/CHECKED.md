@@ -200,7 +200,7 @@ Each passage below replaced an earlier one after the last fact-check and still
 stands in the current chapter. No check covers it. Listed from
 `corrections-v4.json`, the replacements as they were applied.
 
-47. *Version 4 (2026-12-24): the Density cell was returned to present, after a cold read and three of four outside reviewers found the regrade did not meet the written test; four cuts and two rewordings besides, listed in `corrections-v4.json`. No reader has read this version. Version 3 (2026-12-23), made from version 2 by cuts and some rewording after one read-through
+47. *Version 4 (2026-12-24): the Density cell was returned to present, after a cold read and three of a panel of four reviewers found the regrade did not meet the written test; three cuts and one rewording besides, listed in `corrections-v4.json`. No reader has read this version. Version 3 (2026-12-23), made from version 2 by cuts and some rewording after one read-through
 48. By the ruling, what follows came from outside the household.
 49. Hecker's five hindrances are above.
 50. Sanborn's of 1908,

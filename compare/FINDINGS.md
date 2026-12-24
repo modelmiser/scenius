@@ -294,8 +294,8 @@ count. They found these, each checked by me against the files:
   Filter, Record, Promotion), equal on eleven, lower on none.
 - **The other grades were disputed by the chapter's own cold reader,** and
   the fifth pass named only Density. The reader thought Slack (weak) and
-  Record (present) too high, and Rules, Filter, Connectors and Terms
-  arguable downward; the read-through also said Filter may be weak. With
+  Record (present) too high, and Filter, Connectors and Terms arguable downward (Rules in its
+  qualifier only); the read-through also said Filter may be weak. With
   the two firm ones taken down, Fruitlands is higher on two rows (Filter,
   Promotion) and lower on none. With every arguable one taken down, it is
   higher on one (Promotion) and lower on two (Connectors, Terms). The
@@ -330,7 +330,7 @@ count. They found these, each checked by me against the files:
   weak in 11.
 - **Rulings I made that were marked for the owner and not recorded:**
   Filter kept at present; the music teacher kept inside; "One event
-  passes" kept in the Luck note. Now listed in `public/OPEN.md`.
+  passes" kept in the Luck note. Now listed on the open-questions page (`OPEN.md`).
 - **`tools/build_checked.py`** misread the newer corrections files, so
   twelve chapters' "Not checked" lists printed the word "new" for every
   entry. Fixed and rebuilt.

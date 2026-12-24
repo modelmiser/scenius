@@ -45,8 +45,9 @@ scene worked differently from another in the same field.
   under Outside resources appears only for laboratories and institutes.
 - **The wording of a row.** Promotion asks for payment for press or a
   designed look. It is present in four chapters, two of them groups of
-  artists who designed their own journal, and many of its other cells say
-  the newspapers were not searched.
+  artists who designed their own journal, and many of its other cells say the newspapers were not searched.
+  Density turned on whether a meeting held on a fixed day counts; a ruling
+  on that moved two grades.
 - **Whether a record survives.** Most weak grades under Slack say that no
   record of pay was found, not that the members lived on the work.
 
@@ -98,8 +99,7 @@ on an outsider's printed notice. On one row, Tools, 1755 is the higher, on
 its preface's word that the Scottish press was lately improved. For 1755 no letter, minute or
 account of the makers was found, and no text of the time that was opened
 names one of them. Where both have a record of the time, the two sheets
-mostly agree: Rules is present in both, and Slack and Own account are weak
-in both. No text of the time says why the first Review stopped.
+mostly agree: Rules is present in both and Own account weak in both. No text of the time says why the first Review stopped.
 
 One difference is on the page in both. The Review of 1755 bound itself to
 notice every book published in Scotland, and a letter in its own second
@@ -122,12 +122,12 @@ circle that went on for some years after.
 
 As graded, the failed group's sheet is higher on four rows (Slack, Filter,
 Record and Promotion), equal on eleven and lower on none. The chapter's own cold reader disputed that. It thought two grades too
-high (Slack, which it would write weak, and Record, present) and four
-arguable downward (Rules, Filter, Connectors and Terms). With the two firm
+high (Slack, which it would write weak, and Record, present) and three arguable downward (Filter, Connectors and Terms). With the two firm
 ones taken down, Fruitlands is higher on two rows and lower on none. With
 every arguable one taken down as well, it is higher on one row and lower
-on two. So the two sheets are about level, and which is the fuller turns
-on calls a reader could make either way.
+on two. So the two sheets are about level, and which is the fuller turns on calls
+a reader could make either way. (Only that reader's downward calls are
+run here. It also thought one grade possibly too low.)
 
 That shows one thing: a failed group whose papers were printed can fill a
 sheet about as well as its lasting twin. It is consistent with the thin sheet of 1755 being a thin record. It
@@ -176,14 +176,15 @@ cause.
   and its date, who did the work: a cell holds these and a grade does not.
   Whether they separate anything is untested; they were asked of one
   chapter.
-- **Two questions were never asked.** On what terms was the room held, and
+- **Two questions were never asked of the thirty.** On what terms was the room held, and
   who paid the printer? In eleven and twelve chapters the answer is not
   known, because the research did not look.
 - **What is left is modest.** Most of these people did not need the new
   work to pay them. The two failed groups do not settle whether that is
   special to groups something came of: the men of 1755 had other livings by
-  later attribution, and at Fruitlands, as at Brook Farm, the answer was
-  no.
+  later attribution, and at Fruitlands, as at Brook Farm, the answer given was no. That
+  answer was the grader's own, and it sits oddly beside the same sheet's
+  Slack cell, which counts a visitor's share in a family business.
 
 The thirty histories stand apart from this result. Each tells one occasion
 from its record, marks what is documented and what is not, and says what

@@ -15,7 +15,7 @@ chapters; this page gathers them.
   given afterward from the cells as they stand.
 - **Source lists give no web addresses.** Where a source was a web page,
   its address is in the dossier, and eight dossiers are not published (a ninth chapter never had one).
-- **Rooms and presses.** The research never asked on what terms a room was
+- **Rooms and presses.** Of the thirty, the research never asked on what terms a room was
   held or who paid the printer; in 11 and 12 chapters it is not known.
 
 ## About particular chapters
@@ -41,13 +41,17 @@ chapters; this page gathers them.
 - **Fruitlands 1843.** The occasion shows five men at talk, not the
   household. The ruling puts inside three people who are on no list of the
   time (Bower, Hecker and a music teacher), and leaves outside the man who
-  did the farmwork; the grader knew the outcome. Its cold reader thought Slack and Record too high and Rules, Filter,
-  Connectors and Terms arguable downward; all stand as first graded. The note on luck says one event
+  did the farmwork; the grader knew the outcome. Its cold reader thought Slack and Record too high and Filter, Connectors and Terms arguable downward; all stand as first graded. The note on luck says one event
   passes and does not say what the event changed. These were marked for
   the owner and were settled by the model without a recorded ruling. The
   chapter has places where cutting left a join showing, and three dates it
   does not reconcile. The 1893 life of Alcott by Sanborn and Harris was
   not read.
+- **Society of Arts 1754, Density.** Regraded to present on 2026-12-24
+  by the ruling on fixed-day meetings. The source says only that the
+  meetings "began to be held weekly" from March 1755, in a telling of
+  1763; that a weekly meeting is one on a fixed day, open to members, is
+  the cell's reading.
 - **Later versions not read again.** Where a chapter's last version only
   changed a grade after a ruling (among them `arts-1754`, `lunar-1781`,
   `prb-1849`, `fruitlands-1843`), no reader has read that version.

@@ -31,9 +31,8 @@ In short:
   works:** the field of the work, how a row is worded, and whether pay records
   survive.
 - **Four things seemed to recur; three did not hold when checked.** A
-  borrowed room, someone else's press and a stated refusal of money are
-  each a yes in about a third of the chapters and a clear no in about a
-  third, and half of the refusals are qualified.
+  borrowed room, someone else's press and a stated refusal of money each have about as many clear noes as yeses, and half of the refusals
+  are qualified.
 - **One thing recurs:** in 25 of 30 chapters, members had another living
   and did not need the new work to pay them. The evidence for it is thin,
   and for unpaid work it could hardly be otherwise.
@@ -128,8 +127,10 @@ The chapters were researched, written and checked by Claude, Anthropic's
 AI model. The repository's owner set the form and its rules and decided the
 early questions; later rulings were delegated to the model, which made them by the written
 rules. Most are recorded in [METHOD.md](METHOD.md); some it made without
-recording, and those found are in [OPEN.md](OPEN.md). No historian has reviewed the
-chapters. The project's records name two model versions, Claude Fable 5.2
+recording, and those found are in [OPEN.md](OPEN.md). No historian has reviewed the chapters. On 2026-12-24 the front matter,
+the findings and the two comparison chapters were reviewed by a panel of
+four model reviewers, three of them from other makers; what they found is
+in [compare/FINDINGS.md](compare/FINDINGS.md), sixth pass. The project's records name two model versions, Claude Fable 5.2
 and, for some checks, Claude Opus 5.5; [METHOD.md](METHOD.md) says where.
 
 Most chapters went through the same steps: a dossier of quotations from
