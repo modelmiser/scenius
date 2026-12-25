@@ -251,8 +251,7 @@ Rules learned from errors:
 
 ## History of this file
 
-- 2026-12-14: started from a voice conversation (grunge, scouts with good
-  ears, Eno's "scenius"). The first chapter, Minton's Playhouse, 1941, was
+- 2026-12-14: started. The first chapter, Minton's Playhouse, 1941, was
   drafted from memory with no dossier; 8 claims of 68 were wrong, and
   research has come first since.
 - 2026-12-14: row definitions written after the second chapter showed the
@@ -264,8 +263,7 @@ Rules learned from errors:
   was added, the rule on part sightings and three rules learned from errors
   were added, after the fourth chapter (`quantum-1927/working/review.md`). Outside
   resources became row 12 and Slack was redrawn against it.
-- 2026-12-15: a third fact-check found the rounds were not converging (owner:
-  "bad process"). The working rule above and the `CHECKED.md` files followed.
+- 2026-12-15: a third fact-check found the rounds were not converging. The working rule above and the `CHECKED.md` files followed.
 - 2026-12-15: "How a chapter is made" rewritten to the short form used for the
   fifth chapter, Town Hall: one fact-check, one cold read, corrections by
   cutting, then stop (owner's decision).
@@ -435,7 +433,7 @@ Rules learned from errors:
   letters in jest, is thin. No row is strong; Filter fell to weak at the
   read-through. The cold read says the occasion does not carry a chapter
   about a community, and that is put to the owner. The checks and the
-  read-through were run on Opus 5.5 while the Fable limit was hit; the
+  read-through were run on Opus 5.5; the
   dossier and draft are Fable's.
 - 2026-12-19: twenty-second chapter, `spacewar-1962/` (the PDP-1 at MIT,
   April 1962: the DECUSCOPE editor's visit to the machine, with *The Tech*'s
@@ -450,7 +448,7 @@ Rules learned from errors:
   where the checks split. The cold read argues that Record could be strong
   and that the occasion carries a chapter about a program, not about a
   community; both are put to the owner. Dossier, draft and checks were run
-  on Opus 5.5 while the Fable limit was hit.
+  on Opus 5.5.
 - 2026-12-19: twenty-third chapter, `lunar-1781/` (the Lunar Society of
   Birmingham: a dinner at Keir's house, 2 July 1781, known from two
   sentences of Boulton to Watt as Smiles printed them in 1865). Chosen to

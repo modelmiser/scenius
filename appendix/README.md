@@ -2,22 +2,25 @@
 
 None of this is needed to read a telling. It explains how to read a full
 chapter, and it holds everything about the sheet of fifteen graded rows
-that ends each full chapter. The question was whether the sheets, compared,
+that follows the history in each full chapter. The question was whether the sheets, compared,
 show what such groups have in common. Mostly they do not.
 
 ## Reading a full chapter
 
-- **Tags.** **[D]** means documented: a text of the time says so. **[R]**
-  means reconstructed: later memory, one later account, or inference. A tag
-  covers the sentences back to the tag before it.
+- **Tags.** **[D]** means documented: in most chapters a text of the time says
+  so; in four of the earliest (Minton's, Town Hall, the 7th St. Entry,
+  Brussels) a later source also counts. **[R]** means reconstructed: later
+  memory, one later account, or inference. Many tags add how the source was
+  read. Each chapter gives its own key near the top.
 - **Inside and outside.** Each chapter draws a line between the group and
   outsiders and says where the line comes from. The line is the book's
   ruling and not any source's.
-- **The driver sheet.** Each full chapter ends with a sheet of fifteen graded
+- **The driver sheet.** After the history comes a sheet of fifteen graded
   rows, described next. It can be skipped.
 - **Beside each chapter:** `SOURCES.md` lists what it was written from and
   how each source was read. `CHECKED.md` lists the claims a fact-check
-  found support for and the passages no check covered. `working/` holds the
+  found support for whose wording still stands. A sentence not on the list
+  has not been shown to be checked. `working/` holds the
   drafts and checks behind it.
 
 ## The driver sheet
@@ -27,7 +30,7 @@ After the history comes a sheet of fifteen rows, the same in every chapter:
 Incumbent, Shelter, Slack, Rules, Tools, Density, Filter, Connectors,
 Stakes, Record, Place, Outside resources, Terms, Promotion, Own account.
 
-Each row is a condition a scene might have had. Slack, for instance, is the
+Each row is a condition a group might have had. Slack, for instance, is the
 members' own spare time and living; Outside resources is what others
 supplied. The definitions are in [METHOD.md](METHOD.md). Twelve rows were
 fixed in the course of the first four chapters. Three more (Terms,
@@ -40,11 +43,10 @@ each read on the page. A thin row is reported thin.
 
 ## What was found
 
-- **The top grade follows the century.** "Strong" needs two independent
-  texts of the time, read on the page. Scenes before 1900 get it far more
+- **The top grade follows the century.** Groups before 1900 get it far more
   often. Their pages are free to read, and the test was also written late
   and applied unevenly; the counts cannot tell these apart.
-- **The rows that vary do so for reasons that are not about how a scene
+- **The rows that vary do so for reasons that are not about how a group
   works:** the field of the work, how a row is worded, and whether pay records
   survive.
 - **Four things seemed to recur; three did not hold when checked.** A
@@ -53,8 +55,10 @@ each read on the page. A thin row is reported thin.
 - **One thing recurs:** in 25 of 30 chapters, members had another living
   and did not need the new work to pay them. The evidence for it is thin,
   and for unpaid work it could hardly be otherwise.
-- **In two pairs, a failed group did not grade lower for a reason that
-  could be told apart from its record.** Where the failed group left
+- **Two groups that came to nothing were graded beside lasting ones** (the
+  Edinburgh Review of 1755 beside that of 1802; Fruitlands beside Brook
+  Farm). **Neither graded lower for a reason that could be told apart from
+  its record.** Where the failed group left
   little, its sheet was thin; where its letters and diaries were printed,
   its sheet was about level with its lasting twin's. Two pairs, graded by a
   hand that knew the outcomes, cannot carry a rule.
@@ -66,7 +70,7 @@ stand as histories, each with a list of what in it was checked.
 
 - [COMPARISON.md](COMPARISON.md): the account in full, with the counts and
   the two comparison groups.
-- [compare/](compare/): the grades row by row (`grades.md`), the working
+- [compare/](compare/): the grades row by row (`grades.md`), the four things that seemed to recur (`four-things.md`), the working
   record of the comparison pass by pass (`FINDINGS.md`), and the rule for
   choosing comparison groups (`CONTROLS.md`).
 - [METHOD.md](METHOD.md): the rule-book, with the definitions of the
@@ -75,7 +79,7 @@ stand as histories, each with a list of what in it was checked.
 - [MISFITS.md](MISFITS.md): things that mattered and fit no row.
 - [tools/](tools/README.md): the two scripts.
 
-File names in the full chapters and working papers are the workshop's own.
+File names in the full chapters and working papers are the working ones.
 In those papers "the README" means [METHOD.md](METHOD.md), "the owner" is the person who directed
 the work, and `compare/`, `MISFITS.md` and `tools/` are the ones in this
 folder.
@@ -129,23 +133,26 @@ The chapters were researched, written and checked by Claude, Anthropic's
 AI model. The repository's owner set the form and its rules and decided the
 early questions; later rulings were delegated to the model, which made them by the written
 rules. Most are recorded in [METHOD.md](METHOD.md); some it made without
-recording, and those found are in [OPEN.md](OPEN.md). No historian has reviewed the chapters. On 2026-12-24 the front matter,
-the findings and the two comparison chapters were reviewed by a panel of
+recording, and those found are in [OPEN.md](OPEN.md). No historian has reviewed the chapters. On 2026-12-24 the comparison's claims, as the book states them and as an
+essay that is not in this folder states them, were put to a panel of
 four model reviewers, three of them from other makers; what they found is
-in [compare/FINDINGS.md](compare/FINDINGS.md), sixth pass. The front page and this page were rearranged after that review and have not been read by anyone since. The project's records name two model versions, Claude Fable 5.2
-and, for some checks, Claude Opus 5.5; [METHOD.md](METHOD.md) says where.
+in [compare/FINDINGS.md](compare/FINDINGS.md), sixth pass. The front page and this page were rewritten after that review and read once by a separate run of the model, given only this folder. The project's records name two model versions, Claude Fable 5.2
+and, for parts of two chapters, Claude Opus 5.5; [METHOD.md](METHOD.md) says where.
 
 Most chapters went through the same steps: a dossier of quotations from
 sources, a draft written only from the dossier, one fact-check against the
-sources and one cold read by separate runs of the model, corrections, one
+sources and one cold read (a reader given only the draft) by separate runs of the model, corrections, one
 read-through, and corrections again. Corrections were made mostly by
 cutting; some put in a source's own words or reworded a sentence, and that
 wording is what each `CHECKED.md` lists as not checked. Several chapters
 have later versions that changed a grade after a ruling, and those
-versions were not read again. The exceptions are the first four chapters
-(below) and Minton's, which was first drafted without a dossier. The rules, and the errors
-they were learned from, are in [METHOD.md](METHOD.md). Things that mattered
-and fit no row are logged in [MISFITS.md](MISFITS.md).
+versions were not read again. Eight chapters have no read-through on file: the first four
+(below), Town Hall, the 7th St. Entry, the Bar du Château and Hanover. The rules, and the errors
+they were learned from, are in [METHOD.md](METHOD.md).
+
+The tellings came last. Each was written from its chapter alone and checked
+once against it. Twenty-six were then revised after a first reader's notes;
+the four rewritten whole were checked again, and the others were not.
 
 What the checks do not cover:
 

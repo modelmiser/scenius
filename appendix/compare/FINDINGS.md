@@ -9,7 +9,7 @@ evidence, the scales, or the misfits. No chapter was changed.
 
 1. **Five chapters could not be compared at first.** Minton's 1941, Seattle
    1991, Homebrew 1975, Brussels 1927 and Town Hall 1945 (the first five
-   written) carry a grade word at the head of 1 to 5 of their 15 cells. The
+   written) carry a grade word at the head of only some of their 15 cells. The
    rule "a cell carries exactly one grade word" came after them. Points 2 to
    5 below were written about the other 25; the second pass grades the rest.
 2. **Some rows hardly vary, so they tell chapters apart very little.** Place

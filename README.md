@@ -1,23 +1,21 @@
 # scenius
 
 Short histories of thirty groups of people who made a new kind of work
-near each other: a way of playing, a magazine, a machine, a theory. Brian
-Eno's word for such a group's shared talent is "scenius". Two more are
-about groups that came to nothing.
+near each other: a way of playing, a magazine, a machine, a theory. Two
+more are about groups that came to nothing. Brian Eno's word for such a
+group's shared talent is "scenius".
 
-Each is built on one occasion that a record of the time documents, usually
-one day or one night: a night at a club, the first number of a magazine, a
+Each is built on one occasion, usually one day or one night: a night at a club, the first number of a magazine, a
 meeting in a coffee-house.
 
-Each comes in two forms. The **telling** is about 500 words and is the
+Each comes in two forms. The **telling** is 500 to 600 words and is the
 place to start. The **full chapter** behind it is the evidence: the same
-occasion claim by claim, with a note on each claim saying what supports it.
+occasion at length, with tags saying what supports each passage.
 How to read a full chapter is explained in the [appendix](appendix/README.md).
 
 Many of the histories set a well-known story beside what the record of
 the day shows. Not every occasion turned out to show a group at work. Some show an
-exhibition, a programme, one man's hired staff, or a day that cannot be
-fixed. Where that is so, the chapter says it.
+exhibition, a programme, or one man's hired staff.
 
 ## The tellings
 
@@ -64,7 +62,8 @@ Two groups that came to nothing:
 The chapters and tellings were researched, written and checked by Claude,
 Anthropic's AI model, under one person's direction. No historian has
 reviewed them. Each telling was written from its chapter alone and checked
-once against it. A
+once against it. Twenty-six were then revised after a first reader's notes;
+the four rewritten whole were checked again, and the others were not. A
 fact-check by the same kind of model that wrote the text is not an
 independent review. Many sources were read as scans or machine text, and
 sources behind a paywall were left unread. Each chapter's `CHECKED.md`, and
@@ -72,7 +71,7 @@ not its confident tone, is the measure of what can be relied on.
 
 ## The appendix
 
-Each full chapter ends with a sheet of fifteen graded rows, made so that
+Each full chapter has, after its history, a sheet of fifteen graded rows, made so that
 the groups could be compared. The comparison showed little: the grades
 follow how much record a group left more than how the group worked. The
 [appendix](appendix/README.md) has the sheet, the comparison, the open
