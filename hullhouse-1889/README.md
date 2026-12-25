@@ -1,24 +1,28 @@
-# The house next door to the corner of Polk
+# The side door on Polk Street
 
-*Chicago, May to September 1889*
+*South Halsted Street, Chicago, May to September 1889*
 
-In May 1889 a Boston paper, *The Woman's Journal*, printed a letter from Chicago under the title *A Chicago Toynbee Hall*. Its writer, Leila G. Bedell, had news of two young women, Jane Addams and Ellen Starr. They had taken a house in the Nineteenth Ward, which she called the worst in the city, and she said what they meant to do there:
+In May 1889 a Boston paper, *The Woman's Journal*, printed a letter from Chicago under the title *A Chicago Toynbee Hall*. The writer, Leila G. Bedell, had news of two young women, Jane Addams and Ellen Starr. They had taken a house in the Nineteenth Ward, which she called the worst in the city.
 
 > "they propose to live there, to know the most wretched phases of poverty from actual contact; to study the needs of these people, and then to devise means for their elevation"
 
-Bedell called the plan "this novel philanthropy" and said the two undertook it "without asking money". Her letter, dated 5 May, is the only text of 1889 behind this story, and it does not name the house.
+Bedell called the plan "this novel philanthropy" and said the two undertook it "without asking money". Her letter, dated 5 May, is the one text of 1889 that was found, and it does not name the house.
 
-Addams later described Toynbee Hall, in East London, as the first settlement, a place where university men went to live in a poor quarter. She and Starr took the word for their own house, and called those who lived in it residents. Residents, Addams said in 1892, "must be content to live quietly side by side with their neighbors until they grow into a sense of relationship and mutual interests".
+Addams told the beginning herself in a memoir printed in 1910, twenty-one years after. By the memoir she had been in June 1888 at Toynbee Hall, which she elsewhere called the first settlement, in East London, where university men were to live in the poorer quarter. In January 1889 she and Starr were in Chicago. They found the house "on the very first day of our search for quarters". The lower part of it was used for offices and storerooms by a factory that stood behind. The two were able to sublet the second floor and the large drawing-room on the first.
 
-The house stood on South Halsted Street. Addams wrote in 1892 that it was established in September 1889, opened by two women and backed by many friends. The day usually given, 18 September, comes from her memoir of 1910, written twenty-one years later, and from nothing earlier. So does the rest of the familiar opening: that Mary Keyser moved in with them and began by doing the housework, and that on the first night they forgot to lock or even close a side door on Polk Street, and were pleased in the morning by the honesty of their new neighbours.
+The memoir gives the day they moved in, 18 September 1889. Nothing earlier that was found gives it. With them came Mary Keyser, who began by doing the housework. On the first night, Addams remembered, they forgot not only to lock but to close a side door opening on Polk Street. In the morning they were much pleased, and took it as proof of the honesty and kindliness of their new neighbours.
 
-Addams also spoke in 1892 about the first winter. A club read *Romola* with the original residents. There was a kindergarten from the start. On Saturday evenings the Italian neighbours were guests, and whole families came. Neighbours often asked why the women lived there when they could afford to live somewhere else. Addams remembered one man who shook his head and called it "the strangest thing he had met in his experience".
+Of the early days the memoir has an old lady who came for ten days and called herself the "first resident", and a young woman who came each morning to keep a kindergarten. It names neither.
 
-Much of what the house had was given. Addams wrote in 1892 that rent was largely eliminated through the courtesy of the owner, Miss Culver. What the two women paid for their rooms in 1889, and to whom, was not found. A Mr. E. B. Butler gave a brick building, finished in June 1891. The house offered its lower floor as a reading-room, and the City Library supplied papers and two librarians. By 1892 between ninety and one hundred people from outside the house came each week to teach or lead a club, all unpaid, and about a thousand people came to the house.
+Nearer the time are two lectures that Addams gave in the summer of 1892. In them the house has its name. "Hull House stands on South Halsted Street, next door to the corner of Polk." It was established in September 1889, she said. During the first winter a club read *Romola* with the two of them. There was a kindergarten from the start. Every Saturday evening the Italian neighbours were guests, and whole families came. At first the women were often asked why they had come to live there when they could afford to live somewhere else. One man used to shake his head and say it was "the strangest thing he had met in his experience".
 
-Addams did not like the word philanthropy for the house. "I am always sorry to have Hull House regarded as philanthropy", she said in 1892, though she granted that it had charitable departments and kept a relief fund.
+The earliest text found that has the name Hull-House is an article of February 1892. It says the founders at first liked best to call the house "a Toynbee experiment".
 
-In February 1894 the two founders published a pamphlet to answer the questions visitors asked daily. It counted eighteen residents. A newcomer was received for six weeks, without a vote at the residents' meeting, and was then invited to remain if the work had gained by it. The residents, it also says, had tried in vain all summer to establish outdoor band concerts.
+The owner of the house was Miss Helen Culver. By the memoir she gave a free lease of the whole of it in the spring of 1890. In 1892 Addams wrote that rent was "largely eliminated through the courtesy of Miss Culver".
+
+By 1892 a thousand people came to the house in an average week. Addams did not like the word philanthropy for the house. "I am always sorry to have Hull House regarded as philanthropy", she said.
+
+In February 1894 the two founders published a pamphlet to answer the questions asked daily. It counted eighteen in the settlement. It also said: "The residents tried in vain all summer to establish outdoor band concerts."
 
 ---
 

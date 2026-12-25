@@ -4,7 +4,7 @@
 
 In the autumn of 1802 a new periodical came out in Edinburgh, with 29 unsigned articles about books and pamphlets. It was called *The Edinburgh Review*. A review, then, was a periodical that judged new books, and there were several already. This one promised to be different. It would appear quarterly, and it would not try to notice everything. It would keep to works that "either have attained, or deserve, a certain portion of celebrity".
 
-Francis Horner, a lawyer in the town, set down in his journal on 30 September how it had begun: "This Review was concerted, about the end of last winter, between Jeffrey, Sydney Smith, and myself". Seven more men had been brought in since. "We are in a miserable state of backwardness", Francis Jeffrey wrote in April. In May he reported that they were bound to the booksellers for a year and "shall drag through that".
+Francis Horner, a lawyer in the town, set down in his journal on 30 September how it had begun: "This Review was concerted, about the end of last winter, between Jeffrey, Sydney Smith, and myself". Seven more men had been brought in since. "We are in a miserable state of backwardness", Francis Jeffrey, an Edinburgh advocate by his biographer's account, wrote in April. In May he reported that they were bound to the booksellers for a year and "shall drag through that".
 
 The day it appeared is not fixed. The date usually given is 10 October, but that is found only in writers of 1852 and later. Horner, on 1 September, expected it on 1 November, and a London magazine told its readers the same. On 7 November he wrote to a friend that the first printing had been 750 copies and a second was already in the press. No account was found of anyone in any room on the day.
 

@@ -20,7 +20,7 @@ All of this is known because the laboratory filmed its own screen and recorded i
 
 > "An audience of perhaps 800 persons attended the main presentation. At the end of the presentation there was a sustained standing ovation."
 
-The other has the first sentence and stops. Why they differ is not known, and no outsider's account of the hall was found. Later tellings put the crowd at a thousand, two thousand, or several thousand. The nickname the session now goes by appears in nothing found from the time.
+The other has the first sentence and stops. Why they differ is not known, and no outsider's account of the hall was found. Later tellings put the crowd at a thousand, two thousand, or several thousand. The session was later dubbed "the Mother of all Demos", a name that appears in nothing found from the time.
 
 The laboratory kept open house for the rest of the conference, and about 1,500 people signed a register. The programme committee gave a plaque. Its engraved plate reads: "For Doug and his Associates, Thanks for your most unusual contribution to the success of our program."
 

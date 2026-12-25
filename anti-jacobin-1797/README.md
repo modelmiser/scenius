@@ -14,13 +14,13 @@ The first number appeared on Monday 20 November. The second, a week later, print
 
 Then, by the stage direction, he kicks the knife-grinder, overturns his wheel, and leaves "in a transport of republican enthusiasm and universal philanthropy".
 
+Catalogues date a print of the Knife-Grinder by Gillray to 4 December 1797. In an undated letter to Sneyd, Frere wrote that Gillray "certainly has bedevilled it and destroyed all the simplicity of the idea".
+
 No number of the paper names a writer or an editor. The only name on it is the publisher's, J. Wright of Piccadilly. In January 1798 the other side printed verses guessing at names, Canning's first among them. The paper answered: "We are sorry that we cannot satisfy their curiosity upon this subject".
 
 The story usually told is fuller. It says that a satirist, William Gifford, was the working editor, that the writers met on Sundays in a room over Wright's shop, and that a shop assistant copied everything out so that no handwriting should be known. All this comes from a note of 1851. A reviewer of 1858 observed that nearly all of it went back to one man, that same shop assistant. No text of the time was found that names an editor, a third writer, or a meeting at the publisher's. It is also said that William Pitt, the first minister, wrote for the paper and later stopped it. That too is later, and the second claim was made in 1890 with no source given.
 
 The paper itself said only that its engagement was complete. Its last number is dated Monday 9 July 1798 and claims a sale of 2,500 a week.
-
-Catalogues date a print of the Knife-Grinder by Gillray to 4 December 1797. In an undated letter to Sneyd, Frere wrote that Gillray "certainly has bedevilled it and destroyed all the simplicity of the idea".
 
 So the making of the paper is known from one letter, kept by the friend it was sent to and printed, with cuts, in 1909.
 

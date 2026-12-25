@@ -8,7 +8,7 @@ The meeting was one of a series endowed by a Belgian industrialist, Ernest Solva
 
 Albert Einstein had been asked to give one of the reports. He withdrew in June, in part "because I do not approve of the purely statistical way of thinking on which the new theories are founded". Two of the theory's makers, Max Born and Werner Heisenberg, sent their report round beforehand. Its conclusion said: "we consider quantum mechanics to be a closed theory".
 
-The general discussion was the last part of the conference. Hendrik Lorentz, a Dutch physicist of 74, was in the chair and also interpreted. He ended on questions, among them: "Could one not keep determinism by making it an object of belief?"
+The general discussion was the last part of the conference. Hendrik Lorentz, a Dutch physicist of 74, was in the chair and also interpreted. In the printed volume he speaks first, and his remarks end on questions, among them: "Could one not keep determinism by making it an object of belief?"
 
 Then the printed volume has a single line saying that Niels Bohr expounded his point of view. Bohr did not finish editing his statement in time, and at his request the volume carries a paper based on an earlier lecture in its place.
 

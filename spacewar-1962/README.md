@@ -2,7 +2,7 @@
 
 *Building 26, Massachusetts Institute of Technology, April 1962*
 
-In April 1962 the editor of a computer users' newsletter went to a room at MIT and saw a game played. Elsa Newman edited *DECUSCOPE*, the newsletter of a society of people who used the PDP-1, a computer made by the Digital Equipment Corporation, called DEC. The machine at MIT was DEC's gift, made in the fall of 1961. On its screen two players each steered a spaceship and tried to destroy the other's. The game was called SPACEWAR!
+In April 1962 the editor of a computer users' newsletter went to a room at MIT and saw a game played. Elsa Newman edited *DECUSCOPE*, the newsletter of a society of people who used the PDP-1, a computer made by the Digital Equipment Corporation, called DEC. DEC had given the machine to MIT in the fall of 1961. On its screen two players each steered a spaceship and tried to destroy the other's. The game was called SPACEWAR!
 
 Newman's report, in the newsletter's first number, ran to five sentences and a quotation. She could "verify an excellent performance". The game did not stop for her. In her words, "the battle continued while young Mr. Russell tried to explain his program". This was Stephen Russell, and what he told her was that "one can simulate a reasonably complicated physical system and actually see what is going on".
 
@@ -22,7 +22,7 @@ It is commonly said that Russell wrote the game. The paper of 1962 says he wrote
 
 It is also said to be the first computer game. Russell, interviewed in 2017, said it was not.
 
-And it is said that the makers gave it away because they held that programs should be free. The offer of tapes is on the record of the time. The reasons come only from memories more than fifty years later, and the makers did not give one reason. One spoke of having no likely buyer, one of having no law to use, one of a fair return for DEC's gift.
+And it is said that the makers gave it away because they held that programs should be free. The offer of tapes is on the record of the time. The reasons come only from memories more than fifty years later, and the makers did not give one reason. One spoke of having no likely buyer. One said that computer code could not then be patented or copyrighted. One spoke of a fair return for DEC's gift.
 
 Programs for the PDP-1 went in and out on punched paper tape. Newman closed her report by saying that Mr. Russell had tapes available, and that readers should contact him. She mentioned no price.
 

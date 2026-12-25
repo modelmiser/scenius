@@ -20,7 +20,7 @@ French suggested that everyone give a dollar, and they collected $23.63. They ag
 
 The 8008 was an older, weaker chip than the one in the Altair.
 
-It is often said that the personal computer started that night. By the report given in the garage, some 1,500 Altairs were already out, and six people in the room had working machines of their own. The night started a club. It is said too that the club was a garage. It met there once. Ten months later at least 300 people came to one meeting.
+It is often said that the personal computer started that night. By the report given in the garage, some 1,500 Altairs were already out, and six people in the room had working machines of their own. The night started a club. The club is also remembered as a garage full of hobbyists. It met in the garage once. Ten months later at least 300 people came to one meeting.
 
 And it is said that Steve Wozniak designed the first Apple computer because of that night. He said in 1984 that he was at the first meeting. No record from 1975 confirms or contradicts him. His entry in the club's list of members that April describes a television terminal of his own design and mentions no computer.
 

@@ -1,10 +1,42 @@
-# Appendix: the driver sheet
+# Appendix
 
-Every chapter ends with the same sheet of fifteen graded rows. The question
-was whether the sheets, compared, show what such groups have in common.
-Mostly they do not. This folder holds the sheet's rules, the comparison and
-the records of how the book was made. None of it is needed to read a
-chapter.
+None of this is needed to read a telling. It explains how to read a full
+chapter, and it holds everything about the sheet of fifteen graded rows
+that ends each full chapter. The question was whether the sheets, compared,
+show what such groups have in common. Mostly they do not.
+
+## Reading a full chapter
+
+- **Tags.** **[D]** means documented: a text of the time says so. **[R]**
+  means reconstructed: later memory, one later account, or inference. A tag
+  covers the sentences back to the tag before it.
+- **Inside and outside.** Each chapter draws a line between the group and
+  outsiders and says where the line comes from. The line is the book's
+  ruling and not any source's.
+- **The driver sheet.** Each full chapter ends with a sheet of fifteen graded
+  rows, described next. It can be skipped.
+- **Beside each chapter:** `SOURCES.md` lists what it was written from and
+  how each source was read. `CHECKED.md` lists the claims a fact-check
+  found support for and the passages no check covered. `working/` holds the
+  drafts and checks behind it.
+
+## The driver sheet
+
+After the history comes a sheet of fifteen rows, the same in every chapter:
+
+Incumbent, Shelter, Slack, Rules, Tools, Density, Filter, Connectors,
+Stakes, Record, Place, Outside resources, Terms, Promotion, Own account.
+
+Each row is a condition a scene might have had. Slack, for instance, is the
+members' own spare time and living; Outside resources is what others
+supplied. The definitions are in [METHOD.md](METHOD.md). Twelve rows were
+fixed in the course of the first four chapters. Three more (Terms,
+Promotion, Own account) were added when the same thing was found in two
+chapters with no row to hold it.
+
+A cell carries one grade: **absent**, **weak**, **present** or **strong**.
+Strong is kept for a row that two independent texts of the time support,
+each read on the page. A thin row is reported thin.
 
 ## What was found
 
@@ -43,28 +75,10 @@ stand as histories, each with a list of what in it was checked.
 - [MISFITS.md](MISFITS.md): things that mattered and fit no row.
 - [tools/](tools/README.md): the two scripts.
 
-File names in the chapters and working papers are the workshop's own. "The
-README" means [METHOD.md](METHOD.md), "the owner" is the person who directed
+File names in the full chapters and working papers are the workshop's own.
+In those papers "the README" means [METHOD.md](METHOD.md), "the owner" is the person who directed
 the work, and `compare/`, `MISFITS.md` and `tools/` are the ones in this
 folder.
-
-## The driver sheet
-
-After the history comes a sheet of fifteen rows, the same in every chapter:
-
-Incumbent, Shelter, Slack, Rules, Tools, Density, Filter, Connectors,
-Stakes, Record, Place, Outside resources, Terms, Promotion, Own account.
-
-Each row is a condition a scene might have had. Slack, for instance, is the
-members' own spare time and living; Outside resources is what others
-supplied. The definitions are in [METHOD.md](METHOD.md). Twelve rows were
-fixed in the course of the first four chapters. Three more (Terms,
-Promotion, Own account) were added when the same thing was found in two
-chapters with no row to hold it.
-
-A cell carries one grade: **absent**, **weak**, **present** or **strong**.
-Strong is kept for a row that two independent texts of the time support,
-each read on the page. A thin row is reported thin.
 
 ## The grades, chapter by chapter
 

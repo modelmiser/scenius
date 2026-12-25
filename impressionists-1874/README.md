@@ -2,11 +2,11 @@
 
 *35 boulevard des Capucines, Paris, 15 April to 15 May 1874*
 
-On 15 April 1874 an exhibition opened at 35 boulevard des Capucines in Paris, in rooms that had been the studio of "the famous photographer Nadar". Entrance was one franc. A trade weekly noted the opening in a line, and nothing more was found about that day: who came, what was said, or whether a picture was sold. The one account of it was written forty-seven years later, by a memoirist who said the crowd had not come in a kindly spirit.
+On 15 April 1874 an exhibition opened at 35 boulevard des Capucines in Paris, in rooms that had been the studio of "the famous photographer Nadar". Entrance was one franc. A trade weekly noted the opening in a line. Who came, what was said and whether a picture was sold that day were not found. The one account of the opening is in a memoir written forty-seven years later by Georges Rivière, who said the crowd had not come in a kindly spirit.
 
 The exhibitors were a company, formed on 27 December 1873. Its catalogue names Claude Monet, Camille Pissarro, Pierre-Auguste Renoir, Edgar Degas, Berthe Morisot, Alfred Sisley and Paul Cézanne among them. Paris already had a yearly official exhibition, the Salon, where a jury chose the works and medals were given. The company's statutes promised exhibitions without a jury and without awards.
 
-The catalogue printed a rule for the hanging. The works would be ranged by size, and then lot would decide their places. Whether it was done so is not shown. The same memoirist says Renoir did the hanging.
+The catalogue printed a rule for the hanging. The works would be ranged by size, and then lot would decide their places. Whether it was done so is not shown. Rivière says Renoir did the hanging.
 
 The show stayed open in the evening. Philippe Burty, a critic writing for a London weekly, reported that the exhibitors took turns in the galleries, and that "The gas was lighted at dusk", which he called an innovation in Parisian exhibitions. Only one exhibitor can be placed in the rooms on a given day. On Sunday 26 April Louis Latouche wrote to a Dr Gachet, who owned a Cézanne on the wall. He was on duty, he said, guarding it, and feared it would come back with a hole in it.
 
@@ -18,7 +18,7 @@ The critics were not all hostile either. Burty ended: "we must at least recognis
 
 Nor does the record support calling them the Salon's rejected. Castagnary did write that the jury had shut the Salon's door on these painters, and he named one picture of Renoir's refused the year before. But he also said the works on show had appeared before no jury, and Burty called the exhibitors "a group of artists who had not contributed to the Salon".
 
-A later report of the company's accounts gives rent of 2,020 francs and 141 francs for police constables. It says the show ran at a loss, and that Boudin, Degas and Morisot sold nothing. By the same report, a general meeting wound the company up on 17 December 1874. It had been formed for ten years.
+A later report of the company's accounts gives rent of 2,020 francs and 141 francs for police constables. It says the show ran at a loss, and that Boudin, Degas and Morisot sold nothing. By the same report, a general meeting wound the company up on 17 December 1874. It had been formed to last ten years.
 
 A second exhibition was held in 1876. Of the third, in April 1877, the trade weekly reported that on the shields decorating the entrance door the exhibitors had written the word *impressionnistes*.
 
