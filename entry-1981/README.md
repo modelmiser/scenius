@@ -2,7 +2,7 @@
 
 *7th St. Entry, Minneapolis, 5 September 1981*
 
-In November 1980 a Minneapolis arts paper reported that the members of a local band, Hüsker Dü, had formed their own record company, Reflex Records. They were three: Bob Mould on guitar, Grant Hart on drums and Greg Norton on bass. Another local paper, *City Pages*, wrote of a local record company that "Twin/Tone Records expressed interest in signing the Hüskers, but things never fell into place". Mould said the three owners each liked a different one of the three songs he offered. "So we just said, 'Why don't we do it ourselves?'"
+In November 1980 a local arts paper reported that the members of a local band, Hüsker Dü, had formed their own record company, Reflex Records. They were three: Bob Mould on guitar, Grant Hart on drums and Greg Norton on bass. Another local paper, *City Pages*, wrote of a local record company that "Twin/Tone Records expressed interest in signing the Hüskers, but things never fell into place". Mould said the three owners each liked a different one of the three songs he offered. "So we just said, 'Why don't we do it ourselves?'"
 
 In the summer of 1981 the band toured the West Coast. On Saturday, August 15, they played a Minneapolis club, the 7th St. Entry. The flyer read "HÜSKER DÜ" and "RETURNS HOME". A tape was running. Terry Katzman, who wrote for a fanzine, a small magazine made by fans, and who was also called the band's live sound engineer, reported that the "Hüskers blasted through two thirty-minute sets". The tape became an album, *Land Speed Record*, issued by a record company in California.
 
@@ -10,7 +10,7 @@ The band was known for speed. *City Pages* wrote that fall that the drummer woul
 
 > "He lifts up one finger, signaling to the DJ at the back for one more song. Greg Norton and Grant Hart slip into position as Mould glances, routinely, into the crowd. Norton drops his cigarette, steps on it."
 
-Three weeks after the homecoming the club was taped again, and this time the tape was Twin/Tone's. An advertisement under the company's logo was headed "SOUNDCHECK" and said "records the 7th st.entry live". Katzman's fanzine notice promised fifteen bands, three each night, captured on a 24-track mobile unit. He went on:
+Three weeks after the homecoming the club was taped again, and this time the tape was Twin/Tone's. An advertisement carrying the company's logo was headed "SOUNDCHECK" and said "records the 7th st.entry live". Katzman's fanzine notice promised fifteen bands, three each night, captured on a 24-track mobile unit. He went on:
 
 > "The talk of the moment is that the resulting LP will be a triple or possibly quadruple set depending on the quality and execution of the recorded material."
 

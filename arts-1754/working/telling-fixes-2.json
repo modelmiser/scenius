@@ -1,0 +1,17 @@
+[
+ {
+  "old": "In June 1753 William Shipley, whom later writers call a drawing-master of Northampton, printed proposals.",
+  "new": "The printed proposals of William Shipley, whom later writers call a drawing-master of Northampton, are dated June 1753.",
+  "why": "Chapter line 89 gives only the date on the printed Proposals (\"Northampton, June 8, 1753.\"), and by M (lines 183-186) they were sent to the press after Baker revised them in London, so printing in June 1753 is not stated."
+ },
+ {
+  "old": "He put the plan to people at Northampton, who talked him out of trying.",
+  "new": "He put the plan to people at Northampton, and was talked out of trying.",
+  "why": "Chapter lines 155-156 give only part of M's sentence, \"was totally dissuaded from attempting it\", and do not say who dissuaded him."
+ },
+ {
+  "old": "and says each lord paid down ten guineas.",
+  "new": "and says that at another meeting each lord paid down ten guineas.",
+  "why": "Chapter lines 275-278 and 515-517: Baker has the guineas paid down \"(at another Meeting)\", not on 22 March as the placement implies."
+ }
+]

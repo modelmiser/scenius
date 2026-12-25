@@ -14,11 +14,11 @@ The memoir gives the day they moved in, 18 September 1889. Nothing earlier that 
 
 Of the early days the memoir has an old lady who came for ten days and called herself the "first resident", and a young woman who came each morning to keep a kindergarten. It names neither.
 
-Nearer the time are two lectures that Addams gave in the summer of 1892. In them the house has its name. "Hull House stands on South Halsted Street, next door to the corner of Polk." It was established in September 1889, she said. During the first winter a club read *Romola* with the two of them. There was a kindergarten from the start. Every Saturday evening the Italian neighbours were guests, and whole families came. At first the women were often asked why they had come to live there when they could afford to live somewhere else. One man used to shake his head and say it was "the strangest thing he had met in his experience".
+Nearer the time are two lectures that Addams gave in the summer of 1892. In them the house has its name. "Hull House stands on South Halsted Street, next door to the corner of Polk." It was established in September 1889, she said. During the first winter a club read *Romola* with the original residents. There was a kindergarten from the start. Every Saturday evening the Italian neighbours were guests, and whole families came. At first the women were often asked why they had come to live there when they could afford to live somewhere else. One man used to shake his head and say it was "the strangest thing he had met in his experience".
 
 The earliest text found that has the name Hull-House is an article of February 1892. It says the founders at first liked best to call the house "a Toynbee experiment".
 
-The owner of the house was Miss Helen Culver. By the memoir she gave a free lease of the whole of it in the spring of 1890. In 1892 Addams wrote that rent was "largely eliminated through the courtesy of Miss Culver".
+The owner of the house was Miss Culver. The memoir names her Miss Helen Culver, and by it she gave a free lease of the whole of it in the spring of 1890. In 1892 Addams wrote that rent was "largely eliminated through the courtesy of Miss Culver".
 
 By 1892 a thousand people came to the house in an average week. Addams did not like the word philanthropy for the house. "I am always sorry to have Hull House regarded as philanthropy", she said.
 

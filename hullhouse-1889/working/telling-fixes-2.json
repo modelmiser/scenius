@@ -1,0 +1,12 @@
+[
+ {
+  "old": "read *Romola* with the two of them",
+  "new": "read *Romola* with the original residents",
+  "why": "Chapter lines 260-263: the 1892 lecture says \"with the original residents\"; that these were two is a different text (pamphlet of 1894, line 276), and the memoir has Keyser move in as well."
+ },
+ {
+  "old": "The owner of the house was Miss Helen Culver. By the memoir she gave",
+  "new": "The owner of the house was Miss Culver. The memoir names her Miss Helen Culver, and by it she gave",
+  "why": "Chapter lines 358-363: the text of the time (Addams 1892) has only \"Miss Culver, the owner\"; the first name Helen is in the memoir alone, which is [R]."
+ }
+]

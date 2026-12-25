@@ -1,0 +1,4 @@
+[
+  {"old": "a Minneapolis arts paper reported", "new": "a local arts paper reported", "why": "Chapter lines 92 and 168 call it only a local arts paper and never give its city."},
+  {"old": "An advertisement under the company's logo was headed", "new": "An advertisement carrying the company's logo was headed", "why": "Chapter line 245 says the advertisement carries the label's logo (line 289: written over it), not that it sits under the logo."}
+]
