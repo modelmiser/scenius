@@ -8,7 +8,7 @@ group's shared talent is "scenius".
 Each is built on one occasion, usually one day or one night: a night at a club, the first number of a magazine, a
 meeting in a coffee-house.
 
-Each comes in two forms. The **telling** is 500 to 600 words and is the
+Each comes in two forms. The **telling** is about 500 to 600 words and is the
 place to start. The **full chapter** behind it is the evidence: the same
 occasion at length, with tags saying what supports each passage.
 How to read a full chapter is explained in the [appendix](appendix/README.md).
@@ -67,22 +67,19 @@ Two groups that came to nothing:
 The chapters and tellings were researched, written and checked by Claude,
 Anthropic's AI model, under one person's direction. No historian has
 reviewed them. Each telling was written from its chapter alone and checked
-once against it. Of the first thirty-two, twenty-six were then revised after
-a first reader's notes and checked a second time. The few fixes from that
-second check, and from the one check of the last five, were small and were
-not checked again. A
+once against it. Of the thirty-two written before the last five, twenty-six
+were then revised after a first reader's notes and checked a second time.
+The fixes from each telling's last check were not checked again. A
 fact-check by the same kind of model that wrote the text is not an
 independent review. Many sources were read as scans or machine text, and
-sources behind a paywall were left unread. Each chapter's `CHECKED.md`, and
-not its confident tone, is the measure of what can be relied on.
+sources behind a paywall were left unread. Rely on what each chapter's `CHECKED.md` lists.
 
 ## The appendix
 
-Thirty of the full chapters have, after the history, a sheet of fifteen
-graded rows, made so that the groups could be compared. The five chapters
-written last have none. The comparison showed little: the grades
+All but the five chapters written last have, after the history, a sheet of
+fifteen graded rows, made so that the groups could be compared. The comparison showed little: the grades
 follow how much record a group left more than how the group worked. The
-[appendix](appendix/README.md) has the sheet, the comparison, the open
+[appendix](appendix/README.md) explains the sheet and has the comparison, the open
 questions and how the book was made. The histories stand without it.
 
 Corrections are welcome as issues, with the source.

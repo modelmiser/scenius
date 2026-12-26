@@ -5,7 +5,7 @@ This is the working rule-book as it stood when the public copy was made.
 document. "The owner" is the person who directed the work.
 
 Short histories of how a scene started or turned, one occasion per chapter.
-Each chapter is plain history plus a **driver sheet**: the same fixed set of
+Each chapter but the five written last is plain history plus a **driver sheet**: the same fixed set of
 conditions, filled in for that occasion, so chapters can be compared. A scene
 here is a group of people making a new kind of work near each other: a way of
 playing, a song, a machine, a theory.

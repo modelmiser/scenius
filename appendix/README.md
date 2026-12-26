@@ -2,26 +2,27 @@
 
 None of this is needed to read a telling. It explains how to read a full
 chapter, and it holds everything about the sheet of fifteen graded rows
-that follows the history in thirty of the full chapters. The question was whether the sheets, compared,
+that follows the history in all but the five chapters written last. The question was whether the sheets, compared,
 show what such groups have in common. Mostly they do not.
 
 ## Reading a full chapter
 
 - **Tags.** **[D]** means documented: in most chapters a text of the time says
-  so; in four of the earliest (Minton's, Town Hall, the 7th St. Entry,
-  Brussels) a later source also counts. **[R]** means reconstructed: later
+  so; in the six written first (Minton's, Seattle, Homebrew, Brussels,
+  Town Hall, the 7th St. Entry) a later source also counts. **[R]** means reconstructed: later
   memory, one later account, or inference. Many tags add how the source was
-  read. Each chapter gives its own key near the top.
-- **Inside and outside.** Each chapter draws a line between the group and
-  outsiders and says where the line comes from. The line is the book's
+  read. Each chapter gives its full key at the foot, under "About this text".
+- **Inside and outside.** Most chapters draw a line between the group and
+  outsiders and say where the line comes from. The line is the book's
   ruling and not any source's.
-- **The driver sheet.** In thirty chapters a sheet of fifteen graded rows
-  comes after the history, described next. It can be skipped. The five
-  chapters written last (the Veseys' house 1784, Jena 1799, Santiniketan
-  1921, Prague 1929, the Sorbonne 1956) have no sheet.
+- **The driver sheet.** A sheet of fifteen graded rows comes after the
+  history, described next. It can be skipped. The five chapters written
+  last have no sheet: the Bluestockings at Mrs Vesey's house 1784, the
+  Schlegel household at Jena 1799, Santiniketan 1921, the Vienna Circle at
+  Prague 1929, and the congress at the Sorbonne 1956.
 - **Beside each chapter:** `SOURCES.md` lists what it was written from and
-  how each source was read. `CHECKED.md` lists the claims a fact-check
-  found support for whose wording still stands. A sentence not on the list
+  how each source was read. `CHECKED.md` lists the claims that a fact-check
+  supported and whose wording has not changed since. A sentence not on the list
   has not been shown to be checked. `working/` holds the
   drafts and checks behind it.
 
@@ -39,14 +40,15 @@ fixed in the course of the first four chapters. Three more (Terms,
 Promotion, Own account) were added when the same thing was found in two
 chapters with no row to hold it.
 
-A cell carries one grade: **absent**, **weak**, **present** or **strong**.
+A cell carries one grade: **absent**, **weak**, **present** or **strong**
+(except in the five chapters written first; see the table below).
 Strong is kept for a row that two independent texts of the time support,
 each read on the page. A thin row is reported thin.
 
 ## What was found
 
 - **The top grade follows the century.** Groups before 1900 get it far more
-  often. Their pages are free to read, and the test was also written late
+  often. Their pages are free to read, and the test for the top grade was also written late
   and applied unevenly; the counts cannot tell these apart.
 - **The rows that vary do so for reasons that are not about how a group
   works:** the field of the work, how a row is worded, and whether pay records
@@ -93,9 +95,9 @@ chapters written first, before cells carried a grade word: 53 of their
 cells were graded afterward for the comparison
 (`compare/early-grades.json`), so their counts are not the chapters' own.
 `METHOD.md` and `compare/FINDINGS.md` number chapters in the order they
-were written, which is not the order here. The two comparison groups are
-kept out of these counts, and the five chapters written last have no sheet
-and are not in the table; the numbers are those of the front page's list.
+were written, which is not the order here. The numbers are those of the front page's list. The two comparison groups
+are kept out of these counts. The five chapters written last have no sheet
+and are not in the table.
 
 | | Chapter | Strong | Present | Weak | Absent |
 |---|---|---|---|---|---|
@@ -136,10 +138,9 @@ The chapters were researched, written and checked by Claude, Anthropic's
 AI model. The repository's owner set the form and its rules and decided the
 early questions; later rulings were delegated to the model, which made them by the written
 rules. Most are recorded in [METHOD.md](METHOD.md); some it made without
-recording, and those found are in [OPEN.md](OPEN.md). No historian has reviewed the chapters. On 2026-12-24 the comparison's claims, as the book states them and as an
-essay that is not in this folder states them, were put to a panel of
-four model reviewers, three of them from other makers; what they found is
-in [compare/FINDINGS.md](compare/FINDINGS.md), sixth pass. The front page and this page were rewritten after that review and read once by a separate run of the model, given only this folder. The project's records name two model versions, Claude Fable 5.2
+recording, and those found are in [OPEN.md](OPEN.md). No historian has reviewed the chapters. On 2026-12-24 the comparison's claims were put to a panel of
+four reviewers, three of them models of other makers; what they found is
+in [compare/FINDINGS.md](compare/FINDINGS.md), sixth pass. The front page and this page were rewritten after that review, and again when five chapters were added; each time they were read once by a separate run of the model, given only this folder, and the fixes from the last read were not read again. Two model versions were used, Claude Fable 5.2
 and, for parts of two chapters, Claude Opus 5.5; [METHOD.md](METHOD.md) says where.
 
 Most chapters went through the same steps: a dossier of quotations from
@@ -149,26 +150,23 @@ read-through, and corrections again. Corrections were made mostly by
 cutting; some put in a source's own words or reworded a sentence, and that
 wording is what each `CHECKED.md` lists as not checked. Several chapters
 have later versions that changed a grade after a ruling, and those
-versions were not read again. Eight chapters have no read-through on file: the first four
+versions were not read again. Of the thirty-two written before the last five, eight have no read-through on file: the first four
 (below), Town Hall, the 7th St. Entry, the Bar du Château and Hanover. The rules, and the errors
 they were learned from, are in [METHOD.md](METHOD.md).
 
 Five chapters were added on 2026-12-25, after the comparison was finished:
-the Veseys' house 1784, Jena 1799, Santiniketan 1921, Prague 1929 and the
-Sorbonne 1956. They were chosen to widen the thirty (more women, more groups
-outside Britain and the United States) and were made the same way but
+the five named above. They were made
 without a driver sheet: a scout tested whether the record could be read, then
 a dossier, a draft, one fact-check, one cold read, and a second version made
-by cutting. A sixth candidate, Black Mountain College, was dropped because
-no text of the time on its occasion could be opened. For these five the
-fact-checker and the researcher read the central quotations on page images.
-None had a read-through.
+by cutting and by putting in sources' own words. A sixth candidate, Black
+Mountain College, was dropped because its record was thin. For these five
+the fact-checker read the occasion's central quotations on page images; the
+chapters say where a source was read some other way. None had a read-through.
 
 The tellings came last. Each was written from its chapter alone and checked
-once against it. Of the first thirty-two, twenty-six were then revised after
-a first reader's notes and checked a second time. The few fixes from that
-second check, and from the one check of the last five, were small and were
-not checked again.
+once against it. Of the thirty-two written before the last five, twenty-six
+were then revised after a first reader's notes and checked a second time.
+The fixes from each telling's last check were not checked again.
 
 What the checks do not cover:
 

@@ -14,7 +14,7 @@ chapters; this page gathers them.
   cells had no grade word; the grades in `compare/early-grades.json` were
   given afterward from the cells as they stand.
 - **Source lists give no web addresses.** Where a source was a web page,
-  its address is in the dossier, and eight dossiers are not published (a ninth chapter never had one).
+  its address is in the dossier, and nine dossiers are not published (a tenth chapter never had one).
 - **Rooms and presses.** Of the thirty, the research never asked on what terms a room was
   held or who paid the printer; in 11 and 12 chapters it is not known.
 
