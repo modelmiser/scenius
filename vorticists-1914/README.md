@@ -16,7 +16,7 @@ Eleven names stand under its manifesto. The poet Richard Aldington wrote that su
 
 The magazine has lists of things blasted and things blessed. The Post Office and Edward Elgar are blasted. Among the blessed is Kate Lechmere. It is commonly said that Lewis founded the house with Lechmere and her money, and later writers say she paid three months' rent and lent £100 toward the printing. In the texts of 1914 that were read, she is that one name in a list.
 
-The house closed in the summer of 1914, in a month that is disputed. The poet Ezra Pound remembered Saturday afternoons there. He also remembered the young sculptor Henri Gaudier-Brzeska interrupting a Futurist meeting to insist that the speakers pronounce the c in Vorticist soft.
+By present-day accounts the house closed in the summer of 1914, in a month that is disputed. The poet Ezra Pound remembered Saturday afternoons there. He also remembered the young sculptor Henri Gaudier-Brzeska interrupting a Futurist meeting to insist that the speakers pronounce the c in Vorticist soft.
 
 By Pound's account Gaudier-Brzeska left for France in the first weeks of the war. That autumn he wrote to Pound that he was thinking of a short essay for a Christmas number of *Blast*, "but all depends upon the fighting". No sign of a Christmas number was found. He was killed in a charge at Neuville St. Vaast on 5 June 1915. The second *Blast*, dated July 1915, lists a piece by him, *Written from the Trenches*, and a page headed *Mort pour la Patrie*.
 

@@ -2,7 +2,7 @@
 
 *Spring Gardens, London, 14–27 November 1797*
 
-On Tuesday 14 November 1797 John Hookham Frere wrote from Spring Gardens, London, to a friend, the Rev. John Sneyd. "I enclose a prospectus of our Anti-Jacobin", he began. Above the letter, as it was later printed, stands one line: "Remember all this is a secret for your life". The book that prints it does not say whose words those are.
+In a letter dated, as printed, Tuesday 14 November 1797, John Hookham Frere wrote from Spring Gardens, London, to a friend, the Rev. John Sneyd. "I enclose a prospectus of our Anti-Jacobin", he began. Above the letter, as it was later printed, stands one line: "Remember all this is a secret for your life". The book that prints it does not say whose words those are.
 
 The prospectus was for a weekly paper, *The Anti-Jacobin; or, Weekly Examiner*. It would come out while Parliament sat. It would give the week's events and then contradict what other newspapers had said of them, sorted under three headings: Lies, Misrepresentations and Mistakes. Its enemy was Jacobinism, and it later said what it meant by a Jacobin: "His hatred of all subordination is unbounded". It would also print verse that mocked poets of the day.
 

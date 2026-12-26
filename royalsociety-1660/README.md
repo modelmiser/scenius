@@ -2,7 +2,7 @@
 
 *Gresham College, London, 28 November 1660*
 
-On 28 November 1660 twelve men went to Gresham College in London to hear Christopher Wren lecture, and afterwards they agreed to pay a shilling a week each. The College was a house where lectures were read under the will of Sir Thomas Gresham, and Wren was one of its lecturers.
+On 28 November 1660 twelve men went to Gresham College in London to hear Christopher Wren lecture, and afterwards they agreed to pay a shilling a week each. The College was a house where lectures were read under the will of Sir Thomas Gresham.
 
 All that is known of the day comes from one short memorandum in the group's own book. It gives no one's speech. Who wrote it, and how soon, is not known. It says the twelve came "according to the usuall custom of most of them", and that after the lecture they withdrew to talk. There, among other matters,
 

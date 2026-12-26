@@ -6,7 +6,7 @@ In the last week of October 1927, twenty-nine people met in a building in a Brus
 
 The meeting was one of a series endowed by a Belgian industrialist, Ernest Solvay. After the war the series had shut Germans out. In April 1926 its committee proposed "to include again the German scientists", and the King of the Belgians gave his approval. One committee member declined to come. The administrative secretary wrote on his letter: "because there are Germans!"
 
-Albert Einstein had been asked to give one of the reports. He withdrew in June, in part "because I do not approve of the purely statistical way of thinking on which the new theories are founded". Two of the theory's makers, Max Born and Werner Heisenberg, sent their report round beforehand. Its conclusion said: "we consider quantum mechanics to be a closed theory".
+Albert Einstein had been asked to give one of the reports. He withdrew in June, in part "because I do not approve of the purely statistical way of thinking on which the new theories are founded". The report of two of the theory's makers, Max Born and Werner Heisenberg, was sent round beforehand. Its conclusion said: "we consider quantum mechanics to be a closed theory".
 
 The general discussion was the last part of the conference. Hendrik Lorentz, a Dutch physicist of 74, was in the chair and also interpreted. In the printed volume he speaks first, and his remarks end on questions, among them: "Could one not keep determinism by making it an object of belief?"
 

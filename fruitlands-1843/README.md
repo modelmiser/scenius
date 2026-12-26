@@ -20,7 +20,7 @@ Then each man confessed what kept him from that aim. Hecker set down only his ow
 
 Later in the stay Alcott asked the visitor what hindrances he had noted. Hecker told him five. The first was "his want of frankness". The third was "his family who prevent his immediate plans of reformation". The fourth was that the place had "very little fruit on it". On 23 July he wrote: "This is not the place for my soul." By Anna Alcott's diary he left on the 26th.
 
-In November the first part of the $300 note fell due, and Lane wrote that Mrs. Alcott's brother declined to pay it. Louisa's diary has her father asking the girls whether they saw any reason to separate. She wrote: "Mother wanted to, she is so tired." On 26 November Lane reported that Mrs. Alcott had given notice. She would withdraw with her children to a house her friends would provide, and take the furniture, which left him "alone and naked in a new world".
+In November the first part of the $300 note fell due, and Lane wrote that Mrs. Alcott's brother declined to pay it. Louisa's diary has her father asking whether they saw any reason to separate. She wrote: "Mother wanted to, she is so tired." On 26 November Lane reported that Mrs. Alcott had given notice. She would withdraw with her children to a house her friends would provide, and take the furniture, which left him "alone and naked in a new world".
 
 A common account gives the farm fourteen residents. The household's own count in June was ten. No writing of the time gives the day the Alcotts left. Clara Endicott Sears, who printed Anna's diary in 1915, wrote that Alcott's own journal had been destroyed. Of Anna's she wrote that pages had been "torn out carefully", and that the handwriting in it showed her father had done it.
 

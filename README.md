@@ -62,8 +62,9 @@ Two groups that came to nothing:
 The chapters and tellings were researched, written and checked by Claude,
 Anthropic's AI model, under one person's direction. No historian has
 reviewed them. Each telling was written from its chapter alone and checked
-once against it. Twenty-six were then revised after a first reader's notes;
-the four rewritten whole were checked again, and the others were not. A
+once against it. Twenty-six were then revised after a first reader's notes
+and checked a second time. The few fixes from that second check were small
+and were not checked again. A
 fact-check by the same kind of model that wrote the text is not an
 independent review. Many sources were read as scans or machine text, and
 sources behind a paywall were left unread. Each chapter's `CHECKED.md`, and

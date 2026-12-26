@@ -151,8 +151,9 @@ versions were not read again. Eight chapters have no read-through on file: the f
 they were learned from, are in [METHOD.md](METHOD.md).
 
 The tellings came last. Each was written from its chapter alone and checked
-once against it. Twenty-six were then revised after a first reader's notes;
-the four rewritten whole were checked again, and the others were not.
+once against it. Twenty-six were then revised after a first reader's notes
+and checked a second time. The few fixes from that second check were small
+and were not checked again.
 
 What the checks do not cover:
 

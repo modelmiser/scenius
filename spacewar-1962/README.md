@@ -24,7 +24,7 @@ It is also said to be the first computer game. Russell, interviewed in 2017, sai
 
 And it is said that the makers gave it away because they held that programs should be free. The offer of tapes is on the record of the time. The reasons come only from memories more than fifty years later, and the makers did not give one reason. One spoke of having no likely buyer. One said that computer code could not then be patented or copyrighted. One spoke of a fair return for DEC's gift.
 
-Programs for the PDP-1 went in and out on punched paper tape. Newman closed her report by saying that Mr. Russell had tapes available, and that readers should contact him. She mentioned no price.
+Newman closed her report by saying that Mr. Russell had tapes available, and that readers should contact him. She mentioned no price.
 
 ---
 
