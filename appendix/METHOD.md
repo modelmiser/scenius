@@ -640,3 +640,13 @@ unnamed, with six men by attribution of 1807 and 1818 only. Version 3: no row
 strong; Rules and Record present; nine weak; Connectors, Outside resources,
 Terms, Promotion absent.
  A second, `fruitlands-1843` (Fruitlands, 1843-44), was set beside `brookfarm-1841` on 2026-12-23; see `compare/FINDINGS.md`, fifth and sixth passes. Its occasion shows five men at talk and not the household; its Density was raised to strong at version 3 and returned to present at version 4 after review.
+
+- 2026-12-25: five chapters added without a driver sheet, on the owner's word:
+  `bluestockings-1784/`, `jena-1799/`,
+  `santiniketan-1921/`, `viennacircle-1929/`, `paris-1956/`. A scout tested
+  each candidate's record first; a sixth, Black Mountain College, was dropped
+  as thin. Made by the short pipeline above with no read-through; version 2
+  of each is by cutting. The line between the group and outsiders in each is
+  the model's ruling from a list made at the time. In four of the five the
+  cold reader found that the occasion does not show the group at work, and
+  each chapter says so; the occasions stand, by the ruling of 2026-12-21.

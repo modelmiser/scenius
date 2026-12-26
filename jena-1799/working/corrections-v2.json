@@ -1,0 +1,327 @@
+[
+ {
+  "old": "Draft 1, written from the dossier alone. Evidence tags:",
+  "new": "Version 2, made from draft 1 by cutting and by putting in sources' own words,\nafter one fact-check and one cold read. Evidence tags:",
+  "why": "brief step 5: header changed to version 2"
+ },
+ {
+  "old": "machine-read. Three texts were read only in Stott's English: Dorothea Veit's\nnote to Karoline Paulus, Ludwig Tieck's letter of 6 December 1799, and the\nparts of Dorothea Veit's letter of 11 October 1799 that the 1861 editors cut.\nThe evening at the centre of the chapter rests on one sentence by one witness,\nin a letter that carries no date.*",
+  "new": "machine-read.*",
+  "why": "cold read, cuts: header shortened; each caution cut here stands once in the body (the 'German not seen' tags, and the undated letter in 'What this is about')"
+ },
+ {
+  "old": "Schelling drafted a mocking poem",
+  "new": "Schelling drafted a poem",
+  "why": "fact-check B1: No text of 1799 that was read calls the poem mocking."
+ },
+ {
+  "old": "wrote to the same friend, one of the\nletters carries a date, and Goethe's diary has a line of its own for the same\nmidday.",
+  "new": "wrote to the same friend, and one of the letters carries a date.",
+  "why": "cold read, contradiction: the diary given as a reason for choosing the day against the diary not picking out the 14th; the weaker statement (researcher's judgment, no quotation under it) cut; 'and' joins"
+ },
+ {
+  "old": "called the day\nimportant. [R, the researcher's judgment]",
+  "new": "called the day important. [R, the\nresearcher's judgment] The day does not show the group at work: the evening\nrests on one sentence, the midday is a meeting with Goethe, who is outside the\ngroup, and Hardenberg's readings, Schelling's poem and the dispute over\nprinting lie on days no text opened fixes and in the weeks after. [R, the\nchapter's own reading]",
+  "why": "cold read, verdict: the day does not show the group at work; the one new sentence allowed by brief step 3 / 4(d)"
+ },
+ {
+  "old": "and not any\nsource's. It only sorts. Inside are seven people",
+  "new": "and not any\nsource's. Inside are seven people",
+  "why": "cold read, where lost: 'It only sorts.' read twice"
+ },
+ {
+  "old": "the one who ate there daily",
+  "new": "the one\nwho ate there",
+  "why": "fact-check A11: The letter says only that Schelling is a guest at the midday meal; it has no word for how often."
+ },
+ {
+  "old": "the two who read there in these weeks",
+  "new": "the two who read in these weeks",
+  "why": "fact-check A12: No text of the time gives the room of Hardenberg's reading or of the Genoveva evening."
+ },
+ {
+  "old": "to whom the two central letters were written; Stott describes him as\n\"closely associated with the early Romantic circle in Jena\". Outside are\nHardenberg's brother, a lieutenant, who walked with them at midday; Tieck's\nwife; Karoline Paulus, a Jena professor's wife; Caroline Schlegel's daughter\nAuguste, who was away; and the men whom Rudolf Köpke's life of Tieck (1855)\nlists as joining the circle, Fichte, Brentano, Gries, Bury and Genelli, none\nof whom a text of the time names for these days. [Ruling; R, Stott; R, Köpke\n1855]",
+  "new": "to whom the two\ncentral letters were written. [Ruling]",
+  "why": "cold read, cuts: the list of outsiders (lines 55-66), kept only the ruling and who Schleiermacher is, which the rest relies on; tag corrected to what is left; fix B2 applied and then cut with the list"
+ },
+ {
+  "old": "<!-- row 27 --> She left no account of the day.",
+  "new": "",
+  "why": "fact-check B3: An unbounded negative; only her letters as Waitz printed them, with cuts, were read."
+ },
+ {
+  "old": "Jena on 6 October. [D, machine-read] <!-- row 33 -->",
+  "new": "Jena on 6 October.\n  [D, machine-read; the date is Waitz's, in square brackets]",
+  "why": "fact-check A20: The date of Caroline's letter is supplied by Waitz in square brackets, as the draft itself says at line 127."
+ },
+ {
+  "old": "Who owned the building, what rent was paid, and who paid for the table at\nwhich Schelling and the guests ate is in no source opened. [R, the\nresearcher's search] <!-- rows 31, 35 --> The one line on money is Friedrich\nSchlegel's, in a letter that reached Berlin on 2 December. They are well, he\nsays, except for \"den Mangel an Zeit und Geld, das alte Uebel\". Stott's\ntranslation: \"lacking time and money, the same old problem.\" [D; Stott]",
+  "new": "",
+  "why": "cold read, cuts: money (lines 114-120); the caution stands once under 'Not settled'; fix A26 applied and then cut with the paragraph"
+ },
+ {
+  "old": "The people gathered over six weeks.",
+  "new": "The people gathered over weeks.",
+  "why": "fact-check A28: From 6 October to 14 November 1799 is 39 days, not six weeks."
+ },
+ {
+  "old": "already meant to leave before the autumn's readings began.",
+  "new": "already meant to leave.",
+  "why": "fact-check A30: No text read says when the autumn's readings began, and Dante was being read in the house by 11 October."
+ },
+ {
+  "old": "<!-- row 34 --> The readings began, then, on the evening the\nTiecks arrived.",
+  "new": "",
+  "why": "fact-check A31: Caroline's letter says what was read on the first evening, not that reading began then, and the 11 October letter has evening reading already."
+ },
+ {
+  "old": "Whether the Tiecks lived in the Schlegels' house is disputed. Köpke says Tieck\ndid. [R, Köpke 1855] <!-- row 47 --> Stott's note puts him in a house of his\nown, on the word of a modern writer who was not opened. [R, second-hand,\nStott]",
+  "new": "",
+  "why": "cold read, cuts: the Tiecks' lodging (lines 137-140); the caution stands once under 'Not settled'"
+ },
+ {
+  "old": "<!-- row 18 --> The return is the November visit. Stott's note dates it",
+  "new": "The return\nis the November visit. [R, the researcher's inference] Stott's note dates it",
+  "why": "fact-check A33: The sentence is the researcher's inference from Tieck's words and stood under a tag that named Stott."
+ },
+ {
+  "old": "Which brother came with him is disputed between two names\nin Stott's note. This chapter says only a brother, a lieutenant. [R,\nsecond-hand, Stott]",
+  "new": "",
+  "why": "cold read, cuts: which brother (lines 151-153); the caution stands once under 'Not settled'"
+ },
+ {
+  "old": "The household was in a public quarrel that autumn. Dorothea Veit on 28\nOctober, in Stott's translation: \"The quarrel with the Literatur-Zeitung has\nnow been initiated, and something will probably be appearing publicly soon.\"\n[D, machine-read; Stott] <!-- row 36 --> What the group had made",
+  "new": "What the group had made",
+  "why": "cold read, cuts: the quarrel, never used again (lines 161-164); the sentence that says the Athenäum is a journal is kept because the rest relies on it"
+ },
+ {
+  "old": "*Athenäum*, Friedrich Schlegel's *Lucinde* and Schleiermacher's\n*Reden*, his speeches on religion.",
+  "new": "*Athenäum* and Friedrich Schlegel's *Lucinde*.",
+  "why": "fact-check B4: The chapter rules Schleiermacher outside the group, so his book cannot stand as what the group had made."
+ },
+ {
+  "old": "on which the day rests. None wrote for print.",
+  "new": "on which the day rests.",
+  "why": "fact-check A39: No source says for what the three wrote."
+ },
+ {
+  "old": "The letter was read on the\npage image in two scanned copies, because in the first the foot of page 132 is\ncovered by a scanning flaw. The 1861 text stops",
+  "new": "The 1861 text stops",
+  "why": "cold read, cuts: scan flaw (lines 176-184); the cautions on the date line and the cut text kept once here"
+ },
+ {
+  "old": "The researcher\ntested how far this holds. Her sheet went with his, and hers is dated the\n15th. The next letter in the series is marked \"[Angekommen den 2. December\n1799.]\", which is only a latest limit. It is not excluded",
+  "new": "The researcher tested how far this holds. It is not\nexcluded",
+  "why": "cold read, where lost: two sentences read twice (lines 194-196)"
+ },
+ {
+  "old": "One word in his letter was corrected by the book that printed it. The page has\nHardenberg's essay \"vorgelegen\", laid before us. The volume's list of\ncorrections reads: \"S. 133 Z. 3 st. vorgelegen l. vorgelesen.\" The\nresearcher's translation: page 133, line 3, for vorgelegen read vorgelesen.\nThe essay was read aloud. [D, the page and the corrections leaf]",
+  "new": "",
+  "why": "cold read, cuts: misprint (lines 202-207); the German word is not quoted elsewhere in the chapter"
+ },
+ {
+  "old": "The hostess is missing from the record. Caroline Schlegel's letters of these\nweeks, as Waitz printed them and as Stott translates them, do not mention the\nwalk or the readings. Her letter to her daughter of Monday 11 November names\nno guest and ends, in Stott's translation: \"For the rest, I am myself simply\nso busy now that I must close; I have other things I also need to write.\" Her\nnext printed letter is of 22 November. [D, machine-read; Stott]\n<!-- row 20 --> Nothing can be built on her silence. Waitz cut her letters,\nand she says herself that she had no time. [R, the researcher's caution]",
+  "new": "",
+  "why": "cold read, cuts: who left no word (lines 209-224); the caution on Waitz's cuts stands once in the header; fixes B5 and A46 applied and then cut with the paragraph"
+ },
+ {
+  "old": "The dossier has no word from Hardenberg about these days, none from Schelling\nin prose, and none from Tieck in German. [R, the researcher's statement of\nwhat was opened]",
+  "new": "",
+  "why": "cold read, cuts: who left no word (lines 209-224)"
+ },
+ {
+  "old": "Its whole entry for the\nday:\n\n> 14. Früh einiges an Mahomet. Fortsetzung der Anna Comnena. Tancred. Merope. Semiramis. Gegen Mittag spatzieren. Das Wetter war abermals sehr schön.\n\nThe researcher's translation: 14th. Early, some work on Mahomet. Continuation\nof Anna Comnena. Tancred. Merope. Semiramis. Towards midday, walking. The\nweather was again very fine. [D] <!-- row 4 --> The entry names no Schlegel,\nno lady and no Paradies. Goethe walked on the 13th, 15th and 16th as well. The\ndiary agrees with Dorothea Veit on the hour and on nothing else, and could not\nby itself pick out the 14th. [D for the entries; R, the researcher's\ncomparison]",
+  "new": "Its entry for the day\nends:\n\n> Gegen Mittag spatzieren. Das Wetter war abermals sehr schön.\n\nThe researcher's translation: Towards midday, walking. The weather was again\nvery fine. The entry names no Schlegel, no lady and no Paradies. [D]",
+  "why": "cold read, cuts: lines 228-239 except the weather; the quotation and its translation shortened by cutting (dossier row 4); 'ends' joins; one caution kept (the entry names no Schlegel)"
+ },
+ {
+  "old": "The German \"Gestern Mittag\" is yesterday midday,\nwhere Stott has \"afternoon\". [R, the researcher's note]",
+  "new": "",
+  "why": "cold read, cuts: lines 249-250"
+ },
+ {
+  "old": "She names seven walkers, counting",
+  "new": "She names the walkers, counting",
+  "why": "cold read, where lost: two different sevens; the count cut here, 'the' joins"
+ },
+ {
+  "old": "She does\nnot name the half that drew back. By subtraction it was Caroline, Schelling\nand Hardenberg. Tieck is",
+  "new": "She does\nnot name the half that drew back. Tieck is",
+  "why": "cold read, overclaim: the subtraction stated flat; cut back to what the quotation shows"
+ },
+ {
+  "old": "One phrase is in doubt. The 1861 print has her walking \"zwischen Goethe und\nSchlegel\", between Goethe and Schlegel. Stott, from the modern editions, has\n\"between Goethe and Friedrich\". She has just written that Wilhelm led her, so\non the 1861 wording the Schlegel beside her would be Wilhelm. The modern\neditions were not opened. [D for the 1861 wording; R, the researcher's\ncomparison, for the rest]",
+  "new": "",
+  "why": "cold read, cuts: lines 269-274"
+ },
+ {
+  "old": "what the household did in the\nafternoon, where the three who drew back went, or where Tieck was.",
+  "new": "what the household did in the\nafternoon, or where Tieck was.",
+  "why": "cold read, overclaim: 'the three' stood on the subtraction that was cut"
+ },
+ {
+  "old": "The seven names of the\nmidday are the walkers",
+  "new": "The names of the midday are\nthe walkers",
+  "why": "cold read, where lost: two different sevens"
+ },
+ {
+  "old": "One absence can be shown. On 18 November",
+  "new": "On 18 November",
+  "why": "fact-check A57: The sentence of 18 November supports an inference, which the paragraph already tags as one; it does not show the absence."
+ },
+ {
+  "old": "So four days after the walk he had not been in the Schlegels'\nhouse on this visit, and did not hear the reading there. [R, the researcher's\ninference]",
+  "new": "",
+  "why": "cold read, overclaim: a hoped-for supper invitation does not show he had never been in the house; cut back to the quotation (fix A58 applied first)"
+ },
+ {
+  "old": "gives her own view. She had not yet spoken\nwith Hardenberg. Stott's translation:",
+  "new": "gives her own view of Hardenberg. Stott's\ntranslation:",
+  "why": "cold read, where lost: 'had not yet spoken with Hardenberg' against the walk the day before; sentence cut, his name kept, 'of' joins"
+ },
+ {
+  "old": "in Hans\nSachs Goethes Manier entworfen\". [D; Stott]",
+  "new": "in Hans\nSachs Goethes Manier entworfen\". Stott's translation: Moreover he has drafted\nan \"epicurean confession of faith\" in the manner of Hans-Sachs-Goethe. [D;\nStott]",
+  "why": "cold read, where lost: the German never translated; Stott's words put in from dossier row 9"
+ },
+ {
+  "old": "existed when the letter was written, and Friedrich Schlegel had read it.",
+  "new": "existed when\nthe letter was written.",
+  "why": "fact-check B7: The letter shows he knew passages of the poem, not whether he read or heard them."
+ },
+ {
+  "old": "The poem was first printed in 1869, from Schelling's papers. Only its\nfirst page was read. [D as a text printed by Plitt in 1869]",
+  "new": "The poem was printed in 1869, headed \"Epikurisch Glaubensbekenntniß Heinz\nWiderporstens.\" [R, Stott; the page read as Plitt printed it in 1869]",
+  "why": "cold read, where lost: 'Wiederborst' never explained as the poem; the printed heading put in from dossier row 21, 'headed' joins; the rest of lines 371-372 cut as the cold read proposes; tag cut to match; fixes A64 and B8 applied first"
+ },
+ {
+  "old": "The postscript to the letter shows how the poem went round:",
+  "new": "The postscript to the letter:",
+  "why": "fact-check A65: The postscript says the authorship was kept secret; it does not say how the poem was passed on."
+ },
+ {
+  "old": "Stott's translation of the second sentence: \"We did not tell Tieck either, who\nbecame extremely irritated with all sorts of peculiar opinions.\"",
+  "new": "Stott's translation: \"It must remain a secret that he is the author of\nWiederborst\" and \"We did not tell Tieck either, who became extremely irritated\nwith all sorts of peculiar opinions.\"",
+  "why": "cold read, where lost: 'Wiederborst' never explained; Stott's words for the first sentence put in from dossier row 11, 'and' joins"
+ },
+ {
+  "old": "Stott's \"irritated\" interprets. The sentence shows that Tieck knew the\npoem, did not know whose it was, and reacted. It does not say he was angry",
+  "new": "Stott's \"irritated\" interprets. The\nsentence does not say he was angry",
+  "why": "cold read, overclaim: the sentence says he was not told and 'scratched himself'; the rest was inferred"
+ },
+ {
+  "old": "Stott prints inside this\npassage an addition by Caroline Schlegel about the words set in spaced type:\n\"I underlined it because this is a serious matter\". The 1861 print shows only\nthe spaced type. If the addition is hers, it is her one trace in the two\ncentral letters. [R, second-hand, Stott from the modern editions]",
+  "new": "",
+  "why": "cold read, cuts: lines 385-390"
+ },
+ {
+  "old": "Dorothea Veit's undated note to Karoline Paulus calls \"yesterday evening\"\n\"just as it should be\". Stott thinks the note likely of the 16th, which would\nmake that evening the 15th and not the evening of *Genoveva*. He adds that\nKaroline Paulus \"may even have been present at the Schlegels\" on the 14th.\nThat is an editor's surmise. [D, in Stott's translation, for the note; R,\nStott, for the date and the surmise]",
+  "new": "",
+  "why": "cold read, cuts: lines 392-397"
+ },
+ {
+  "old": "to another hearer in another\nplace.",
+  "new": "to another hearer.",
+  "why": "fact-check B9: Neither the diary nor the letter of the 14th gives a place."
+ },
+ {
+  "old": "Goethe's diary for Thursday 5 December ends:",
+  "new": "Goethe's diary\nfor Thursday 5 December:",
+  "why": "fact-check A68: 'ends' cut, since the entry goes on after the quoted words; the fix's replacement word 'has' is new wording and was not put in"
+ },
+ {
+  "old": "14th. No source opened records a reading of the second half to the household.\n[R,",
+  "new": "14th. [R,",
+  "why": "fact-check B10: Köpke, who was opened, has the finished play given to the friends, as the draft says at line 498."
+ },
+ {
+  "old": "The play was printed at Jena by\nFriedrich Frommann, in the second part of Tieck's *Romantische Dichtungen*.\n[D, machine-read; the year is damaged in the machine text]",
+  "new": "",
+  "why": "cold read, cuts: lines 410-412"
+ },
+ {
+  "old": "Her \"es\" is singular. What\nGoethe rejected altogether is, by the grammar, the thing with the note, most\nnaturally Schelling's poem. [R, the researcher's reading]",
+  "new": "",
+  "why": "cold read, where lost ('es' with no German quoted) and contradiction on who decided: the researcher's reading, the lowest tag, cut"
+ },
+ {
+  "old": "he was outvoted in the house before Goethe was asked",
+  "new": "he was outvoted before Goethe was asked",
+  "why": "fact-check B6: The letter does not say who outvoted him or where."
+ },
+ {
+  "old": "Friedrich\nSchlegel, who had been for printing, wrote that he had left it to his brother,\nwho had decided \"beyde Geisteswerke im Abyssus des Ungedruckten ruhen zu\nlassen\" (the researcher's translation: to let both works of the spirit rest in\nthe abyss of the unprinted). He adds that Goethe advised the same and that\nSchleiermacher, this once, agreed with the old gentleman. [D; the last\nsentence after the researcher's translation]",
+  "new": "",
+  "why": "cold read, contradiction: three versions of who decided; this one's statement of who decided is a paraphrase with no quotation under it, so it is the one cut"
+ },
+ {
+  "old": "matter is not recorded, and Goethe's reasons are in no source opened.",
+  "new": "matter is not recorded.",
+  "why": "fact-check B11: Stott's appendix, which was opened, offers a reason as a surmise from a letter of 1800."
+ },
+ {
+  "old": "What became of the pieces is told by the editors of 1861 in footnotes. Of the\nessay, in the researcher's translation: it was neither printed then nor taken\ninto the collection of Novalis's writings that F. Schlegel and Tieck brought\nout; only into the fourth edition did Schlegel bring it, and in the fifth it\nwas left out again. The songs, they say, were first printed in 1802. Of the\npoem they say that, as it was not printed then, Schelling later gave its\npositive part in a journal. [R, the editors of 1861; the year of the fourth\nedition was not verified]",
+  "new": "",
+  "why": "cold read, cuts: lines 451-458"
+ },
+ {
+  "old": "The usual story has a meeting. Stott's notes give 11 to 15 November 1799 as\nHardenberg's stay, with the readings inside it. A modern documentary volume,\nnot opened, is reported to treat these days as \"the\" meeting of the Jena\nRomantics. [R, Stott; R, second-hand and not opened, for the volume]\n<!-- row 49 --> The dossier sets three things against this from the texts\nopened. Nobody in a text of 1799 calls the group Romantics. The letters give\nseparate readings on unstated days, not a single gathering at which essay,\nsongs, poem and play were all heard. And the letters name no hearers; they\nhave only \"uns\". [R, the researcher's comparison]",
+  "new": "",
+  "why": "fact-check A80, B12, B13 (report: the 'usual story' rests on an unopened volume): with the story cut, the comparison against it has nothing to stand on; each of its three points stands once earlier in the chapter"
+ },
+ {
+  "old": "The oldest full telling that was opened is Köpke's life of Tieck, of 1855,\nmade, its title says,",
+  "new": "Rudolf Köpke's life of Tieck (1855) was made, its title says,",
+  "why": "fact-check A80/B13: 'oldest full telling' stood on the cut usual story; Köpke's name and year moved here from the cut list at line 63; 'was' joins"
+ },
+ {
+  "old": "Of\nHardenberg's reading it says:",
+  "new": "It says:",
+  "why": "fact-check B14: Köpke names no subject for the 'Vortrag'; that it is the reading of the essay is an inference."
+ },
+ {
+  "old": "[R, Köpke 1855] <!-- row 47 --> This is the only\nsource opened that says the reading caused a dispute and was found Catholic.\nKöpke gives no date and no room. Friedrich Schlegel's letter, written within\ndays, reports no dispute at the reading. The dispute that the letters of 1799\ndocument is the one over printing. [R, the researcher's comparison]\n<!-- rows 6, 47 --> His silence is that of one letter-writer, as the editors\nof 1861 printed him.",
+  "new": "[R, Köpke 1855] Köpke gives no date and no room. The\ndispute that the letters of 1799 document is the one over printing. [R, the\nresearcher's comparison]",
+  "why": "fact-check B14: Köpke's 'Vortrag' is not shown to be the reading of the essay; the sentences that build on that are cut (also cold read: 'His silence ...' read twice)"
+ },
+ {
+  "old": "On *Genoveva* Köpke and the diary agree where they can be compared. Köpke has\nGoethe hear the play at the castle on two evenings running, after the friends\nhad heard it. The diary puts the two evenings on 5 and 6 December. Köpke gives\nno account of the earlier evening with the friends. [R, Köpke 1855; D for the\ndiary]",
+  "new": "",
+  "why": "cold read, cuts: lines 497-501; fix A82 applied and then cut with the paragraph"
+ },
+ {
+  "old": "only. \"They are almost universally hated here\". \"Friedrich was",
+  "new": "only. \"Friedrich was",
+  "why": "cold read, where lost: who 'they' are; fact-check A84 note: in Stott's text 'They' follows a sentence about 'the two' and Madam Schlegel, not the circle"
+ },
+ {
+  "old": "- Whether the evening of *Genoveva* was the 14th at all. The letter is\n  undated; the 13th and the 15th are not excluded.\n- Who heard the play that evening, and in which room.\n- On which day, in which room and to whom Hardenberg read the essay and the\n  songs.\n- When Schelling",
+  "new": "- When Schelling",
+  "why": "cold read, cuts: 'Not settled' items that repeat the body"
+ },
+ {
+  "old": "- Whether Hardenberg met Goethe. By the researcher's subtraction he was in the\n  half that drew back.\n",
+  "new": "",
+  "why": "fact-check B15: Stott's persons page has Hardenberg visiting Goethe in the summer of 1799; only that midday is unsettled, which the body of the chapter already says."
+ },
+ {
+  "old": "- Whether the second half of *Genoveva* was read to the household.\n- What Goethe's",
+  "new": "- What Goethe's",
+  "why": "cold read, cuts: 'Not settled' item; its body statement was cut by fix B10 (Köpke has the finished play given to the friends)"
+ },
+ {
+  "old": "- Which Schlegel walked on Dorothea Veit's other side, and which brother the\n  lieutenant was.",
+  "new": "- Which brother the lieutenant was.",
+  "why": "cold read, cuts: the doubt about which Schlegel went with lines 269-274; the capital is the cut 'Which'"
+ },
+ {
+  "old": "## What is commonly said, and what the record shows",
+  "new": "## What a later account says",
+  "why": "editor: after the cuts the section holds one later account, not a usual story"
+ },
+ {
+  "old": "[D; Stott]\n\nShe names the walkers",
+  "new": "[D; Stott] The German has \"Gestern Mittag\", yesterday midday; Stott's English has \"afternoon\". [R, the researcher's note, dossier row 2 note]\n\nShe names the walkers",
+  "why": "editor: the chapter says midday while the translation shown says afternoon; the dossier's own note restored"
+ }
+]

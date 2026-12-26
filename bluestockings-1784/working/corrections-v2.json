@@ -1,0 +1,292 @@
+[
+ {
+  "old": "*Draft 1, written from the dossier alone. Evidence tags:",
+  "new": "*Version 2, made from draft 1 by cutting and by putting in sources' own words, after one fact-check and one cold read. Evidence tags:",
+  "why": "brief step 5: header changed"
+ },
+ {
+  "old": " The row number after each quotation is the dossier's.*",
+  "new": "*",
+  "why": "brief step 6 and cold read 3: the row numbers stood in the HTML comments, which are removed; 'dossier' and row numbers were never explained"
+ },
+ {
+  "old": " A row of five asterisks stands just before her account of the evening, and what was cut there is not known.",
+  "new": "",
+  "why": "B2 applied (', and what was cut there is not known' cut); the rest of the sentence then cut under the editor's ruling 1 and cold read 6: the asterisk row is described once, in 'How the record was made', and at the dating argument"
+ },
+ {
+  "old": "; Mary Hamilton's diary does",
+  "new": "",
+  "why": "cold read 4: overclaim; the dating is an argument tagged [R] in 'What this is about'"
+ },
+ {
+  "old": " The edition's notes say she sometimes wrote the diary up a day late and partly re-copied it.",
+  "new": "",
+  "why": "B3 applied (its 'new' is the fact-checker's SOURCE WORDS), then the sentence cut under brief step 3 and cold read 6 as a repeat: each of the two notes stands once in 'How the record was made', with the entry it belongs to"
+ },
+ {
+  "old": ", wch. = which, wth. = with, Dʃs. = Duchess",
+  "new": "",
+  "why": "cold read cuts: no quotation left in the chapter uses these three abbreviations"
+ },
+ {
+  "old": "and its Advertisement gave them a name. The poem, it says, owed its name",
+  "new": "and its Advertisement says it owed its name",
+  "why": "cold read 5: contradiction with 'a name already in use'; the weaker statement cut, joining words 'says it'"
+ },
+ {
+  "old": ", with two accounts written at the time",
+  "new": "",
+  "why": "cold read 4: overclaim; Hamilton's account has nothing of the rooms"
+ },
+ {
+  "old": "The dossier gives none, so the line below",
+  "new": "The line below",
+  "why": "cold read 3: 'dossier' never explained; use cut"
+ },
+ {
+  "old": ", and it only sorts",
+  "new": "",
+  "why": "cold read 3: sentence read twice; cut back"
+ },
+ {
+  "old": "a long passage on another matter, and the row of asterisks",
+  "new": "a long passage on another matter, and a row of asterisks",
+  "why": "editor's ruling 1: the header's mention of the asterisks is cut, so this is now the first; 'the' to 'a' as a joining word"
+ },
+ {
+  "old": "[R, the researcher's argument from rows 1, 7, 9 and 13]",
+  "new": "[R, the researcher's argument]",
+  "why": "brief step 6 and cold read 3: row numbers pointed at the removed comments"
+ },
+ {
+  "old": "[D for the three; R, the researcher's reading of both accounts]",
+  "new": "[D for the three; R, the researcher's reading of both accounts] The evening as recorded shows one guest, Burney, in a small room with one of the six, Mrs Carter, and it records nothing that the group said or did together. [R, the chapter's own reading]",
+  "why": "editor's ruling 2 and cold read 2 and 8: the one new sentence allowed by brief step 3 / 4(d)"
+ },
+ {
+  "old": "Who owned the house, and what it cost, no text that was opened says. On who paid for the evenings there is only a later sentence about the host. Montagu Pennington, Mrs Carter's nephew, wrote in 1807–08 that Agmondesham Vesey \"was a gentleman of large fortune, and ancient family, and was a Member of Parliament in Ireland.\" [R, Pennington 1807–08, machine-read] <!-- row 28 -->",
+  "new": "",
+  "why": "cold read 6: cut (who owned, who paid: nothing found)"
+ },
+ {
+  "old": "Many of the same people had just met elsewhere. On 13 January Hamilton's diary names the company at Mrs Walsingham's dinner and at Mrs Boscawen's afterwards. [D, web edition] <!-- row 11 --> By the researcher's count, ten of the people Burney names on the 15th were at one of those two houses two days before. [R, the researcher's count]",
+  "new": "",
+  "why": "cold read 6: cut (the unshown count of ten)"
+ },
+ {
+  "old": " The entries for 15, 16 and 23 January were checked against the images. Other entries are the edition's raw text.",
+  "new": "",
+  "why": "cold read 6: repeats the header caution; kept once, in the header"
+ },
+ {
+  "old": "; the dossier says her diary gives most evenings the same few lines",
+  "new": "",
+  "why": "cold read 3: 'dossier' never explained; no quotation under the claim"
+ },
+ {
+  "old": " She \"dreʃs'd for all day\". Mrs Carter called while she was dressing and saw the Miss Clarkes instead. At one she had the Duchess of Portland's coach and went to Mrs Delany \"only for a few Minutes\". Then she \"went to ye. Dʃs. of Portlands My Uncle Wm. came at ye. same time. she shew'd him many of her fine Thing's. he staid till ½ past 3. they talk'd over & settled ye. affair of ye. Vase.\" Hamilton stayed \"till past 4.\"",
+  "new": "",
+  "why": "cold read 6: cut (Hamilton's day)"
+ },
+ {
+  "old": "Her uncle is Sir William Hamilton. [D; R for the uncle's name, the edition's biography page]",
+  "new": "Her uncle is Sir William Hamilton. [R, the edition's biography page]",
+  "why": "cold read 3 and 6: the one sentence of the cut paragraph that the rest relies on (who 'my Uncle Sr. Wm.' is) moved to stand after Hamilton's account; tag corrected to its own part"
+ },
+ {
+  "old": "The dash after \"Sr.\" is Hamilton's blank for a first name. If the edition's note on \"Erratta\" is right, she dined that day with the Wakes, and she and Lady Wake together fetched Mrs Carter. That is an inference from a deleted passage. Hamilton gives no hour of arrival. [R, the edition's note and the researcher's inference]",
+  "new": "",
+  "why": "cold read 6: cut (Erratta); the edition's note on it stands in 'How the record was made'"
+ },
+ {
+  "old": "At the foot of the entry, and up the margin, she squeezed in one more line: \"Ms. Gunning whom I met this Eveg told me ye. P of W whom she saw today at Court sent his Compts to me.\" [D] <!-- row 10 --> She does not say where; Burney does not name her. [R, the researcher's note]",
+  "new": "",
+  "why": "cold read 6 and 5: cut (the Prince's compliments); removes the contradiction with 'no words spoken that evening were found'"
+ },
+ {
+  "old": "Much was not found. Neither witness gives the hour at which anyone arrived. Neither says what was eaten or drunk, before supper or at it, or how the rooms were lit. Neither names Mr Vesey. Burney's words for the small room are \"the boudoir\" and \"our closet\"; whether the \"inner room\" where Mrs Vesey was at first is the same room, no text says. How many were in the house is not known. ",
+  "new": "",
+  "why": "cold read 6: this paragraph and 'Not settled' say the same things twice; kept once, in 'Not settled'; the count of names is kept here"
+ },
+ {
+  "old": " Beyond Reynolds's greeting, Mrs Vesey's welcome and Mr Montagu's remark, no words spoken that evening were found.",
+  "new": "",
+  "why": "cold read 5 and 6: contradiction, and repeated in 'Not settled'"
+ },
+ {
+  "old": "On 13 January Walpole wrote to Sir Horace Mann: \"My brother died yesterday evening\". [D, as printed by Toynbee] <!-- row 19 -->",
+  "new": "",
+  "why": "cold read 6: cut (Walpole's brother)"
+ },
+ {
+  "old": "He \"shew'd it ym. 2 by 2\". [D]",
+  "new": "He \"shew'd it ym. 2 by 2\". [D] The edition's summary names it as the vase \"now known as the Portland Vase\". [R, the present-day editors, web edition]",
+  "why": "cold read 3 ('what vase?'): brief 4(a) insertion, the dossier's own sentence character for character, dossier row 46"
+ },
+ {
+  "old": "**The house in the weeks before.** Burney went to Mrs Vesey's on 9 December 1783, also alone, \"as my father would not be earlier than nine o'clock; an hour too fine-ladyish for me to choose visiting at.\" So \"I went soon after seven.\" Later \"came Mr. Vesey, with Sir Joshua Reynolds and Mr. Richard Burke, from dinner.\" [D, machine-read] <!-- row 35 -->",
+  "new": "",
+  "why": "cold read 6: cut (the weeks before)"
+ },
+ {
+  "old": "Hamilton on 28 December came \"to Mrs. Veseys at 8 oClock\". On 7 January she went about ten, the company \"all soon went away -- Sr. J: Reynolds & I staid to supper\". [D, web edition] <!-- row 36 --> From these entries the researcher draws a pattern: company from about seven or eight, most gone by ten or soon after, a few kept to supper. The 15th and the 23rd fit it. [R, the researcher's inference]",
+  "new": "",
+  "why": "cold read 6 and 5: cut (the pattern); A71 and B8 applied first and removed with the paragraph"
+ },
+ {
+  "old": " on 24 July, in a letter the dossier places in 1783:",
+  "new": " on 24 July 1783:",
+  "why": "cold read 3: 'dossier' never explained; the tag keeps 'R for the year'"
+ },
+ {
+  "old": "The vase business went on. On 24 January, at the Duchess of Portland's, Hamilton wrote: \"My Uncle Wm. came at 3 -- ye- Dʃs. & him settled part of ye. Busineʃs\". [D, web edition] <!-- row 46 -->",
+  "new": "",
+  "why": "cold read 6: cut (vase business)"
+ },
+ {
+  "old": "In April Roberts has More in London: \"I am very busy copying the Bas Bleu for the king, who desires to have it.\" [D, as printed by Roberts, month and year only] <!-- row 49 -->",
+  "new": "",
+  "why": "cold read 6: cut (copying for the king)"
+ },
+ {
+  "old": "The same month More describes a dinner at the house where she was staying",
+  "new": "In April More describes a dinner where she was, \"as it were, at home\"",
+  "why": "A78 applied; 'The same month' pointed at the paragraph cut under cold read 6, so 'In April' is moved from that paragraph"
+ },
+ {
+  "old": "Mr Vesey died in 1785. Mrs Carter's letter to Mrs Vesey of 16 June 1785 carries its editor's footnote: \"This consolation relates to the death of Mr. Vesey, which had taken place before Mrs. Carter left London.\" A present-day page gives the day as 3 June 1785. [R, the editor of 1809, machine-read; R, Wikipedia, web edition] <!-- rows 52, 60 --> On 24 June Mrs Carter wrote to Mrs Montagu: \"since I have heard of this execrable will, I know not how to express myself for fear of hurting her\". Her editor's footnote says the will made \"very inadequate provision\" for Mrs Vesey. [D, as printed 1817, machine-read; R for the footnote] <!-- row 52 -->",
+  "new": "",
+  "why": "cold read 6: cut (the will); B6 applied first and removed with the paragraph"
+ },
+ {
+  "old": "Mrs Montagu wrote to Burney on 16 December 1785 of \"meeting Dr. Burney at dinner at Mrs. Vesey's last week\", and further on in the letter:",
+  "new": "",
+  "why": "cold read 6: cut (the deafness)"
+ },
+ {
+  "old": "> but my poor friend is so deaf, she lost much of the pleasant table-talk. She is still much afflicted; the *agrémens* which she found in the society of Mr. Vesey she regrets the loss of, and he had not those virtues from whence consolation can be drawn.",
+  "new": "",
+  "why": "cold read 6: cut (the deafness)"
+ },
+ {
+  "old": "[D, as printed in Burney's *Diary and Letters*, 1854; the date line machine-read] <!-- row 53 -->",
+  "new": "",
+  "why": "cold read 6: cut (the deafness)"
+ },
+ {
+  "old": " On cards the poem agrees with him: \"Long did Quadrille despotic sit, / That Vandal of colloquial wit;\" [D, printed 1786]",
+  "new": "",
+  "why": "cold read 4: overclaim; the lines say Quadrille once ruled, not that Mrs Vesey had no cards"
+ },
+ {
+  "old": "It also shows the entrance going badly for a friend of the house, who \"stood so awkward\" because \"nobody was ready to receive me\", and who took the hostess's leave to \"run about just as you like\" as no kindness.",
+  "new": "It also shows one guest who \"stood so awkward\" because \"nobody was ready to receive me\".",
+  "why": "cold read 4: readings of Burney's irony under a [D]; cut back to the quotations, joining words 'one guest'"
+ },
+ {
+  "old": "**The list of names.** Pennington lists those to be seen at Mrs Vesey's \"at different times\", among them Burke, Johnson, Mrs Montagu, Walpole, Garrick, Cambridge, Mrs Boscawen, Hannah More and Dr Burney, and says he went in \"his early years\". [R, Pennington 1807–08, machine-read] <!-- row 58 --> His list covers many years. It is not a list of any one evening. [R, the researcher's reading]",
+  "new": "",
+  "why": "cold read 6: cut (Pennington's list)"
+ },
+ {
+  "old": "- What the five asterisks in Burney's printed diary hide, and whether her manuscript dates the evening itself.",
+  "new": "",
+  "why": "editor's ruling 1 (fact-check B1): item rests on the cut reading of the asterisks"
+ },
+ {
+  "old": "- Whether Hamilton met Miss Gunning at the Veseys' that evening.",
+  "new": "",
+  "why": "cold read 6: depends on the cut paragraph about the Prince's compliments"
+ },
+ {
+  "old": "It credits two with the start, \"BOSCAWEN sage, bright MONTAGU\", and goes on:",
+  "new": "It says \"Till LEO's triple crown, to you, / BOSCAWEN sage, bright MONTAGU, / Divided, fell;—your cares in haste / Rescued the ravag'd realms of Taste;\" and goes on:",
+  "why": "fact-check A13"
+ },
+ {
+  "old": "[R, the researcher's reckoning] <!-- row 29 -->",
+  "new": "[R, the researcher's reckoning for the ages; R, the edition's note and the researcher's inference for the street]",
+  "why": "fact-check A16"
+ },
+ {
+  "old": ", because nothing else that was opened says anything of them",
+  "new": "",
+  "why": "fact-check A17"
+ },
+ {
+  "old": " Those pages were read on page images.",
+  "new": "",
+  "why": "fact-check A29"
+ },
+ {
+  "old": "first gives a long talk",
+  "new": "gives a long talk",
+  "why": "fact-check A30"
+ },
+ {
+  "old": "And it shows a group that did not vary all evening. ",
+  "new": "",
+  "why": "fact-check A93"
+ },
+ {
+  "old": "The asterisks mark something left out. What it was is not known. ",
+  "new": "",
+  "why": "fact-check B1"
+ },
+ {
+  "old": "Mary Hamilton in five lines of her diary",
+  "new": "Mary Hamilton in her diary",
+  "why": "fact-check B4"
+ },
+ {
+  "old": "So Dr Burney was not there. ",
+  "new": "",
+  "why": "fact-check B5"
+ },
+ {
+  "old": "On both recorded evenings men are about half of those named. [R, the researcher's reading and count]",
+  "new": "[R, the researcher's reading]",
+  "why": "fact-check B7"
+ },
+ {
+  "old": "a founded body, ",
+  "new": "",
+  "why": "fact-check B9"
+ },
+ {
+  "old": "She, poor lady, is lame with the rheumatism. Mrs. Montagu has kept her room these three weeks; so that the Bas Bleu is very much out at heel.\"",
+  "new": "*She*, poor lady, is lame with the rheumatism. Mrs. Montagu has kept her room these three weeks; so that the Bas Bleu *is very much out at heel.*\"",
+  "why": "fact-check B10"
+ },
+ {
+  "old": "We have had a pleasant Vesey or two lately.",
+  "new": "We have had a pleasant *Vesey* or two lately.",
+  "why": "fact-check B11"
+ },
+ {
+  "old": "that he might appear there, if he pleased, in blue stockings. This he understood in the literal sense; and when he spoke of it in French, called it the Bas Bleu Meeting.\"",
+  "new": "that he might appear there, if he pleased, *in blue stockings*. This he understood in the literal sense; and when he spoke of it in French, called it the *Bas Bleu* Meeting.\"",
+  "why": "fact-check B12"
+ },
+ {
+  "old": "The line below is proposed in this draft. It is a ruling for the book",
+  "new": "The line below is a ruling for the book",
+  "why": "editor: 'this draft' no longer applies to a finished chapter"
+ },
+ {
+  "old": "a ruling for the book to confirm, not any source's",
+  "new": "a ruling of the book's, not any source's",
+  "why": "editor: the ruling was confirmed by the editor"
+ },
+ {
+  "old": "The six counted inside here are this draft's proposal.",
+  "new": "The six counted inside here are the book's ruling.",
+  "why": "editor: the ruling was confirmed by the editor"
+ },
+ {
+  "old": "[Ruling, proposed in this draft]",
+  "new": "[Ruling]",
+  "why": "editor: the ruling was confirmed (2 places)"
+ }
+]

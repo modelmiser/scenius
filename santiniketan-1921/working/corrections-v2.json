@@ -1,0 +1,242 @@
+[
+ {
+  "old": "*Draft 1, written from the dossier alone. Nothing else was opened. Evidence\ntags:",
+  "new": "*Version 2, made from draft 1 by cutting and by putting in sources' own words,\nafter one fact-check and one cold read. Evidence\ntags:",
+  "why": "brief step 5: header"
+ },
+ {
+  "old": "Four large\ncautions. First, the morning itself is known from one witness, a French\nvisitor who says she understood neither Bengali nor Sanskrit; she reports\nnothing that was said. Second, her book is not a raw diary: it was printed in\nParis in 1925, four years on; the account of 22 and 23 December stands inside\nan entry headed \"Mardi 27 décembre\"; it reads as letters home made into dated\nchapters, and no preface says what was changed. Third, the names and the\nbusiness come from one unsigned note in a Calcutta monthly friendly to the\ninstitution. Fourth, no speech of the day survives",
+  "new": "No speech of the day survives",
+  "why": "cold read 6 (duplicates): each caution kept once, in 'How the record was made'; this also removes the words faulted in A3"
+ },
+ {
+  "old": "them in December 1921. The school was Rabindranath Tagore's. The visitor who",
+  "new": "them in December 1921. The visitor who",
+  "why": "cold read 5: contradiction with the Trust Deed of 1887 (weaker, untagged statement cut)"
+ },
+ {
+  "old": "reported in its next number that on\nthat day the university \"was formally established and opened\", that an\nassociation",
+  "new": "reported in its next number: \"Visva-bhārati, the Shānti-niketan University founded by āchārya\nRabindranath Tagore, was formally established and opened on the 23rd December\nlast.\" It reported that an\nassociation",
+  "why": "cold read 3: name never given before use; source's own words put in, dossier row 14"
+ },
+ {
+  "old": "February 1922. [D]",
+  "new": "February 1922. [R]",
+  "why": "A8"
+ },
+ {
+  "old": "It is not a clean one.\nThe name, a prospectus and a visiting professor's lectures were all in being\nbefore the meeting, as is told below. It was chosen because the record is best\nthere. The dossier says so in as many words: it is the one day",
+  "new": "It is not a clean one,\nas is told below. The occasion was chosen because the record is best\nthere: it is the one day",
+  "why": "cold read 6 (duplicate of the later sections) and 3 ('The name' before any name; 'It'; 'the dossier')"
+ },
+ {
+  "old": "Review* names as having taken part in the meeting. It only sorts. [Ruling]",
+  "new": "Review* names as having taken part in the meeting. [Ruling]",
+  "why": "cold read 3: 'It only sorts.' not understood"
+ },
+ {
+  "old": "The fourteen, with what texts of the time say of each:\n\n- **Brajendranath Seal.** The note says he \"presided over the meeting\" and\n  \"delivered a presidential address.\" [D] <!-- row 14 --> Nothing that was\n  opened says what post he held in December 1921 or where he came from. A year\n  later, at Mysore, the French visitor wrote that the Maharaja \"founded the\n  university, of which Dr Seal, one of the greatest scholars of India, is\n  chancellor\". [D, web edition; the\n  researcher's translation] <!-- row 23 -->\n- **Rabindranath Tagore**, the founder, \"le poète\" in the French book. In\n  January 1922 the visitor called him \"this man of more than sixty\". [D, web edition; the researcher's\n  translation] <!-- row 22 -->\n- **Sylvain Lévi**, the visiting French professor and the witness's husband.\n  *The Modern Review* announced him in September 1921 as \"the distinguished\n  French indologist\". [D] <!-- row 24 --> An article of December 1921 says he\n  was \"Born in Paris, March 28, 1863\". [D, machine-read] So he was 58 on the\n  day. [R, the researcher's arithmetic] <!-- row 24 -->\n- **Srimati Snehalata Sen**, named first after the president. Nothing of the\n  time was found about her beyond the note's own title for her. <!-- rows 15,\n  28 -->\n- **Dr. Sir Nilratan Sircar.** The monthly in April 1922 speaks of \"the\n  Calcutta University under the Vice-chancellorship of our distinguished\n  physician Sir Nilratan Sircar\", of a past term. [D, machine-read] <!-- row\n  28 -->\n- **Pandit Vidhusekhar Sastri.** In 1923 he \"was in charge\" of the college\n  department. [D, the report for 1923, machine-read] <!-- row 48 -->\n- **Pandit Kshitimohan Sen.** The visitor, on 22 November 1921, called him\n  \"one of the strongest personalities of our world\". [D, web edition; the researcher's\n  translation] <!-- row 26 -->\n- **Mr. W. W. Pearson**, an Englishman. The visitor wrote on 29 November\n  1921: \"He has lived here eleven years\". [D, web edition; the researcher's translation] <!-- row 27 -->\n- **Principal S. K. Rudra, Dr. Sisir Kumar Maitra, Babu Jagadananda Ray and\n  Babu Nepal Chandra Ray.** Nothing of the time was found beyond the note's\n  own titles. <!-- row 28 -->\n- **Prof. Prasanta Chandra Mahalanobis.** By January 1924 he was \"Prof. P. C.\n  Mahalanobis, Joint Secretary, Visva-bharati\". [D, the report for 1923,\n  machine-read] <!-- row 28 -->\n- **Babu Rathindranath Tagore**, of whom the dossier has the name only.\n  <!-- row 15 -->\n\nThe ruling leaves out the witness herself, though she was there and is the\nreason the morning can be described. It leaves out people whom her book has at\nSantiniketan that month and whom the note does not name: C. F. Andrews, L. K.\nElmhirst, Nandalal Bose, Dinendranath Tagore, Santosh Majumdar and H. P.\nMorris. It leaves out the pupils, the teachers and guests who are not named,\nthe women who drew on the ground, the Santals who built the fair, the\nvisitors from Calcutta and Gujarat, and those who gave money from elsewhere.\nThe note's list ends \"and many others\", so it proves nothing about any of\nthese either way. [R, the researcher's note]",
+  "new": "The note says Brajendranath Seal \"presided over the meeting\". Then the names:\n\n> Besides him, Srimati Snehalata Sen, āchārya Rabindranath Tagore, Prof.\n> Sylvain Levi, Dr. Sir Nilratan Sircar, Pandit Vidhusekhar Sastri, Pandit\n> Kshitimohan Sen, Mr. W. W. Pearson, Principal S. K. Rudra, Dr. Sisir Kumar\n> Maitra, Babu Jagadananda Ray, Babu Nepal Chandra Ray, Prof. Prasanta Chandra\n> Mahalānobis, Babu Rathindranath Tagore, and many others took part in the\n> meeting.\n\n[D, *The Modern Review*, January 1922, p. 124] The list is not a list of all\npresent. The ruling leaves out the witness herself, though she was there and is the\nreason the morning can be described. [R, the researcher's note]\n\nThe record of the morning shows a ceremony watched by a visitor who could not\nfollow what was said, not the fourteen at work: for twelve of them it gives a\nname in a list and no more. [R, the chapter's own reading]\n\nWhat texts of the time say:\n\n- **Brajendranath Seal.** Nothing that was\n  opened says what post he held in December 1921 or where he came from. At Mysore, the French visitor wrote that the Maharaja \"founded the\n  university, of which Dr Seal, one of the greatest scholars of India, is\n  chancellor\". [D, web edition; the\n  researcher's translation]\n- **Rabindranath Tagore**, the founder, \"le poète\" in the French book. In\n  January 1922 the visitor called him \"this man of more than sixty\". [D, web edition; the researcher's\n  translation]\n- **Sylvain Lévi**, the visiting French professor and the witness's husband.\n  *The Modern Review* announced him in September 1921 as \"the distinguished\n  French indologist\". [D] An article of December 1921 says he\n  was \"Born in Paris, March 28, 1863\". [D, machine-read] So he was 58 on the\n  day. [R, the researcher's arithmetic]\n- **Pandit Kshitimohan Sen.** The visitor, on 22 November 1921, called him\n  \"one of the strongest personalities of our world\". [D, web edition; the researcher's\n  translation]\n- **Mr. W. W. Pearson**, an Englishman. The visitor wrote on 29 November\n  1921: \"He has lived here eleven years\". [D, web edition; the researcher's translation]\n- **Prof. Prasanta Chandra Mahalanobis.** By January 1924 he was \"Prof. P. C.\n  Mahalanobis, Joint Secretary, Visva-bharati\". [D, the report for 1923,\n  machine-read]",
+  "why": "editor's ruling 3 and cold read 6: the fourteen names kept once, as the monthly prints them (block moved up from the occasion section); descriptions with nothing from a source cut; A12 (cut 'A year later,'); A15; A16 (the misread Sircar line cut, not reworded); A17 by editor's ruling 1 (gloss and its sentence cut); A21 moot, the left-out list cut (cold read 6), the witness kept; the one sentence allowed by brief step 3/4(d), tagged [R, the chapter's own reading]"
+ },
+ {
+  "old": "The place came first. On the day she arrived, 9 November 1921, the visitor\ndescribed it:",
+  "new": "The place came first. The visitor\ndescribed it:",
+  "why": "A23"
+ },
+ {
+  "old": " The report for 1923\nagrees: \"The school was maintained in the beginning from the slender resources\nof the Founder himself, supplemented by a small allotment from the Trust\nfunds, practically no support being asked or received from the public.\" [R,\nthe report for 1923]",
+  "new": "",
+  "why": "cold read 6: money cut down to the fact that he paid"
+ },
+ {
+  "old": "In 1921 the loss was still Tagore's. The visitor wrote on 2 February 1922 of\n\"a deficit which last year exceeded several tens of thousands of rupees\", and\nthat \"In practice whoever wishes pays the fees\". This is her report of what\nshe was told. [D, web edition; the researcher's translation]",
+  "new": "",
+  "why": "cold read 4 (overclaim; reported speech tagged D) and 6"
+ },
+ {
+  "old": ", written\non his way home from Europe and America to C. F. Andrews.",
+  "new": " to C. F. Andrews.",
+  "why": "A28"
+ },
+ {
+  "old": "the dots\nmark a cut made in the dossier]",
+  "new": "the dots\nmark a cut]",
+  "why": "cold read 3: 'the dossier' never explained"
+ },
+ {
+  "old": "The next paragraph of the same\nletter changes its weight:",
+  "new": "The next paragraph of the same\nletter has:",
+  "why": "cold read 3: 'changes its weight' not understood"
+ },
+ {
+  "old": "From Paris on 21 April 1921 he wrote: \"There was a\nproposal made to form a Board of Trustees to help me in my work. But it is\nneedless to assure you that I am not going to allow my Institution to be tied\nto the tow-boat of any official body.\" [D, as printed in *The Modern Review*,\nJune 1922, p. 699] <!-- row 44 --> The next letter on that page, dated there\n24 April, has: \"If we must have a University, it should spring from our own\nlife and be maintained by our own life.\" [D, as printed in *The Modern\nReview*, June 1922] <!-- row 45 --> Andrews's book stops at July 1921. Nothing that was opened\ngives Tagore's words on the day of the meeting, or in December at all.",
+  "new": "",
+  "why": "cold read 6 (the two shorter letters) and 5 (Paris against 'proposed in England')"
+ },
+ {
+  "old": "his duties.\" It ends: \"The Principal",
+  "new": "his duties.\" And: \"The Principal",
+  "why": "A36"
+ },
+ {
+  "old": "The witness gives her name on her title page only as \"D. SYLVAIN-LÉVI\". [D]\n<!-- row 1 --> The forename Désirée is not in the book. It comes from two\ncatalogue records. [R] <!-- row 1 note --> That\nshe is the professor's wife is in the book: where she sees among the men at the service \"le Président de l'Alliance\nIsraélite Universelle\", her footnote says \"1. M. Sylvain Lévi.\" She calls him\n\"S.\" throughout. [D]",
+  "new": "",
+  "why": "cold read 6; A41 moot"
+ },
+ {
+  "old": "The account\nof the meeting was written at least four days after it, since it stands in the\nentry for Tuesday 27 December.",
+  "new": "The account\nof the meeting stands in the\nentry for Tuesday 27 December.",
+  "why": "A44"
+ },
+ {
+  "old": "The editor's name, Ramananda Chatterjee, is from a catalogue\nrecord and not from the page. [R, the researcher's note]",
+  "new": "",
+  "why": "cold read 6"
+ },
+ {
+  "old": " and no number present, and it does\nnot say what any person did.",
+  "new": " and no number present.",
+  "why": "A47"
+ },
+ {
+  "old": "She was outside, looking in through the open doors.",
+  "new": "\"Through the open doors I see the group of men.\"",
+  "why": "A52; the words are the dossier's translation, row 6"
+ },
+ {
+  "old": "and Santal girls dancing in",
+  "new": "and girls dancing in",
+  "why": "A56"
+ },
+ {
+  "old": " The order she gives is\nTagore speaking first and Seal then taking the low seat as president.",
+  "new": "",
+  "why": "cold read 4: built on a future tense"
+ },
+ {
+  "old": "Then, in the researcher's English, all that she says of the meeting itself:",
+  "new": "Then, in the researcher's English:",
+  "why": "A60; cold read 5"
+ },
+ {
+  "old": " The antelope has the definite article, as of an animal the place knew;\nno other text that was opened mentions it.",
+  "new": "",
+  "why": "cold read 4"
+ },
+ {
+  "old": "first after\nthe president, but no text",
+  "new": "first, but no text",
+  "why": "A63"
+ },
+ {
+  "old": "The monthly supplies what the witness could not. Seal \"delivered a\npresidential address.\" The meeting transacted \"all this and some other\nbusiness\"; the other business is not specified. Then the names:\n\n> Besides him, Srimati Snehalata Sen, āchārya Rabindranath Tagore, Prof.\n> Sylvain Levi, Dr. Sir Nilratan Sircar, Pandit Vidhusekhar Sastri, Pandit\n> Kshitimohan Sen, Mr. W. W. Pearson, Principal S. K. Rudra, Dr. Sisir Kumar\n> Maitra, Babu Jagadananda Ray, Babu Nepal Chandra Ray, Prof. Prasanta Chandra\n> Mahalānobis, Babu Rathindranath Tagore, and many others took part in the\n> meeting.\n\n[D, *The Modern Review*, January 1922, p. 124] <!-- rows 14, 15 --> The\nphrase is the note's. It does not say who spoke, who moved or who\nvoted. The list is not a list of all present.",
+  "new": "In the monthly, Seal \"delivered a\npresidential address.\" The meeting transacted \"all this and some other\nbusiness\"; the other business is not specified. [D, *The Modern Review*, January 1922, p. 124]",
+  "why": "cold read 4 ('supplies what the witness could not' against 'does not say who spoke') and 3 ('The phrase is the note's'); the block of names moved up to 'What this is about' (editor's ruling 3)"
+ },
+ {
+  "old": " The\nresearcher offers one way they might fit, as an inference and no more: the\nwitness has Tagore speak first and Seal then take the president's seat. [R,\nthe researcher's inference]",
+  "new": " [R]",
+  "why": "cold read 4: the reconciling stands on the cut reading of the future tense; tag kept for the two sentences left"
+ },
+ {
+  "old": "What is not known of the morning is most of it. No text that was opened gives\na word that Tagore, Seal or anyone else spoke. None gives the number present,\nthe hour the meeting ended, the names of the women, or what the fourteen each\ndid.",
+  "new": "",
+  "why": "cold read 6 (duplicates 'Not settled'); A71 moot"
+ },
+ {
+  "old": "The same book shows the same grove in use six weeks before. On 9 November 1921\nthe Lévis were welcomed there:",
+  "new": "On 9 November 1921\nthe Lévis were welcomed:",
+  "why": "A73"
+ },
+ {
+  "old": "The report for 1923 counts 151 in the school and 27 in the\ncollege. Her three hundred is a visitor's round figure. [R, the researcher's\ncomparison]",
+  "new": "",
+  "why": "A76 by editor's ruling 1 (gloss and its sentence cut); cold read 4 and 6. Her figure is kept because 'Not settled' relies on it"
+ },
+ {
+  "old": "Two of those the ruling leaves out arrived that month. On 3 December:",
+  "new": "On 3 December:",
+  "why": "A77"
+ },
+ {
+  "old": "Money for the new parts came from outside. Elmhirst wrote on 29 November 1921:\n\"I shall have to cable Dorothy tomorrow for $ 25,000 to start us on our way\".\n[D as printed in 1975, machine-read] <!-- row 39 --> The editors of his diary\nidentify her as Dorothy Straight. [R, the editors of 1975] <!-- row 39 note --> The visitor heard it two days later as done: \"a cable\nfrom the boy, he has found 25,000 dollars and he is coming.\" [R, as told to\nher; web edition; the researcher's translation] <!-- row 38 -->\n\nTwo days after the meeting, on Sunday 25 December, two pupils' fathers called\non the Lévis. \"Both are heads of\nimportant coal businesses in Gujarat, and are benefactor members of the new\nUniversity for five hundred rupees each.\" [D; the researcher's translation]",
+  "new": "",
+  "why": "cold read 6, 4 and 3 (who cabled whom); A80 moot"
+ },
+ {
+  "old": "The visitor's book praises the community throughout. One sharper remark of\nhers exists, and it is not in her book. It is her speech as Elmhirst reported",
+  "new": "There is the visitor's speech as Elmhirst reported",
+  "why": "A82 and editor's ruling 2; 'One sharper remark of hers exists' also cut, since it still said there was only one"
+ },
+ {
+  "old": " It is the only place in anything that was opened where she\ncriticises the community. Her own book does not print this view. [R, the\nresearcher's note]",
+  "new": "",
+  "why": "A84 and editor's ruling 2"
+ },
+ {
+  "old": "The country outside was not quiet. The note that follows \"Visva-Bharati.\" in\nthe monthly for January 1922 is headed \"Repression.\" and says: \"never were so\nmany persons sent to jail as during the month of December, 1921.\" [D]\n<!-- row 46 --> The visitor wrote from Calcutta, a few days before the\nmeeting, that \"a part of the best society is now under arrest\". [D, web\nedition; the researcher's translation] <!-- row 46 --> No source that was opened connects the arrests with the meeting.\n[R, the researcher's note]",
+  "new": "",
+  "why": "cold read 6; A86 moot"
+ },
+ {
+  "old": "[D, the report for 1923, p. 411; \"Act XXI",
+  "new": "[R, the report for 1923, p. 411; \"Act XXI",
+  "why": "A87"
+ },
+ {
+  "old": "brought into working order\". [D, the report for 1923]",
+  "new": "brought into working order\". [R, the report for 1923]",
+  "why": "A88"
+ },
+ {
+  "old": "So a Board of Trustees existed by the end of 1922. In April 1921 Tagore\nhad resisted one proposed in England. [R, the researcher's note] The report\ndoes not say what changed.",
+  "new": "",
+  "why": "cold read 4 and 5"
+ },
+ {
+  "old": "The same report says of the meeting of December 1921 that \"A Visiting\nProfessorship in connection with the institution was founded and Professor\nSylvain Levi was appointed the first Visiting Professor.\" [R, the report for\n1923, p. 411] <!-- row 20 --> In 1923 the college department had \"27\nin all, including 9 women students\". The school had 151 on its rolls, \"131\nboys and 20 girls\". [D, the\nreport for 1923, machine-read] <!-- row 48 --> The report counts 416 members\nand says: \"During the first six months work was carried on under a budget\ndeficit of nearly 50,000 Rupees\". [D, the report for 1923; the deficit\nmachine-read] <!-- row 47 note -->\n\nThe monthly for July 1922 has: \"We are glad to learn that Sir\nJ. C. Bose and Dr. Brajendranath Seal have accepted the offices of\nVice-presidents of the University at Santiniketan\".\n[D, machine-read]",
+  "new": "",
+  "why": "cold read 5 (professorship 'founded' against Lévi announced in September; weaker R statement cut) and 6; A90 moot; A91 by editor's ruling 1"
+ },
+ {
+  "old": "One of the fourteen did not see much of it. The report for 1923 records \"The",
+  "new": "The report for 1923 records \"The",
+  "why": "factcheck A94 note: rests on the death falling in the report's year"
+ },
+ {
+  "old": "his beloved Santiniketan\". [D, the\nreport for 1923, machine-read]",
+  "new": "his beloved Santiniketan\". [R, the\nreport for 1923, machine-read]",
+  "why": "cold read 4: the report is R by the key (as A87, A88)"
+ },
+ {
+  "old": "are in the letters of spring 1921 quoted above.",
+  "new": "are in the letters of spring 1921; one is quoted above.",
+  "why": "joining words: only one letter is now quoted (cold read 6)"
+ },
+ {
+  "old": "and Elmhirst's hearsay that the annual fair",
+  "new": "and Elmhirst's words that the annual fair",
+  "why": "factcheck A102 note: he states it flatly"
+ },
+ {
+  "old": "[R, hearsay in Elmhirst's diary as printed in\n  1975, machine-read]",
+  "new": "[R, Elmhirst's diary as printed in\n  1975, machine-read]",
+  "why": "factcheck A102 note"
+ },
+ {
+  "old": "Her book was printed in November 1925, by its colophon.",
+  "new": "The French book was printed in November 1925, by its colophon.",
+  "why": "joining words: the paragraph before, which named the witness, is cut (cold read 6)"
+ },
+ {
+  "old": "She could not follow what was said. Of the service",
+  "new": "The witness could not follow what was said. Of the service",
+  "why": "joining words: antecedent lost by the cut above"
+ },
+ {
+  "old": "- Whether Andrews, Elmhirst and Nandalal Bose were there.",
+  "new": "- Whether Andrews and Elmhirst were there.",
+  "why": "cold read 3 and 6: with the left-out list cut, Nandalal Bose is named nowhere else"
+ }
+]

@@ -1,0 +1,317 @@
+[
+ {
+  "old": "Draft 1 (2026-12-25), written from the dossier alone.",
+  "new": "Version 2 (2026-12-25), made from draft 1 by cutting and by putting in sources' own words, after one fact-check and one cold read.",
+  "why": "brief step 5: header"
+ },
+ {
+  "old": "The printed conference talks (Erkenntnis 1) were not opened",
+  "new": "The printed conference talks were not opened",
+  "why": "cold read 3: 'Erkenntnis 1' used before it is explained"
+ },
+ {
+  "old": ", and its preface speaks for Schlick's awareness while Schlick was abroad.",
+  "new": ".",
+  "why": "cold read 3: clause had to be read twice; cut"
+ },
+ {
+  "old": "It is nearest to a gathering: members of a group",
+  "new": "Members of a group",
+  "why": "cold read 3: 'nearest to a gathering' (nearest among what?); cut"
+ },
+ {
+  "old": "It was chosen chiefly because the record is best there. A second reason is the researcher's inference, not a source's statement: it is the first day the group stood before outsiders after printing the name \"Wiener Kreis\" on a title page. The diary's",
+  "new": "The day was chosen because the record is best there. The diary's",
+  "why": "cold read 5: contradiction with 'Its silence shows only...'; the weaker statement (an inference leaning on the pamphlet) cut; 'The day' is a joining word"
+ },
+ {
+  "old": "anything said in Prague. [R, the researcher's inference]",
+  "new": "anything said in Prague. [R, the researcher's reading]",
+  "why": "corrected tag: the inference it named is cut"
+ },
+ {
+  "old": "The diary says only that a parcel of the first copies was on the train the day before.",
+  "new": "The diary says only that Feigl \"das Paket mit den ersten Broschüren mitbringt\" the day before.",
+  "why": "A9"
+ },
+ {
+  "old": "",
+  "new": "The day's one entry is a programme of talks with Carnap's marks on them and does not show the group at work; the group at work is in the diary's entries for the weeks before, when the pamphlet was written. [R, the chapter's own reading]",
+  "why": "brief step 3 / 4(d): the one new sentence, its own paragraph after the paragraph ending 'the day before. [R, the researcher's reading of the diary]'; cold read 2 and 8"
+ },
+ {
+  "old": "Who is inside the group is this chapter's ruling, not a source's. Inside are the fourteen whom",
+  "new": "Inside the group, by this chapter's ruling and not a source's, are the fourteen whom",
+  "why": "cold read 3: sentence had to be read twice; its words joined to the next sentence"
+ },
+ {
+  "old": "Natkin 40, Neurath 40",
+  "new": "Natkin 40. Neurath 40",
+  "why": "editor's ruling; factcheck A11 and section 3: the 1929 contents page has a full stop"
+ },
+ {
+  "old": "The ruling leaves out the ten the same page lists as \"Nahestehende Autoren\", among them Reichenbach and Grelling, and the three it lists as \"Führende Vertreter der wissenschaftlichen Weltauffassung\": \"Einstein 54, Russell 55, Wittgenstein 58\". [D] <!-- row 15 --> It leaves out those who came on Thursdays and had published nothing. One was in Prague: Heinrich Neider, in the diary edition's index \"Dissertant Schlicks, Mitglied des Schlick-Zirkels\". [R, the editors' index 2022, PDF text] <!-- row 25 --> It leaves out Marie Reidemeister, Rose Rand, the publisher Felix Meiner, and Paul Hertz of Berlin. A present-day historian, Friedrich Stadler, counts by Thursday attendance a core \"von mindestens 19 Personen\"; the ruling is narrower than his. [R, Stadler, PDF text] <!-- row 55 -->",
+  "new": "",
+  "why": "cold read 6: cut (who is left out); also A15 and cold read 3 (Thursdays, Schlick-Zirkel before they are explained). The Neider sentence is moved to the journey paragraph and 'A present-day historian, Friedrich Stadler,' to Stadler's first later use"
+ },
+ {
+  "old": "No text that was opened says whether the other six came.",
+  "new": "No text that was opened says whether the others came.",
+  "why": "A18"
+ },
+ {
+  "old": " Hahn was about 50, Neurath about 46, Feigl about 26. [R, the editors' index 2022; the ages are the researcher's arithmetic]",
+  "new": " [R, the editors' index 2022]",
+  "why": "A19 and cold read 6: all ages cut; tag corrected"
+ },
+ {
+  "old": "It does not say that the circle met on Thursdays, where, or since when. [D, web edition]",
+  "new": "[D, web edition] It does not say that the circle met on Thursdays, where, or since when. [R, the researcher's note]",
+  "why": "A22"
+ },
+ {
+  "old": "On 4 May Schlick \"erzählt von Bonn, glänzenden Bedingungen (22.000 M Einkünfte), bleibt aber doch vielleicht\". On Saturday 25 May:",
+  "new": "On Saturday 25 May:",
+  "why": "editor's ruling on factcheck section 5: Schlick's income figure and the sentence resting on it cut"
+ },
+ {
+  "old": "fall on one day, and Schlick left that evening.",
+  "new": "fall on one day: \"Er reist heute Abend nach Amerika ab.\"",
+  "why": "A31"
+ },
+ {
+  "old": "Pamphlet and meeting were joined on Saturday 22 June:",
+  "new": "On Saturday 22 June:",
+  "why": "A34"
+ },
+ {
+  "old": "On 2 July: \"Schwierige Einigung",
+  "new": "\"Schwierige Einigung",
+  "why": "A37"
+ },
+ {
+  "old": "Who paid for the society, the printing or the journey is in nothing that was opened. The cover gives a price, \"PREIS S 2.— (RM 1.20)\". [D] <!-- row 12 -->",
+  "new": "",
+  "why": "cold read 6: cut (A40 falls inside the cut; the price stays in the cover text, the open question in 'Not settled')"
+ },
+ {
+  "old": "\"Wiener philosophische Schule\"",
+  "new": "\"Wiener philosophischen Schule\"",
+  "why": "A46"
+ },
+ {
+  "old": " Carnap kept it in shorthand for himself.",
+  "new": "",
+  "why": "cold read 6: keep one sentence; the caution stands once in the header"
+ },
+ {
+  "old": " The researcher viewed printed pages 406, 409, 410 and 422 to 425 as images and read the rest as PDF text. The Prague entries were read twice against the images. The footnotes and index are the editors' work of 2022.",
+  "new": "",
+  "why": "cold read 6: keep one sentence"
+ },
+ {
+  "old": " It names no author. The next page reads \"MORITZ SCHLICK GEWIDMET\".",
+  "new": "",
+  "why": "cold read 6: keep one sentence"
+ },
+ {
+  "old": "A first reader objected, at Freiburg on 23 August. Carnap went to one Merten, who \"hat Bedenken gegen die Herleitung des Metaphysikkampfes aus dem Klassenkampf\", has misgivings about deriving the fight over metaphysics from the class struggle (tr. researcher). [D, PDF text] <!-- row 40 -->",
+  "new": "",
+  "why": "cold read 3: 'one Merten' is never explained and no explanation exists to move; with the 'Schlick disliked it' section cut nothing relies on the paragraph (A48 falls inside the cut)"
+ },
+ {
+  "old": "The last step is in the week of the journey: \"Mi 11",
+  "new": "In the week of the journey: \"Mi 11",
+  "why": "factcheck A49 note: 'the last step' is the draft's word; the diary has the printer's again on the 24th"
+ },
+ {
+  "old": " He lived in Prague and was at none of the Vienna sessions the diary records.",
+  "new": "",
+  "why": "cold read 6: keep one sentence"
+ },
+ {
+  "old": "Everything in this section is from one witness.\n\n",
+  "new": "",
+  "why": "cold read 5: contradicted by the editors' footnote quoted in the section; the caution stands once in the header"
+ },
+ {
+  "old": "On the Tuesday before, Carnap heard two of the talks in a private room: \"Hahns ist sehr gut; Neurath schwer verständlich.\" In the evening",
+  "new": "On the Tuesday before, Carnap heard two of the talks: \"Abends noch zu Neurath; dort Hahn und Feigl; Hahn und Neurath lesen ihre Vorträge für Prag vor. Hahns ist sehr gut; Neurath schwer verständlich.\" In the evening",
+  "why": "A51; cold read 3 (short German under a longer English): the German of the whole translated passage put in from dossier row 1"
+ },
+ {
+  "old": "Neider, Miss Reidemeister, Mrs Neurath",
+  "new": "Neider, \"Reidemeisterin\", Mrs Neurath",
+  "why": "A53"
+ },
+ {
+  "old": "Eight hours in a train, then,",
+  "new": "Eight hours, then,",
+  "why": "A54"
+ },
+ {
+  "old": "",
+  "new": "Heinrich Neider is in the diary edition's index \"Dissertant Schlicks, Mitglied des Schlick-Zirkels\". [R, the editors' index 2022, PDF text]",
+  "why": "moved from the cut paragraph 'The ruling leaves out...' (draft: 'One was in Prague: Heinrich Neider, in the diary edition's index ...') to the end of the paragraph on the journey entry, where Neider is first named; 'is' is a joining word; cold read 3"
+ },
+ {
+  "old": "The place is \"im naturwissenschaftlichen Institut\", without a capital, a street or a university. The diary does not say the afternoon was in the same room. On numbers there is \"sehr gut besucht!\" and no figure. No hour is given. The word \"Nachmittag\" divides the day: Frank's welcome, Hahn, Neurath and Reichenbach before it; Hertz, Waismann and Feigl after. That the first three spoke in the morning is an inference from that word. [R, the researcher's notes] <!-- row 4 -->",
+  "new": "",
+  "why": "cold read 6: repeats the entry"
+ },
+ {
+  "old": "Carnap did not speak that day. He is the listener, and the marks are his:",
+  "new": "The marks are Carnap's:",
+  "why": "A60 and cold read 4: 'He is the listener' is not in the entry; cut back to the marks"
+ },
+ {
+  "old": " The pamphlet's last section speaks of a picture of the world that underlay \"dem von Theologiefreien Zauberglauben der Frühzeit\", the theology-free belief in magic of early times (tr. researcher). [D, web edition] <!-- row 42 -->",
+  "new": "",
+  "why": "cold read 6: second half (the 'Zauberglauben' quotation) cut"
+ },
+ {
+  "old": "The one personal circumstance is Waismann's. \"Herzanfälle\" is Carnap's lay word for his wife's illness, and he does not say she was in the room. [R, the researcher's note] <!-- row 4 --> On 25 June the diary had: \"Abends Waismann hier. Will So heiraten!\" Waismann here in the evening. Wants to marry on Sunday! (tr. researcher). [D] <!-- row 22 -->",
+  "new": "",
+  "why": "editor's ruling on factcheck section 5: 'Will So heiraten!' and the paragraph built on Mrs Waismann's illness cut"
+ },
+ {
+  "old": "The editors' footnotes give Hahn's and Hertz's titles differently from the diary, presumably from the printed versions, which were not opened. [R, the editors 2022] <!-- rows 5, 6 -->",
+  "new": "",
+  "why": "cold read 6: cut"
+ },
+ {
+  "old": "Of the evening there is a \"große Versammlung\" in the \"Radiosaal\". Who convened it, who spoke and what the hall was are not stated. Carnap talked with the publisher Meiner about a printed report of the conference and about a journal. Whether that talk was in the hall is not stated. He left early. [D; the limits are the researcher's notes] <!-- row 4 -->",
+  "new": "",
+  "why": "cold read 6: repeats the entry"
+ },
+ {
+  "old": "Frank spoke. Carnap noted: Decided stand for Mach etc., James, Schlick; names my book as an especially significant appearance of the tendency (tr. researcher). Then:",
+  "new": "Frank spoke. Carnap noted: \"Entschiedene Stellungnahme für Mach usw., James, Schlick; nennt mein Buch als besonders bedeutende Erscheinung der Richtung\". Decided stand for Mach etc., James, Schlick; names my book as an especially significant appearance of the tendency (tr. researcher).",
+  "why": "cold read 3: German put in from dossier row 8 so the English has its source words; factcheck A69 note: 'Then:' passed over a talk by Mises, cut"
+ },
+ {
+  "old": "Sommerfeld, vigorously applauded: \"Some fundamental remarks",
+  "new": "\"Sommerfeld, lebhaft applaudiert: „Einige grundsätzliche Bemerkungen zur Wellenmechanik“; scharf gegen Frank; James’ Begriff der Wahrheit „scheußlich“; Machansicht habe meist nicht fruchtbar in der Physik gewirkt; Einstein als größter Philosoph der Gegenwart habe ihm gesagt, dass die physikalischen Theorien auch unbeobachtbare Größen enthalten müssten (Sommerfeld hat also das Problem nicht kapiert).\" Sommerfeld, vigorously applauded: \"Some fundamental remarks",
+  "why": "cold read 3: German put in from dossier row 8"
+ },
+ {
+  "old": "(tr. researcher; German not given here)",
+  "new": "(tr. researcher)",
+  "why": "the German is now given (dossier row 8)"
+ },
+ {
+  "old": "That evening Carnap pressed Reichenbach: \"Er sagt, er weiß es nicht!\" In the evening",
+  "new": "That evening Carnap put \"Meine schärfste Frage an ihn\" to Reichenbach: \"Abends in einem Garten Gespräch mit Reichenbach und seinen Schülern. Meine schärfste Frage an ihn: Besagt das Induktionsaxiom etwas über die Welt? (Wenn ja, müsste es empirisch sein; wenn nein, müsste es Tautologie sein!) Er sagt, er weiß es nicht!\" In the evening",
+  "why": "A70; cold read 3: the German of the whole translated passage put in from dossier row 9"
+ },
+ {
+  "old": "as the questioner noted it that night",
+  "new": "as the questioner noted it",
+  "why": "A71"
+ },
+ {
+  "old": "On Tuesday Carnap gave his own talk, \"nur kurzer Auszug\", only a short extract (tr. researcher). The same entry has: \"Mittags Besprechung über Königsberger Tagung.\" [D] <!-- row 10 --> The editors identify that as the second conference of the same name, in 1930. [R, the editors 2022] <!-- row 10 -->",
+  "new": "",
+  "why": "cold read 6: cut"
+ },
+ {
+  "old": "The same texts show how the group worked in Vienna. The circle met",
+  "new": "The circle met",
+  "why": "cold read 4: overclaim from one entry"
+ },
+ {
+  "old": "An outsider's paper was handled roughly there. On Thursday 4 July:",
+  "new": "On Thursday 4 July:",
+  "why": "A74"
+ },
+ {
+  "old": "Talks were read to colleagues before they were given in public, and the pamphlet was made by dictation. [D] <!-- rows 1, 38 --> The preface states the habit as a principle:",
+  "new": "The preface:",
+  "why": "A76 and cold read 4: one evening is shown, and the link to the preface is the writer's"
+ },
+ {
+  "old": "met in Neurath's office",
+  "new": "met in the office",
+  "why": "A77"
+ },
+ {
+  "old": "The diary has Schlick back on 31 October: \"Mittags mit Schlick im Arkaden.\" A week later:",
+  "new": "The diary on 31 October: \"Mittags mit Schlick im Arkaden.\" Midday with Schlick at the Arkaden (tr. researcher). A week later:",
+  "why": "A81; cold read 3 ('Arkaden'): the dossier's own English rendering put in (row 47)"
+ },
+ {
+  "old": "The Sunday evening talk with Meiner had a sequel. ",
+  "new": "",
+  "why": "cold read 4: the connection rests on a footnote about the journal, not on that talk"
+ },
+ {
+  "old": "The rest is known here only from the 2022 editors. A second conference was held at Königsberg, where they place the first public presentation of Gödel's incompleteness theorem. Carnap \"erhielt [...] den Ruf nach Prag, dem er im Herbst 1931 folgte\", received the call to Prague, which he took up in autumn 1931 (tr. researcher). The Ernst Mach Society was active \"von 1928 bis 1934\". Hahn died in 1934, and Schlick was murdered in 1936. No text of the time on these events was opened. [R, the editors 2022, PDF text] <!-- row 49 -->",
+  "new": "",
+  "why": "cold read 6: cut"
+ },
+ {
+  "old": "Stadler counts the three signers",
+  "new": "A present-day historian, Friedrich Stadler, counts the three signers",
+  "why": "moved: the introduction of Stadler from the cut paragraph 'The ruling leaves out...' to his first remaining use"
+ },
+ {
+  "old": "\"in der Hauptsache von Carnap und Neurath verfasst\"",
+  "new": "\"in der Hauptsache von Carnap und Neurath verfasste\"",
+  "why": "editor's ruling; factcheck A88 note and section 3: the editors' text has 'verfasste'"
+ },
+ {
+  "old": "Their own diary text tells against this: the pamphlet is first mentioned",
+  "new": "The pamphlet is first mentioned",
+  "why": "A90 and cold read 4"
+ },
+ {
+  "old": "the parcel on the train on the 14th",
+  "new": "the parcel on the 14th",
+  "why": "A93"
+ },
+ {
+  "old": " That it was shown there is a fair inference from the parcel. It remains an inference.",
+  "new": "",
+  "why": "cold read 5: contradiction with 'Its silence shows only that this diary does not tell what became of the parcel'; the weaker statement cut"
+ },
+ {
+  "old": "**That Schlick disliked it.** The editors say Schlick was \"von den Ideen des Manifestes und seinem politischen Tonfall wenig begeistert\", not much taken with the manifesto's ideas and its political tone (tr. researcher), and give no source on the page. [R, the editors 2022, PDF text] <!-- row 56 --> The Stanford Encyclopedia of Philosophy: \"Schlick himself was critical of the manifesto of 1929 and gave a brief vision statement of his own in “The Turning Point in Philosophy” (1930).\" [R, Stanford Encyclopedia, web edition] <!-- row 56 --> The later voices agree, and no text of the time was opened either way. The texts of the time show a first reader's misgivings on 23 August and \"Kritik über Broschüre\" on 25 September. Neither is Schlick's. [R, the researcher's comparison] <!-- rows 40, 45 -->",
+  "new": "",
+  "why": "cold read 6: does not bear on the day (A96 falls inside the cut)"
+ },
+ {
+  "old": "**That the circle began on Thursday evenings in 1924.** Stadler places the \"Schlick-Zirkel\" from the winter semester 1924/25 in a library \"am Mathematischen Institut in der Boltzmanngasse 5\". [R, Stadler, PDF text] <!-- row 55 --> The diary confirms Thursday, the Boltzmanngasse and the name. The house number, the library and the starting semester were not found in a text of the time. [R, the researcher's comparison] <!-- row 29 -->",
+  "new": "",
+  "why": "cold read 6: does not bear on the day"
+ },
+ {
+  "old": "**How long it lasted.** The preface says \"am 15. und 16. September 1929\". The diary has talks on four days. Stadler has \"vom 15. bis 17. September 1929\". The conference ran jointly with the physicists' and mathematicians' congress, by the editors' footnote, so later days may be counted to either. No last day is given here as fact. [R, the researcher's comparison; Stadler, PDF text] <!-- rows 53, 8 -->",
+  "new": "",
+  "why": "cold read 6 and 5: does not bear on the day; 'talks on four days' is not shown in the chapter"
+ },
+ {
+  "old": "- The pamphlet's length: Stadler says 64 pages; the 1929 contents page ends at p. 59.",
+  "new": "",
+  "why": "cold read 6: cut"
+ },
+ {
+  "old": "fall on one day: \"Er reist heute Abend nach Amerika ab.\" What",
+  "new": "fall on one day. What",
+  "why": "editor: the quotation after the colon did not follow from the sentence; cut"
+ },
+ {
+  "old": "That evening Carnap put \"Meine schärfste Frage an ihn\" to Reichenbach: \"Abends",
+  "new": "That evening: \"Abends",
+  "why": "editor: the phrase was quoted twice; lead-in cut"
+ },
+ {
+  "old": "say it was \"in der Hauptsache von Carnap und Neurath verfasste\"",
+  "new": "call it \"in der Hauptsache von Carnap und Neurath verfasste\"",
+  "why": "editor: joining word so the source's form fits the sentence"
+ },
+ {
+  "old": "The preface: \"In vielem kann der eine den anderen vertreten, die Arbeit des einen kann durch den anderen weitergeführt werden.\" In much, one can stand in for another; the work of one can be carried on by another (tr. researcher). [D, web edition]",
+  "new": "",
+  "why": "editor: stood alone with no stated link after the cuts"
+ }
+]

@@ -1,0 +1,152 @@
+[
+ {
+  "id": "A1",
+  "old": "the \"compte rendu complet\" of the Congress",
+  "new": "the \"COMPTE RENDU COMPLET\" of the Congress",
+  "why": "The cover prints the words in capitals, as the draft's own line 135 has them."
+ },
+ {
+  "id": "A10",
+  "old": "a text that names each speaker and prints the",
+  "new": "a text that prints the",
+  "why": "Several voices in the sitting are printed without a name."
+ },
+ {
+  "id": "A17",
+  "old": "[D] <!-- row 47 --> No source",
+  "new": "[D for the text of 1947; R for its memory of 1942–43] <!-- row 47 --> No source",
+  "why": "What the 1947 article says of 1942-43 is its author's later memory."
+ },
+ {
+  "id": "A24",
+  "old": " No text that was opened says\nhow the organisers came to have it.",
+  "new": "",
+  "why": "Page 361, which was opened, has Diop thanking the Rector for his welcome and saying the organisers chose the Sorbonne."
+ },
+ {
+  "id": "A25",
+  "old": "The only words on",
+  "new": "The words on",
+  "why": "Opened pages hold other words on money (Wright on p. 67, Dicko on p. 365)."
+ },
+ {
+  "id": "A28",
+  "old": "The researcher gives its legal\ndeposit as the fourth quarter of 1956. [R, the researcher's statement in the\ndossier's cautions]",
+  "new": "The researcher gives its legal\ndeposit as the fourth quarter of 1956: \"Dépôt légal : 4ᵉ trimestre 1956\". [D]",
+  "why": "The legal deposit is printed in the colophon on p. 408, so it is documented."
+ },
+ {
+  "id": "A29",
+  "old": "The print sets out each sitting as a play is set out",
+  "new": "The print sets out \"Débats\" as a play is set out",
+  "why": "Only the parts headed Débats are set out speaker by speaker; the papers are printed as articles."
+ },
+ {
+  "id": "A32",
+  "old": "that he missed a question because \"je\nn'avais pas",
+  "new": "\"Je ne l'ai pas bien saisie ; je\nn'avais pas",
+  "why": "The print says he did not catch the question well and gives no 'because'."
+ },
+ {
+  "id": "A35",
+  "old": "Two outside accounts of the time were opened. James W. Ivy's",
+  "new": "James W. Ivy's",
+  "why": "The draft itself cites a third outside account of the time, the Crisis editorial of November 1956."
+ },
+ {
+  "id": "A43",
+  "old": "Senghor agrees:",
+  "new": "Senghor:",
+  "why": "The print does not say with whom Senghor agrees; the chair's objection stands between the voice and him."
+ },
+ {
+  "id": "A44",
+  "old": "> This evidence of hooliganism",
+  "new": "> ... This evidence of hooliganism",
+  "why": "The printed speech opens with three dots, which the dossier keeps."
+ },
+ {
+  "id": "A57",
+  "old": "He begins with praise, in the\nresearcher's translation:",
+  "new": "In the\nresearcher's translation:",
+  "why": "Achille's printed speech begins with two other paragraphs before the praise."
+ },
+ {
+  "id": "A62",
+  "old": "And he separates himself\nfrom the organisers:",
+  "new": "And:",
+  "why": "The words quoted under it speak of the Congress, not of the organisers."
+ },
+ {
+  "id": "A67",
+  "old": "The record does not say who spoke, and no name\nis offered here.",
+  "new": "No name\nis offered here.",
+  "why": "The record does say who spoke: it prints the label Le Président."
+ },
+ {
+  "id": "A70",
+  "old": "The sitting ends on a question that was not answered.",
+  "new": "The sitting ends on a question.",
+  "why": "The print shows no answer but does not say that none was given."
+ },
+ {
+  "id": "A73",
+  "old": "Two more are named as present without",
+  "new": "Two more are named without",
+  "why": "Glissant is only a name on the list of speakers read out; the print does not say he was there."
+ },
+ {
+  "id": "A89",
+  "old": "Of the morning after the debate there is only Baldwin. He wrote that Diop",
+  "new": "Baldwin wrote that Diop",
+  "why": "The print gives the whole sitting of that morning, so Baldwin is not the only source for it."
+ },
+ {
+  "id": "B1",
+  "old": "pages and does not reach the debates. Words",
+  "new": "pages. Words",
+  "why": "It is the scanned copy that stops short, not the published edition."
+ },
+ {
+  "id": "B2",
+  "old": "M. Dicko, the\ngovernment's visitor at the close",
+  "new": "M. Dicko, \"Secré[-]taire d'Etat à la Présidence du Conseil\", at the close",
+  "why": "By his own printed words he came as a Peuhl of the Soudan; the print gives only his office."
+ },
+ {
+  "id": "B3",
+  "old": " Where a voice was away from the microphone\nthe print gives a row of dots.",
+  "new": "",
+  "why": "On p. 207 a voice away from the microphone has its words printed, and on p. 212 there is a stage direction with no dots."
+ },
+ {
+  "id": "B5",
+  "old": "answers him from the chair, and Ekollo",
+  "new": "answers him, and Ekollo",
+  "why": "The reply is labelled with Saint-Lot's name, not Le Président, just after he spoke of passing the chair."
+ },
+ {
+  "id": "B7",
+  "old": "aujour[d']hui",
+  "new": "aujour[d]'hui",
+  "why": "The apostrophe is on the page; only the d is clipped."
+ },
+ {
+  "id": "B8",
+  "old": "said of Haiti, not of the Americans.",
+  "new": "said of Haiti.",
+  "why": "The printed paper also has 'la situation coloniale ou semi-coloniale ou para-coloniale' of all black cultures, on the same page and twice more."
+ },
+ {
+  "id": "B10",
+  "old": "sel[l]ette",
+  "new": "sel[le]tte",
+  "why": "Two letters are clipped at the line start, not one."
+ },
+ {
+  "id": "B13",
+  "old": "the microphone, Cook, Davis,",
+  "new": "the microphone, \"[U]n orateur (loin du micro)\", Cook, Davis,",
+  "why": "The list leaves out one printed voice on p. 213."
+ }
+]

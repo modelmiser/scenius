@@ -1,0 +1,146 @@
+[
+ {
+  "id": "A9",
+  "old": "The diary says only that a parcel of the first copies was on the train the day before.",
+  "new": "The diary says only that Feigl \"das Paket mit den ersten Broschüren mitbringt\" the day before.",
+  "why": "The entry has no word for train; the diary's own words are put in."
+ },
+ {
+  "id": "A15",
+  "old": "and Paul Hertz of Berlin",
+  "new": "and Paul Hertz",
+  "why": "No source opened, and no dossier row, places Hertz in Berlin."
+ },
+ {
+  "id": "A18",
+  "old": "whether the other six came",
+  "new": "whether the others came",
+  "why": "Fourteen less seven is seven; the six of line 173 leave Schlick out without saying so."
+ },
+ {
+  "id": "A19",
+  "old": "Hahn was about 50, Neurath about 46, Feigl about 26.",
+  "new": "Hahn was about 50.",
+  "why": "The index years the tag cites give 47 and 27, not 46 and 26."
+ },
+ {
+  "id": "A22",
+  "old": "It does not say that the circle met on Thursdays, where, or since when. [D, web edition]",
+  "new": "[D, web edition] It does not say that the circle met on Thursdays, where, or since when. [R, the researcher's note]",
+  "why": "The negative is the researcher's finding, not something the pamphlet documents; the [D] is moved to stand after the quotation and its translation."
+ },
+ {
+  "id": "A31",
+  "old": "fall on one day, and Schlick left that evening.",
+  "new": "fall on one day: \"Er reist heute Abend nach Amerika ab.\"",
+  "why": "The diary notes the departure as still to come that evening; its words replace the statement that he left."
+ },
+ {
+  "id": "A34",
+  "old": "Pamphlet and meeting were joined on Saturday 22 June:",
+  "new": "On Saturday 22 June:",
+  "why": "The two were already discussed together on 17 June; the entry of the 22nd says only that the society takes both on."
+ },
+ {
+  "id": "A37",
+  "old": "On 2 July: \"Schwierige Einigung",
+  "new": "\"Schwierige Einigung",
+  "why": "The entry headed Tuesday 2 runs on into Wednesday morning, so the day of the agreement is not safely 2 July."
+ },
+ {
+  "id": "A40",
+  "old": "is in nothing that was opened. The cover gives a price",
+  "new": "is in nothing that was opened. [R, the researcher's note] The cover gives a price",
+  "why": "The [D] after the price reached back over a researcher's negative."
+ },
+ {
+  "id": "A46",
+  "old": "\"Wiener philosophische Schule\"",
+  "new": "\"Wiener philosophischen Schule\"",
+  "why": "The page has „Leitgedanken der Wiener philosophischen Schule“; the quoted form with the changed ending is not on it."
+ },
+ {
+  "id": "A48",
+  "old": "A first reader objected, at Freiburg on 23 August. Carnap went to one Merten",
+  "new": "At Freiburg on 23 August Carnap went to one Merten",
+  "why": "The entry does not say Merten had read the pamphlet or was the first to."
+ },
+ {
+  "id": "A51",
+  "old": "Carnap heard two of the talks in a private room:",
+  "new": "Carnap heard two of the talks:",
+  "why": "The entry says \"zu Neurath\" and names no room."
+ },
+ {
+  "id": "A53",
+  "old": "Neider, Miss Reidemeister, Mrs Neurath",
+  "new": "Neider, \"Reidemeisterin\", Mrs Neurath",
+  "why": "\"Reidemeisterin\" does not say \"Miss\"."
+ },
+ {
+  "id": "A54",
+  "old": "Eight hours in a train, then,",
+  "new": "Eight hours, then,",
+  "why": "The entry has no word for train."
+ },
+ {
+  "id": "A60",
+  "old": "Carnap did not speak that day. He is the listener",
+  "new": "Carnap is the listener",
+  "why": "The entry lists no talk by him, but there was a Sunday discussion it is silent on, so that he did not speak is not documented."
+ },
+ {
+  "id": "A70",
+  "old": "That evening Carnap pressed Reichenbach:",
+  "new": "That evening Carnap put \"Meine schärfste Frage an ihn\" to Reichenbach:",
+  "why": "\"pressed\" is the writer's word; the diary has one question, called his sharpest."
+ },
+ {
+  "id": "A71",
+  "old": "as the questioner noted it that night",
+  "new": "as the questioner noted it",
+  "why": "The entry does not say when it was written and runs on into the following night's sleep."
+ },
+ {
+  "id": "A74",
+  "old": "An outsider's paper was handled roughly there. On Thursday 4 July:",
+  "new": "On Thursday 4 July:",
+  "why": "\"roughly\" adds a manner the diary does not give, and the editors' footnote shows printed pages were read aloud, not a paper."
+ },
+ {
+  "id": "A76",
+  "old": "The preface states the habit as a principle:",
+  "new": "The preface:",
+  "why": "The preface sentence is about members standing in for one another, not about reading talks or dictation, and one evening is not a habit."
+ },
+ {
+  "id": "A77",
+  "old": "met in Neurath's office",
+  "new": "met in the office",
+  "why": "The entry says \"ins Büro\" and not whose."
+ },
+ {
+  "id": "A81",
+  "old": "The diary has Schlick back on 31 October:",
+  "new": "The diary on 31 October:",
+  "why": "The entry records a midday meeting two days after Carnap's own return, not the date Schlick came back."
+ },
+ {
+  "id": "A90",
+  "old": "Their own diary text tells against this: the pamphlet is first mentioned",
+  "new": "The pamphlet is first mentioned",
+  "why": "The entry is a first mention of plans already made and does not say when they were made."
+ },
+ {
+  "id": "A93",
+  "old": "the parcel on the train on the 14th",
+  "new": "the parcel on the 14th",
+  "why": "The entry has no word for train."
+ },
+ {
+  "id": "A96",
+  "old": "show a first reader's misgivings on 23 August",
+  "new": "show misgivings on 23 August",
+  "why": "The entry does not say Merten had read the pamphlet or was the first to."
+ }
+]

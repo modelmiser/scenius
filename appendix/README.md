@@ -2,7 +2,7 @@
 
 None of this is needed to read a telling. It explains how to read a full
 chapter, and it holds everything about the sheet of fifteen graded rows
-that follows the history in each full chapter. The question was whether the sheets, compared,
+that follows the history in thirty of the full chapters. The question was whether the sheets, compared,
 show what such groups have in common. Mostly they do not.
 
 ## Reading a full chapter
@@ -15,8 +15,10 @@ show what such groups have in common. Mostly they do not.
 - **Inside and outside.** Each chapter draws a line between the group and
   outsiders and says where the line comes from. The line is the book's
   ruling and not any source's.
-- **The driver sheet.** After the history comes a sheet of fifteen graded
-  rows, described next. It can be skipped.
+- **The driver sheet.** In thirty chapters a sheet of fifteen graded rows
+  comes after the history, described next. It can be skipped. The five
+  chapters written last (the Veseys' house 1784, Jena 1799, Santiniketan
+  1921, Prague 1929, the Sorbonne 1956) have no sheet.
 - **Beside each chapter:** `SOURCES.md` lists what it was written from and
   how each source was read. `CHECKED.md` lists the claims a fact-check
   found support for whose wording still stands. A sentence not on the list
@@ -25,7 +27,7 @@ show what such groups have in common. Mostly they do not.
 
 ## The driver sheet
 
-After the history comes a sheet of fifteen rows, the same in every chapter:
+After the history comes a sheet of fifteen rows, the same in every chapter that has one:
 
 Incumbent, Shelter, Slack, Rules, Tools, Density, Filter, Connectors,
 Stakes, Record, Place, Outside resources, Terms, Promotion, Own account.
@@ -92,7 +94,8 @@ cells were graded afterward for the comparison
 (`compare/early-grades.json`), so their counts are not the chapters' own.
 `METHOD.md` and `compare/FINDINGS.md` number chapters in the order they
 were written, which is not the order here. The two comparison groups are
-kept out of these counts.
+kept out of these counts, and the five chapters written last have no sheet
+and are not in the table; the numbers are those of the front page's list.
 
 | | Chapter | Strong | Present | Weak | Absent |
 |---|---|---|---|---|---|
@@ -100,32 +103,32 @@ kept out of these counts.
 | 2 | [The Oxford "Holy Club": one member's week at the prisons, 25 July to 1 August 1732](../holyclub-1730/chapter.md) | 1 | 8 | 3 | 3 |
 | 3 | [The Society of Arts, London: the meetings at Rawthmell's coffee-house, 22 and 29 March 1754](../arts-1754/chapter.md) | 0 | 7 | 6 | 2 |
 | 4 | [The Lunar Society at Keir's house, July 1781](../lunar-1781/chapter.md) | 1 | 10 | 3 | 1 |
-| 5 | [Spring Gardens, London, November 1797](../anti-jacobin-1797/chapter.md) | 0 | 7 | 7 | 1 |
-| 6 | [The first number of the Edinburgh Review, Edinburgh, autumn 1802](../edinburgh-1802/chapter.md) | 3 | 7 | 3 | 2 |
-| 7 | [Casa Lanfranchi, Pisa, July 1822](../liberal-1822/chapter.md) | 2 | 7 | 5 | 1 |
-| 8 | [George Ripley's house, Boston, September 19, 1836](../transcendental-1836/chapter.md) | 2 | 5 | 6 | 2 |
-| 9 | [Brook Farm, West Roxbury, April 1841](../brookfarm-1841/chapter.md) | 0 | 10 | 3 | 2 |
-| 10 | [72 Newman Street, December 19, 1849](../prb-1849/chapter.md) | 0 | 9 | 5 | 1 |
-| 11 | [The Alpine Club, London: the meeting at Ashley's Hotel, 22 December 1857](../alpineclub-1857/chapter.md) | 0 | 8 | 6 | 1 |
-| 12 | [35 boulevard des Capucines, Paris, April 15, 1874](../impressionists-1874/chapter.md) | 1 | 7 | 7 | 0 |
-| 13 | [Edison's laboratory, Menlo Park, New Jersey: the night of 21-22 October 1879](../menlopark-1879/chapter.md) | 0 | 9 | 5 | 1 |
-| 14 | [The Indian National Congress, Bombay: the first sitting, 28 to 30 December 1885](../congress-1885/chapter.md) | 1 | 7 | 6 | 1 |
-| 15 | [Hull-House, Chicago: the founding, May to September 1889](../hullhouse-1889/chapter.md) | 0 | 12 | 2 | 1 |
-| 16 | [The Secession's first exhibition, Vienna, March 1898](../secession-1898/chapter.md) | 1 | 8 | 5 | 1 |
-| 17 | [38 Great Ormond Street, March 28, 1914](../vorticists-1914/chapter.md) | 0 | 7 | 5 | 3 |
-| 18 | [The wharf at Provincetown, July 28, 1916](../provincetown-1916/chapter.md) | 0 | 6 | 7 | 2 |
-| 19 | [The Civic Club, New York, March 21, 1924](../harlem-1924/chapter.md) | 0 | 7 | 4 | 4 |
-| 20 | [The General Discussion, Brussels, October 1927](../quantum-1927/chapter.md)* | 0 | 9 | 4 | 2 |
-| 21 | [Bar du Château, Paris, March 11, 1929](../chateau-1929/chapter.md) | 0 | 12 | 2 | 1 |
-| 22 | [Monday Night at Minton's, 1941](../minton-1941/chapter.md)* | 0 | 10 | 3 | 2 |
-| 23 | [Town Hall, New York, June 22, 1945](../townhall-1945/chapter.md)* | 3 | 4 | 5 | 3 |
-| 24 | [Hanover, New Hampshire, July 23, 1956](../dartmouth-1956/chapter.md) | 0 | 9 | 5 | 1 |
-| 25 | [The PDP-1 at MIT, April 1962](../spacewar-1962/chapter.md) | 2 | 5 | 7 | 1 |
-| 26 | [San Francisco, December 9, 1968](../engelbart-1968/chapter.md) | 0 | 9 | 5 | 1 |
-| 27 | [Wednesday Night in Gordon French's Garage, 1975](../homebrew-1975/chapter.md)* | 0 | 12 | 2 | 1 |
-| 28 | [Taft High School field, the Bronx, June 1978](../bronx-1978/chapter.md) | 0 | 5 | 10 | 0 |
-| 29 | [7th St. Entry, Minneapolis, September 5, 1981](../entry-1981/chapter.md) | 0 | 12 | 2 | 1 |
-| 30 | [Wednesday Night at the OK Hotel, 1991](../seattle-1991/chapter.md)* | 0 | 13 | 2 | 0 |
+| 6 | [Spring Gardens, London, November 1797](../anti-jacobin-1797/chapter.md) | 0 | 7 | 7 | 1 |
+| 8 | [The first number of the Edinburgh Review, Edinburgh, autumn 1802](../edinburgh-1802/chapter.md) | 3 | 7 | 3 | 2 |
+| 9 | [Casa Lanfranchi, Pisa, July 1822](../liberal-1822/chapter.md) | 2 | 7 | 5 | 1 |
+| 10 | [George Ripley's house, Boston, September 19, 1836](../transcendental-1836/chapter.md) | 2 | 5 | 6 | 2 |
+| 11 | [Brook Farm, West Roxbury, April 1841](../brookfarm-1841/chapter.md) | 0 | 10 | 3 | 2 |
+| 12 | [72 Newman Street, December 19, 1849](../prb-1849/chapter.md) | 0 | 9 | 5 | 1 |
+| 13 | [The Alpine Club, London: the meeting at Ashley's Hotel, 22 December 1857](../alpineclub-1857/chapter.md) | 0 | 8 | 6 | 1 |
+| 14 | [35 boulevard des Capucines, Paris, April 15, 1874](../impressionists-1874/chapter.md) | 1 | 7 | 7 | 0 |
+| 15 | [Edison's laboratory, Menlo Park, New Jersey: the night of 21-22 October 1879](../menlopark-1879/chapter.md) | 0 | 9 | 5 | 1 |
+| 16 | [The Indian National Congress, Bombay: the first sitting, 28 to 30 December 1885](../congress-1885/chapter.md) | 1 | 7 | 6 | 1 |
+| 17 | [Hull-House, Chicago: the founding, May to September 1889](../hullhouse-1889/chapter.md) | 0 | 12 | 2 | 1 |
+| 18 | [The Secession's first exhibition, Vienna, March 1898](../secession-1898/chapter.md) | 1 | 8 | 5 | 1 |
+| 19 | [38 Great Ormond Street, March 28, 1914](../vorticists-1914/chapter.md) | 0 | 7 | 5 | 3 |
+| 20 | [The wharf at Provincetown, July 28, 1916](../provincetown-1916/chapter.md) | 0 | 6 | 7 | 2 |
+| 22 | [The Civic Club, New York, March 21, 1924](../harlem-1924/chapter.md) | 0 | 7 | 4 | 4 |
+| 23 | [The General Discussion, Brussels, October 1927](../quantum-1927/chapter.md)* | 0 | 9 | 4 | 2 |
+| 24 | [Bar du Château, Paris, March 11, 1929](../chateau-1929/chapter.md) | 0 | 12 | 2 | 1 |
+| 26 | [Monday Night at Minton's, 1941](../minton-1941/chapter.md)* | 0 | 10 | 3 | 2 |
+| 27 | [Town Hall, New York, June 22, 1945](../townhall-1945/chapter.md)* | 3 | 4 | 5 | 3 |
+| 28 | [Hanover, New Hampshire, July 23, 1956](../dartmouth-1956/chapter.md) | 0 | 9 | 5 | 1 |
+| 30 | [The PDP-1 at MIT, April 1962](../spacewar-1962/chapter.md) | 2 | 5 | 7 | 1 |
+| 31 | [San Francisco, December 9, 1968](../engelbart-1968/chapter.md) | 0 | 9 | 5 | 1 |
+| 32 | [Wednesday Night in Gordon French's Garage, 1975](../homebrew-1975/chapter.md)* | 0 | 12 | 2 | 1 |
+| 33 | [Taft High School field, the Bronx, June 1978](../bronx-1978/chapter.md) | 0 | 5 | 10 | 0 |
+| 34 | [7th St. Entry, Minneapolis, September 5, 1981](../entry-1981/chapter.md) | 0 | 12 | 2 | 1 |
+| 35 | [Wednesday Night at the OK Hotel, 1991](../seattle-1991/chapter.md)* | 0 | 13 | 2 | 0 |
 
 ## How this was made
 
@@ -150,10 +153,22 @@ versions were not read again. Eight chapters have no read-through on file: the f
 (below), Town Hall, the 7th St. Entry, the Bar du Château and Hanover. The rules, and the errors
 they were learned from, are in [METHOD.md](METHOD.md).
 
+Five chapters were added on 2026-12-25, after the comparison was finished:
+the Veseys' house 1784, Jena 1799, Santiniketan 1921, Prague 1929 and the
+Sorbonne 1956. They were chosen to widen the thirty (more women, more groups
+outside Britain and the United States) and were made the same way but
+without a driver sheet: a scout tested whether the record could be read, then
+a dossier, a draft, one fact-check, one cold read, and a second version made
+by cutting. A sixth candidate, Black Mountain College, was dropped because
+no text of the time on its occasion could be opened. For these five the
+fact-checker and the researcher read the central quotations on page images.
+None had a read-through.
+
 The tellings came last. Each was written from its chapter alone and checked
-once against it. Twenty-six were then revised after a first reader's notes
-and checked a second time. The few fixes from that second check were small
-and were not checked again.
+once against it. Of the first thirty-two, twenty-six were then revised after
+a first reader's notes and checked a second time. The few fixes from that
+second check, and from the one check of the last five, were small and were
+not checked again.
 
 What the checks do not cover:
 

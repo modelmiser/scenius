@@ -1,0 +1,122 @@
+[
+ {
+  "id": "A13",
+  "old": "It credits two with the start, \"BOSCAWEN sage, bright MONTAGU\", and goes on:",
+  "new": "It says \"Till LEO's triple crown, to you, / BOSCAWEN sage, bright MONTAGU, / Divided, fell;—your cares in haste / Rescued the ravag'd realms of Taste;\" and goes on:",
+  "why": "The poem's crown is triple and falls 'to you' as well as to the two named, so the count of two is a misreading; the source's lines are put in its place."
+ },
+ {
+  "id": "A16",
+  "old": "[R, the researcher's reckoning] <!-- row 29 -->",
+  "new": "[R, the researcher's reckoning for the ages; R, the edition's note and the researcher's inference for the street] <!-- rows 29, 30 -->",
+  "why": "That Hamilton lived across the street is not a reckoning but rests on the edition's note and an inference in row 30; tag corrected."
+ },
+ {
+  "id": "A17",
+  "old": ", because nothing else that was opened says anything of them",
+  "new": "",
+  "why": "Pennington p. 468, in the list the draft itself uses, names Lord Lyttelton at Mrs Vesey's, so the negative is untrue."
+ },
+ {
+  "id": "A29",
+  "old": " Those pages were read on page images.",
+  "new": "",
+  "why": "The dossier lists pp. 249, 251, 252 and 253 as read on images, not p. 250."
+ },
+ {
+  "id": "A30",
+  "old": "first gives a long talk",
+  "new": "gives a long talk",
+  "why": "The entry opens with the Bath journey and Mrs Thrale; the talk with Mr Cambridge comes after."
+ },
+ {
+  "id": "A71",
+  "old": "about seven or eight",
+  "new": "about eight",
+  "why": "The dossier's pattern is 'from about eight'; at seven Burney found no company, as she wished."
+ },
+ {
+  "id": "A78",
+  "old": "at the house where she was staying",
+  "new": "where she was, \"as it were, at home\"",
+  "why": "The letter does not say where the dinner was; it says only that she was 'as it were, at home'."
+ },
+ {
+  "id": "A93",
+  "old": "And it shows a group that did not vary all evening. ",
+  "new": "",
+  "why": "Burney says Mrs Vesey, Dr Warton and Mr Jerningham 'joined us occasionally', so the text does not show a group that did not vary."
+ },
+ {
+  "id": "B1",
+  "old": "The asterisks mark something left out. What it was is not known. ",
+  "new": "",
+  "why": "The page shows a row of asterisks and no source read says what they stand for (dossier's fault)."
+ },
+ {
+  "id": "B2",
+  "old": ", and what was cut there is not known",
+  "new": "",
+  "why": "That anything was cut is a reading of the asterisk row, not something a source says (dossier's fault)."
+ },
+ {
+  "id": "B3",
+  "old": "The edition's notes say she sometimes wrote the diary up a day late and partly re-copied it.",
+  "new": "The edition's notes say of one entry \"incidentally suggesting that Wednesday's entry was not written till the Thursday\", and of another that it \"has been partially drafted in pencil before being overwritten later in ink\".",
+  "why": "The notes speak of one entry each and say 'suggesting'; 'sometimes' and 're-copied' go beyond them (dossier's fault)."
+ },
+ {
+  "id": "B4",
+  "old": "Mary Hamilton in five lines of her diary",
+  "new": "Mary Hamilton in her diary",
+  "why": "On the manuscript the account of the evening runs to ten lines, or six from 'together to ye. Veseys' (dossier's fault)."
+ },
+ {
+  "id": "B5",
+  "old": "So Dr Burney was not there. ",
+  "new": "",
+  "why": "The text says only that he did not come with her, and the sentence stood under a [D] tag (dossier's fault)."
+ },
+ {
+  "id": "B6",
+  "old": "of 16 June 1785 carries",
+  "new": "dated \"Deal, June 7, 1785.\" carries",
+  "why": "The footnote's asterisk is in Letter CLXVI of 7 June, not the letter of 16 June that begins lower on the same page (dossier's fault)."
+ },
+ {
+  "id": "B7",
+  "old": "On both recorded evenings men are about half of those named. [R, the researcher's reading and count]",
+  "new": "[R, the researcher's reading]",
+  "why": "On the 15th six of the fifteen to seventeen people named are men; only the 23rd is about half (dossier's fault)."
+ },
+ {
+  "id": "B8",
+  "old": " The 15th and the 23rd fit it.",
+  "new": "",
+  "why": "No hour of the 15th is recorded but the going home, so it cannot be said to fit a pattern of hours (dossier's fault)."
+ },
+ {
+  "id": "B9",
+  "old": "a founded body, ",
+  "new": "",
+  "why": "More's 'select society ... member' and Walpole's 'according to the institution' come too near a constituted body for the negative to stand (dossier's fault)."
+ },
+ {
+  "id": "B10",
+  "old": "She, poor lady, is lame with the rheumatism. Mrs. Montagu has kept her room these three weeks; so that the Bas Bleu is very much out at heel.\"",
+  "new": "*She*, poor lady, is lame with the rheumatism. Mrs. Montagu has kept her room these three weeks; so that the Bas Bleu *is very much out at heel.*\"",
+  "why": "The page prints 'She' and 'is very much out at heel.' in italics, which the machine text dropped (dossier's fault)."
+ },
+ {
+  "id": "B11",
+  "old": "We have had a pleasant Vesey or two lately.",
+  "new": "We have had a pleasant *Vesey* or two lately.",
+  "why": "The page prints 'Vesey' in italics, which the machine text dropped (dossier's fault)."
+ },
+ {
+  "id": "B12",
+  "old": "that he might appear there, if he pleased, in blue stockings. This he understood in the literal sense; and when he spoke of it in French, called it the Bas Bleu Meeting.\"",
+  "new": "that he might appear there, if he pleased, *in blue stockings*. This he understood in the literal sense; and when he spoke of it in French, called it the *Bas Bleu* Meeting.\"",
+  "why": "The page prints 'in blue stockings' and 'Bas Bleu' in italics, which the machine text dropped (dossier's fault)."
+ }
+]

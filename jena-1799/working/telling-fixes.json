@@ -1,0 +1,12 @@
+[
+  {
+    "old": "Goethe's diary for the day says only that he walked",
+    "new": "Goethe's diary for the day says that he walked",
+    "why": "Chapter lines 170-176 give these words as how the entry ends, not as all it holds; 'only' is not in the chapter."
+  },
+  {
+    "old": "she told another friend that he had walked",
+    "new": "she wrote to Rahel Levin that he had walked",
+    "why": "Chapter lines 203-204 say only 'a letter to Rahel Levin'; it does not call her a friend."
+  }
+]

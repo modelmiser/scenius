@@ -1,0 +1,176 @@
+[
+ {
+  "id": "A3",
+  "old": "in a Calcutta monthly friendly to the\ninstitution.",
+  "new": "in a Calcutta monthly.",
+  "why": "The description is the researcher's judgement and no source opened states it."
+ },
+ {
+  "id": "A8",
+  "old": "February 1922. [D] <!-- rows 1, 14,",
+  "new": "February 1922. [R] <!-- rows 1, 14,",
+  "why": "A statement about the state of the record is the researcher's, so the tag is R."
+ },
+ {
+  "id": "A12",
+  "old": "A year\n  later, at Mysore, the French visitor",
+  "new": "At Mysore, the French visitor",
+  "why": "The passage stands under a head of 27 September 1922, nine months after the meeting, not a year."
+ },
+ {
+  "id": "A15",
+  "old": "**Srimati Snehalata Sen**, named first after the president. Nothing",
+  "new": "**Srimati Snehalata Sen**. Nothing",
+  "why": "The draft says it does not choose who presided, but here calls Seal the president in its own voice."
+ },
+ {
+  "id": "A16",
+  "old": "The monthly in April 1922 speaks of \"the",
+  "new": "The monthly in April 1922 prints, under \"We are pleased to read the following in the Calcutta Review\", \"the",
+  "why": "The words quoted are the Calcutta Review's, reprinted in the monthly."
+ },
+ {
+  "id": "A17",
+  "old": "\"was in charge\" of the college\n  department.",
+  "new": "\"was in charge\" of \"Uttaravibhaga\".",
+  "why": "The report's word for the department is Uttaravibhaga; college is the researcher's gloss."
+ },
+ {
+  "id": "A21",
+  "old": "has at\nSantiniketan that month and whom",
+  "new": "has at\nSantiniketan and whom",
+  "why": "Two of the six named are in the book only in November entries."
+ },
+ {
+  "id": "A23",
+  "old": "The place came first. On the day she arrived, 9 November 1921, the visitor\ndescribed it:",
+  "new": "The place came first. The visitor\ndescribed it:",
+  "why": "The passage carries no date; the day of writing is not in the book."
+ },
+ {
+  "id": "A28",
+  "old": ", written\non his way home from Europe and America to C. F. Andrews.",
+  "new": " to C. F. Andrews.",
+  "why": "The dossier and the letters' own heads give New York, a ship, London and Paris, not a journey home."
+ },
+ {
+  "id": "A36",
+  "old": "his duties.\" It ends: \"The Principal",
+  "new": "his duties.\" And: \"The Principal",
+  "why": "The note goes on with another paragraph after the sentence quoted."
+ },
+ {
+  "id": "A41",
+  "old": "\"S.\" throughout. [D]",
+  "new": "\"S.\" [D]",
+  "why": "The book also calls him mon mari, mon époux and mon compagnon."
+ },
+ {
+  "id": "A44",
+  "old": "The account\nof the meeting was written at least four days after it, since it stands in the\nentry for Tuesday 27 December.",
+  "new": "The account\nof the meeting stands in the\nentry for Tuesday 27 December.",
+  "why": "Sections dated the 24th, 25th and 26th follow under the same head, one in the present tense, so the head does not date the writing."
+ },
+ {
+  "id": "A47",
+  "old": " and no number present, and it does\nnot say what any person did.",
+  "new": " and no number present.",
+  "why": "The note says Seal presided and delivered a presidential address."
+ },
+ {
+  "id": "A52",
+  "old": "She was outside, looking in through the open doors.",
+  "new": "\"Through the open doors I see the group of men.\"",
+  "why": "The book says only that she saw the men through the open doors; the dossier's translation of those words is put in."
+ },
+ {
+  "id": "A56",
+  "old": "and Santal girls dancing in",
+  "new": "and girls dancing in",
+  "why": "The page says all the girls, not Santal girls."
+ },
+ {
+  "id": "A60",
+  "old": "Then, in the researcher's English, all that she says of the meeting itself:",
+  "new": "Then, in the researcher's English:",
+  "why": "The block leaves out one sentence of the paragraph, so it is not all she says."
+ },
+ {
+  "id": "A63",
+  "old": "first after\nthe president, but no text",
+  "new": "first, but no text",
+  "why": "The draft says it does not choose who presided, but here calls Seal the president in its own voice."
+ },
+ {
+  "id": "A71",
+  "old": "the hour the meeting ended, the names of the women, or what the fourteen each\ndid.",
+  "new": "the hour the meeting ended or the names of the women.",
+  "why": "The texts say Seal presided and gave an address and Tagore gave an exposé."
+ },
+ {
+  "id": "A73",
+  "old": "The same book shows the same grove in use six weeks before. On 9 November 1921\nthe Lévis were welcomed there:",
+  "new": "On 9 November 1921\nthe Lévis were welcomed:",
+  "why": "The book does not say the meeting was held in the grove of the welcome, as the draft itself says nine lines on."
+ },
+ {
+  "id": "A76",
+  "old": "and 27 in the\ncollege.",
+  "new": "and 27 in\n\"Uttaravibhaga\".",
+  "why": "The report's word for the department is Uttaravibhaga; college is the researcher's gloss."
+ },
+ {
+  "id": "A77",
+  "old": "Two of those the ruling leaves out arrived that month. On 3 December:",
+  "new": "On 3 December:",
+  "why": "Elmhirst's own diary has him at the place in November, and the sentence is not in the dossier."
+ },
+ {
+  "id": "A80",
+  "old": "The visitor heard it two days later as done:",
+  "new": "The visitor wrote:",
+  "why": "Her sentence tells of a cable to Tagore before Elmhirst came, not of the cable to Dorothy of 30 November."
+ },
+ {
+  "id": "A82",
+  "old": "The visitor's book praises the community throughout. One sharper remark of\nhers exists, and it is not in her book. It is her speech",
+  "new": "One sharper remark of\nhers exists. It is her speech",
+  "why": "The summary is not in the dossier and the book has sharp remarks of its own."
+ },
+ {
+  "id": "A84",
+  "old": " It is the only place in anything that was opened where she\ncriticises the community. Her own book does not print this view. [R, the\nresearcher's note]",
+  "new": "",
+  "why": "Her book has, under 2 February 1922, a remark of the same kind on respect and on the lack of answering back in Hindu schools."
+ },
+ {
+  "id": "A86",
+  "old": "The visitor wrote from Calcutta, a few days before the",
+  "new": "The visitor wrote, a few days before the",
+  "why": "The entry is dated 20 December and opens with their return from Calcutta."
+ },
+ {
+  "id": "A87",
+  "old": "[D, the report for 1923, p. 411; \"Act XXI",
+  "new": "[R, the report for 1923, p. 411; \"Act XXI",
+  "why": "By the draft's own key a report made afterwards is R."
+ },
+ {
+  "id": "A88",
+  "old": "brought into working order\". [D, the report for 1923]",
+  "new": "brought into working order\". [R, the report for 1923]",
+  "why": "By the draft's own key a report made afterwards is R."
+ },
+ {
+  "id": "A90",
+  "old": "The same report says of the meeting of December 1921 that \"A Visiting",
+  "new": "The same report says that \"A Visiting",
+  "why": "The report does not say the professorship was founded at the meeting."
+ },
+ {
+  "id": "A91",
+  "old": "In 1923 the college department had \"27",
+  "new": "In 1923 \"Uttaravibhaga\" had \"27",
+  "why": "The report's word for the department is Uttaravibhaga; college is the researcher's gloss."
+ }
+]

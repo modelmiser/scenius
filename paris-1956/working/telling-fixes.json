@@ -1,0 +1,17 @@
+[
+  {
+    "old": "a Paris review, *Présence Africaine*,",
+    "new": "a review, *Présence Africaine*,",
+    "why": "Chapter lines 29-31 and 82-85 call it a review and give a street address with no city; the chapter never says it was a Paris review."
+  },
+  {
+    "old": "No earlier text that was found puts them in a room together.",
+    "new": "No earlier text that was opened puts them in a room together.",
+    "why": "Chapter lines 66-67 say the researcher opened no such text, which is a narrower claim than that none was found."
+  },
+  {
+    "old": "No outside account of the evening of 20 September was found.",
+    "new": "No outside witness that was opened describes the evening of 20 September.",
+    "why": "Chapter lines 14-15 bound the negative to witnesses opened, line 145 says the Paris dailies were not opened, and lines 409-413 give Baldwin's second-hand mention of the evening."
+  }
+]

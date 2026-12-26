@@ -38,6 +38,11 @@ CH = {
  'holyclub-1730': ("Oxford Holy Club 1732", [('factcheck.md', 'draft-v1.md')]),
  'edinburgh-1755': ("First Edinburgh Review 1755 (comparison group)", [('factcheck.md', 'draft-v1.md')]),
  'fruitlands-1843': ("Fruitlands 1843 (comparison group)", [('factcheck.md', 'draft-v1.md')]),
+ 'bluestockings-1784': ("The Veseys' house 1784", [('factcheck.md', 'draft-v1.md')]),
+ 'jena-1799': ('Jena 1799', [('factcheck.md', 'draft-v1.md')]),
+ 'santiniketan-1921': ('Santiniketan 1921', [('factcheck.md', 'draft-v1.md')]),
+ 'viennacircle-1929': ('Prague 1929', [('factcheck.md', 'draft-v1.md')]),
+ 'paris-1956': ('The Sorbonne 1956', [('factcheck.md', 'draft-v1.md')]),
 }
 GOOD = {'FAITHFUL', 'CONFIRMED'}
 BAD = {'OVERSTATED', 'WRONG TAG', 'TAG-WRONG', 'MISREAD', 'NOT SUPPORTED', 'WRONG', 'UNVERIFIED'}
