@@ -42,8 +42,8 @@ chapters with no row to hold it.
 
 A cell carries one grade: **absent**, **weak**, **present** or **strong**
 (except in the five chapters written first; see the table below).
-Strong is kept for a row that two independent texts of the time support,
-each read on the page. A thin row is reported thin.
+Strong is meant for a row that more than one independent text of the time
+supports. The test was written late and was not applied to every chapter. A thin row is reported thin.
 
 ## What was found
 
@@ -141,7 +141,7 @@ rules. Most are recorded in [METHOD.md](METHOD.md); some it made without
 recording, and those found are in [OPEN.md](OPEN.md). No historian has reviewed the chapters. On 2026-12-24 the comparison's claims were put to a panel of
 four reviewers, three of them models of other makers; what they found is
 in [compare/FINDINGS.md](compare/FINDINGS.md), sixth pass. The front page and this page were rewritten after that review, and again when five chapters were added; each time they were read once by a separate run of the model, given only this folder, and the fixes from the last read were not read again. Two model versions were used, Claude Fable 5.2
-and, for parts of two chapters, Claude Opus 5.5; [METHOD.md](METHOD.md) says where.
+and, for much of two chapters (Brook Farm, Spacewar), Claude Opus 5.5; [METHOD.md](METHOD.md) says where.
 
 Most chapters went through the same steps: a dossier of quotations from
 sources, a draft written only from the dossier, one fact-check against the
@@ -160,7 +160,7 @@ without a driver sheet: a scout tested whether the record could be read, then
 a dossier, a draft, one fact-check, one cold read, and a second version made
 by cutting and by putting in sources' own words. A sixth candidate, Black
 Mountain College, was dropped because its record was thin. For these five
-the fact-checker read the occasion's central quotations on page images; the
+the fact-checker read most of the occasion's central quotations on page images; the
 chapters say where a source was read some other way. None had a read-through.
 
 The tellings came last. Each was written from its chapter alone and checked

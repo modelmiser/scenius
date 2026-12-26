@@ -67,7 +67,7 @@ Two groups that came to nothing:
 The chapters and tellings were researched, written and checked by Claude,
 Anthropic's AI model, under one person's direction. No historian has
 reviewed them. Each telling was written from its chapter alone and checked
-once against it. Of the thirty-two written before the last five, twenty-six
+once against it. Five chapters were added last. Of the other thirty-two tellings, twenty-six
 were then revised after a first reader's notes and checked a second time.
 The fixes from each telling's last check were not checked again. A
 fact-check by the same kind of model that wrote the text is not an
@@ -76,7 +76,7 @@ sources behind a paywall were left unread. Rely on what each chapter's `CHECKED.
 
 ## The appendix
 
-All but the five chapters written last have, after the history, a sheet of
+All but those five chapters have, after the history, a sheet of
 fifteen graded rows, made so that the groups could be compared. The comparison showed little: the grades
 follow how much record a group left more than how the group worked. The
 [appendix](appendix/README.md) explains the sheet and has the comparison, the open

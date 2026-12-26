@@ -650,3 +650,14 @@ Terms, Promotion absent.
   the model's ruling from a list made at the time. In four of the five the
   cold reader found that the occasion does not show the group at work, and
   each chapter says so; the occasions stand, by the ruling of 2026-12-21.
+
+- 2026-12-26: three rulings before any public release, delegated by the owner
+  ("your call on each"). Licence: text CC BY 4.0, scripts MIT, holder
+  ModelMiser, as `LICENSE.md` already has it and as the owner's other
+  repositories have it. Seattle 1991 stands as it is: what it says of living
+  people is who played, who booked, who was whose partner and one reported
+  denial about traffic fines, each tagged; its limits (one fan-run archive,
+  the film not watched, the main books read as fragments) are stated at its
+  head and in `OPEN.md`. Paris 1956 keeps its short attributed quotations
+  from Baldwin's "Princes and Powers", read in a 1985 reprint; the telling
+  quotes none.
